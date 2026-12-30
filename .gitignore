@@ -1,7 +1,7 @@
 __pycache__/
 graphify-out/
 platform-tools/
-screen*.png
-scan*.txt
-report*.md
-audit*.txt
+/screen*.png
+/scan*.txt
+/report*.md
+/audit*.txt
