@@ -1,0 +1,20 @@
+{
+  "google-ads": {
+    "title": "Рекламный профиль Google",
+    "loss": "Подбор рекламы на устройстве",
+    "default": "yes",
+    "packages": [
+      "com.google.android.adservices.api",
+      "com.google.android.ondevicepersonalization.services",
+      "com.google.android.federatedcompute"
+    ]
+  },
+  "chromebook": {
+    "title": "Приложения телефона на Chromebook",
+    "loss": "Запуск приложений телефона с Chromebook",
+    "default": "ask",
+    "packages": [
+      "com.google.ambient.streaming"
+    ]
+  }
+}

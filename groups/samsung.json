@@ -1,0 +1,211 @@
+{
+  "ads": {
+    "title": "Навязанные установки приложений",
+    "loss": "Реклама приложений и автоустановка",
+    "default": "yes",
+    "packages": [
+      "com.aura.oobe.samsung.gl",
+      "com.samsung.android.mapsagent",
+      "com.samsung.android.app.omcagent",
+      "android.autoinstalls.config.samsung"
+    ]
+  },
+  "facebook-services": {
+    "title": "Службы Facebook",
+    "loss": "Ничего: сам Facebook и Instagram остаются",
+    "default": "yes",
+    "packages": [
+      "com.facebook.appmanager",
+      "com.facebook.services",
+      "com.facebook.system"
+    ]
+  },
+  "tracking": {
+    "title": "Слежка и отчёты",
+    "loss": "Персональная реклама Samsung, отчёты о сбоях",
+    "default": "yes",
+    "packages": [
+      "com.samsung.android.rubin.app",
+      "com.samsung.android.knox.analytics.uploader",
+      "com.google.android.feedback",
+      "com.samsung.android.ipsgeofence",
+      "com.samsung.android.beaconmanager"
+    ]
+  },
+  "junk": {
+    "title": "Мелкий мусор",
+    "loss": "AR Emoji, стикеры камеры, отчёт о вождении, установщик Samsung Kids",
+    "default": "yes",
+    "packages": [
+      "com.android.egg",
+      "com.android.providers.partnerbookmarks",
+      "com.sec.android.app.chromecustomizations",
+      "com.samsung.android.kidsinstaller",
+      "com.samsung.android.aremoji",
+      "com.samsung.android.stickercenter",
+      "com.samsung.safetyinformation",
+      "com.samsung.android.warrantycare",
+      "com.samsung.android.drivingplus",
+      "com.sec.epdgtestapp"
+    ]
+  },
+  "gemini": {
+    "title": "Gemini",
+    "loss": "Помощник Gemini",
+    "default": "ask",
+    "packages": [
+      "com.google.android.apps.bard"
+    ]
+  },
+  "meet": {
+    "title": "Google Meet",
+    "loss": "Видеозвонки Meet",
+    "default": "ask",
+    "packages": [
+      "com.google.android.apps.tachyon"
+    ]
+  },
+  "samsung-cloud": {
+    "title": "Samsung Cloud",
+    "loss": "Копии и синхронизация с серверами Samsung",
+    "default": "ask",
+    "packages": [
+      "com.samsung.android.scloud",
+      "com.samsung.android.agent.storage"
+    ]
+  },
+  "quick-share": {
+    "title": "Quick Share",
+    "loss": "Передача файлов на устройства рядом",
+    "default": "ask",
+    "packages": [
+      "com.samsung.android.app.sharelive"
+    ]
+  },
+  "smartthings": {
+    "title": "SmartThings",
+    "loss": "Умный дом и поиск устройств Samsung рядом",
+    "default": "ask",
+    "packages": [
+      "com.samsung.android.oneconnect",
+      "com.samsung.android.service.stplatform",
+      "com.samsung.android.easysetup"
+    ]
+  },
+  "samsung-pay": {
+    "title": "Samsung Pay / Wallet",
+    "loss": "Оплата и карты в Wallet; на новых One UI там же пароли Samsung Pass",
+    "default": "ask",
+    "packages": [
+      "com.samsung.android.spay",
+      "com.samsung.android.spayfw"
+    ]
+  },
+  "watch": {
+    "title": "Часы и наушники Samsung",
+    "loss": "Приложение Galaxy Wearable",
+    "default": "ask",
+    "packages": [
+      "com.samsung.android.app.watchmanager",
+      "com.samsung.android.app.watchmanagerstub"
+    ]
+  },
+  "edge": {
+    "title": "Панели Edge",
+    "loss": "Панели буфера обмена, задач, контактов и инструментов сбоку экрана",
+    "default": "ask",
+    "packages": [
+      "com.samsung.android.app.clipboardedge",
+      "com.samsung.android.app.taskedge",
+      "com.samsung.android.service.peoplestripe",
+      "com.sec.android.app.quicktool"
+    ]
+  },
+  "games": {
+    "title": "Игровые службы Samsung",
+    "loss": "Game Booster и игровая панель",
+    "default": "ask",
+    "packages": [
+      "com.samsung.android.game.gamehome",
+      "com.samsung.android.game.gametools",
+      "com.samsung.android.game.gos"
+    ]
+  },
+  "smart-switch": {
+    "title": "Smart Switch",
+    "loss": "Перенос данных на новый телефон",
+    "default": "ask",
+    "packages": [
+      "com.sec.android.easyMover",
+      "com.sec.android.easyMover.Agent",
+      "com.samsung.android.smartswitchassistant"
+    ]
+  },
+  "sound": {
+    "title": "Dolby и эквалайзер",
+    "loss": "Dolby Atmos, эквалайзер, Adapt Sound. После отключения проверьте звук и кнопки громкости",
+    "default": "ask",
+    "packages": [
+      "com.sec.android.app.soundalive",
+      "com.sec.hearingadjust"
+    ]
+  },
+  "telemetry": {
+    "title": "Скрытые журналы и отчёты Samsung",
+    "loss": "Диагностика для Samsung и оператора",
+    "default": "yes",
+    "packages": [
+      "com.samsung.android.svcagent",
+      "com.samsung.android.networkdiagnostic",
+      "com.samsung.android.dsms",
+      "com.sec.location.nfwlocationprivacy",
+      "com.sec.modem.settings",
+      "com.sec.imslogger",
+      "com.sec.bcservice",
+      "com.sec.android.iaft"
+    ]
+  },
+  "multi-device": {
+    "title": "Связь с другими устройствами Samsung",
+    "loss": "Общая мышь, продолжение работы на другом Galaxy, меню пера S Pen",
+    "default": "ask",
+    "packages": [
+      "com.samsung.android.inputshare",
+      "com.samsung.android.mcfds",
+      "com.samsung.android.mdx.kit",
+      "com.samsung.android.aircommandmanager"
+    ]
+  },
+  "knox-business": {
+    "title": "Knox для рабочих телефонов",
+    "loss": "Управление телефоном со стороны работодателя. Не трогать на рабочем телефоне",
+    "default": "ask",
+    "packages": [
+      "com.samsung.android.knox.pushmanager",
+      "com.sec.enterprise.knox.cloudmdm.smdms",
+      "com.knox.vpn.proxyhandler",
+      "com.samsung.android.mdm",
+      "com.samsung.android.sdm.config"
+    ]
+  },
+  "samsung-push": {
+    "title": "Уведомления и запросы согласий Samsung",
+    "loss": "Уведомления приложений Samsung, например Members и Health",
+    "default": "ask",
+    "packages": [
+      "com.sec.spp.push",
+      "com.samsung.android.dbsc"
+    ]
+  },
+  "caller-id": {
+    "title": "Определитель номера Samsung",
+    "loss": "Подсказка, кто звонит, и защита от спама в звонилке Samsung",
+    "default": "ask",
+    "packages": [
+      "com.samsung.android.smartcallprovider",
+      "com.hiya.star",
+      "com.samsung.android.visualars",
+      "com.samsung.crane"
+    ]
+  }
+}
