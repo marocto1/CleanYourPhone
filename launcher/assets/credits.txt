@@ -1,0 +1,10 @@
+CleanHome, GPL-3.0. Код, значки, звуки и рисунки в лаунчере свои.
+
+Идеи и приёмы изучены по открытым проектам. Их код и картинки в лаунчер не входят:
+Kyant0/AndroidLiquidGlass, Apache-2.0: как ведёт себя жидкое стекло
+Evil-Freedom/liquid-glass-android-recipes, MIT: шейдеры стекла на Android
+xenitV1/liquid-glass-skill, MIT: правила для стекла
+ivan-magda/mobile-design-skills, MIT: правила удобных экранов
+OneUIProject/oneui-core, MIT: размеры и отступы стиля One UI
+
+Samsung, One UI, Pixel, iPhone, ChatGPT и Claude: торговые марки их владельцев. CleanHome с ними не связан.

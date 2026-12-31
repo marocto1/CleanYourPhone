@@ -1,0 +1,18 @@
+{
+ "format": 1,
+ "about": {
+  "name": "newyear"
+ },
+ "settings": {
+  "fx.kind": "snow",
+  "fx.count": 120,
+  "fx.size": 7,
+  "fx.speed": 65,
+  "fx.wind": 12,
+  "fx.alpha": 85,
+  "fx.color": "#FFFFFF",
+  "color.accent": "#FFC94D",
+  "charge.fx": "sparks",
+  "fx.garland": true
+ }
+}

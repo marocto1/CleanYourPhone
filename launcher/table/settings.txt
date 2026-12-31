@@ -1,0 +1,386 @@
+; Единственная таблица настроек. Из неё tools/gen.py делает код, переводы, экран настроек, THEME-GUIDE.md и keys.json.
+; = набор | id:en:ru:uz:uk | ...             варианты выбора
+; # раздел | en | ru | uz | uk
+; ключ | тип | по умолчанию | уровни | флаги | en | ru | uz | uk | слова для поиска
+; тип: n:мин:макс:шаг:единица  b  e:набор  c цвет  t текст  a действие  f шрифт  p файл
+; уровни: L весь лаунчер, P страница, D док, F папка, A список приложений, I один элемент
+; флаги: s простой режим, h тяжёлая, x меняет не рисунок стола, if:ключ=значение показывать только тогда
+; @text и @box разворачиваются в одинаковые наборы: текст (9 настроек) и подложка (11 настроек)
+= shape | system:Same as phone:Как в телефоне:Telefondagidek:Як у телефоні | circle:Circle:Круг:Doira:Коло | squircle:Soft square:Мягкий квадрат:Yumshoq kvadrat:М’який квадрат | round:Rounded square:Скруглённый квадрат:Burchagi yumaloq:Заокруглений квадрат | square:Square:Квадрат:Kvadrat:Квадрат | petal:Petal:Лепесток:Gulbarg:Пелюстка | hexagon:Hexagon:Шестиугольник:Olti burchak:Шестикутник | drop:Drop:Капля:Tomchi:Крапля | star:Star:Звезда:Yulduz:Зірка | clover:Clover:Клевер:Beda:Конюшина | diamond:Diamond:Ромб:Romb:Ромб | custom:Custom corners:Свои углы:O‘z burchaklari:Свої кути
+= plate | auto:When needed:Когда нужна:Kerak bo‘lsa:Коли потрібна | always:Always:Всегда:Doim:Завжди | never:Never:Никогда:Hech qachon:Ніколи
+= mat | plain:Plain color:Просто цвет:Oddiy rang:Просто колір | frost:Frosted glass:Матовое стекло:Xira shisha:Матове скло | glass:Liquid glass:Жидкое стекло:Suyuq shisha:Рідке скло
+= align | left:Left:Слева:Chapda:Ліворуч | center:Center:По центру:Markazda:По центру | right:Right:Справа:O‘ngda:Праворуч
+= valign | top:Top:Сверху:Yuqorida:Згори | middle:Middle:Посередине:O‘rtada:Посередині | bottom:Bottom:Снизу:Pastda:Знизу
+= place | none:Hidden:Нет:Yo‘q:Немає | top:Top:Сверху:Yuqorida:Згори | bottom:Bottom:Снизу:Pastda:Знизу
+= labelpos | below:Under the icon:Под значком:Belgi ostida:Під значком | above:Above the icon:Над значком:Belgi ustida:Над значком | right:Beside the icon:Рядом со значком:Belgi yonida:Поруч зі значком
+= case | none:As is:Как есть:O‘zidek:Як є | upper:ALL CAPS:ВСЕ БОЛЬШИЕ:HAMMASI KATTA:УСІ ВЕЛИКІ | lower:all small:все маленькие:hammasi kichik:усі малі
+= pagefx | slide:Slide:Сдвиг:Siljish:Зсув | cube:Cube:Куб:Kub:Куб | depth:Depth:Глубина:Chuqurlik:Глибина | fade:Fade:Растворение:Erish:Розчинення | flip:Flip:Переворот:Ag‘darish:Переворот | stack:Stack:Стопка:Taxlam:Стос | zoom:Zoom:Приближение:Yaqinlashish:Наближення | rotate:Turn:Поворот:Burilish:Поворот | wave:Wave:Волна:To‘lqin:Хвиля
+= dots | dots:Dots:Точки:Nuqtalar:Крапки | line:Lines:Полоски:Chiziqlar:Смужки | number:Number:Номер:Raqam:Номер | pill:Pill:Капсула:Kapsula:Капсула | home:Dots with a house:Точки с домиком:Uychali nuqtalar:Крапки з будиночком
+= side | bottom:Bottom:Снизу:Pastda:Знизу | top:Top:Сверху:Yuqorida:Згори | left:Left:Слева:Chapda:Ліворуч | right:Right:Справа:O‘ngda:Праворуч
+= folderview | grid:Grid:Сетка:Katakcha:Сітка | stack:Pile:Стопка:Taxlam:Стос | fan:Fan:Веер:Yelpig‘ich:Віяло | line:Row:Ряд:Qator:Ряд | first:First app:Первое приложение:Birinchi ilova:Перший застосунок
+= foldertap | open:Open the folder:Открыть папку:Papkani ochish:Відкрити папку | first:Launch the first app:Запустить первое приложение:Birinchi ilovani ochish:Запустити перший застосунок
+= folderopen | popup:Window from the icon:Окно из значка:Belgidan oyna:Вікно зі значка | full:Full screen:На весь экран:To‘liq ekran:На весь екран | sheet:Sheet from below:Лист снизу:Pastdan varaq:Аркуш знизу | book:Book:Книга:Kitob:Книга
+= listview | grid:Scroll down:Листать вниз:Pastga varaqlash:Гортати вниз | pages:Pages:По страницам:Sahifalar:По сторінках | rows:Rows:Строчками:Qatorlab:Рядками | letters:By letters:По буквам:Harflar bo‘yicha:За літерами
+= sort | name:By name:По имени:Nom bo‘yicha:За назвою | often:Most used first:Сначала частые:Avval ko‘p ochiladigan:Спершу часті | recent:Recent first:Сначала недавние:Avval yaqinda ochilgan:Спершу недавні | fresh:Newly installed first:Сначала новые:Avval yangi:Спершу нові
+= listtop | none:Nothing:Ничего:Hech narsa:Нічого | recent:Recent:Недавние:Yaqindagilar:Недавні | often:Most used:Частые:Ko‘p ochiladigan:Часті
+= listenter | up:Slides up:Выезжает снизу:Pastdan chiqadi:Виїжджає знизу | fade:Fades in:Проявляется:Asta ko‘rinadi:Проявляється | zoom:Grows:Вырастает:Kattalashadi:Виростає | side:From the side:Сбоку:Yondan:Збоку
+= searchopen | list:App search:Поиск приложений:Ilovalar qidiruvi:Пошук застосунків | web:Web search:Поиск в интернете:Internet qidiruvi:Пошук в інтернеті | voice:Assistant:Помощник:Yordamchi:Помічник
+= clockformat | auto:As in the phone:Как в телефоне:Telefondagidek:Як у телефоні | h24:24 hours:24 часа:24 soat:24 години | h12:12 hours:12 часов:12 soat:12 годин | words:In words:Словами:So‘z bilan:Словами | own:Own pattern:Свой шаблон:O‘z shabloni:Свій шаблон
+= openfx | system:System:Системный:Tizimniki:Системний | grow:Grows from the icon:Рост из значка:Belgidan o‘sish:Зростання зі значка | zoom:Zoom:Приближение:Yaqinlashish:Наближення | book:Book:Книга:Kitob:Книга | burn:Burning paper:Сгорание:Yonish:Згоряння | scatter:Scatter:Рассыпание:Sochilish:Розсипання | fade:Fade:Растворение:Erish:Розчинення | none:None:Без эффекта:Effektsiz:Без ефекту
+= wallkind | system:Phone wallpaper:Обои телефона:Telefon foni:Шпалери телефону | color:Color:Цвет:Rang:Колір | picture:Picture:Картинка:Rasm:Картинка | video:Video:Видео:Video:Відео | frames:Frames in turn:Кадры по очереди:Navbatma-navbat kadrlar:Кадри по черзі | art:Drawn by the launcher:Рисует лаунчер:Launcher chizadi:Малює лаунчер
+= art | waves:Waves:Волны:To‘lqinlar:Хвилі | hills:Hills:Холмы:Tepaliklar:Пагорби | orbs:Light spots:Пятна света:Yorug‘ dog‘lar:Плями світла | paper:Old paper:Старая бумага:Eski qog‘oz:Старий папір | lines:Lines:Линии:Chiziqlar:Лінії
+= fit | crop:Fill the screen:На весь экран:Ekranni to‘ldirish:На весь екран | fit:Show whole:Показать целиком:To‘liq ko‘rsatish:Показати повністю
+= loop | loop:In a circle:По кругу:Aylana bo‘ylab:По колу | pingpong:There and back:Туда и обратно:Oldinga va orqaga:Туди й назад | once:Once on return:Один раз при возврате:Qaytganda bir marta:Один раз при поверненні
+= fx | none:None:Нет:Yo‘q:Немає | snow:Snow:Снег:Qor:Сніг | rain:Rain:Дождь:Yomg‘ir:Дощ | ash:Ash:Пепел:Kul:Попіл | sparks:Sparks:Искры:Uchqunlar:Іскри | stars:Stars:Звёзды:Yulduzlar:Зірки | petals:Petals:Лепестки:Gulbarglar:Пелюстки | feathers:Feathers:Перья:Patlar:Пір’я | smoke:Smoke:Дым:Tutun:Дим | flow:Color flow:Перелив цвета:Rang jilosi:Перелив кольору | bubbles:Bubbles:Пузыри:Pufakchalar:Бульбашки | fireflies:Fireflies:Светлячки:Yonar qurtlar:Світлячки
+= theme | dark:Dark:Тёмная:Qorong‘i:Темна | light:Light:Светлая:Yorug‘:Світла | system:As in the phone:Как в телефоне:Telefondagidek:Як у телефоні | time:By time:По времени:Vaqt bo‘yicha:За часом | wall:By wallpaper:По обоям:Fon bo‘yicha:За шпалерами
+= baricons | auto:Automatic:Сами:Avtomatik:Автоматично | light:White:Белые:Oq:Білі | dark:Black:Чёрные:Qora:Чорні
+= note | off:Off:Выключены:O‘chiq:Вимкнені | dot:Dot:Точка:Nuqta:Крапка | number:Number:Число:Son:Число
+= corner | tr:Top right:Справа сверху:Yuqori o‘ngda:Праворуч згори | tl:Top left:Слева сверху:Yuqori chapda:Ліворуч згори | br:Bottom right:Справа снизу:Past o‘ngda:Праворуч знизу | bl:Bottom left:Слева снизу:Past chapda:Ліворуч знизу
+= lockby | tap:A tap:Касанием:Teginish:Дотиком | phone:Fingerprint or phone PIN:Отпечатком или PIN телефона:Barmoq izi yoki PIN:Відбитком або PIN телефону
+= sound | none:Silent:Без звука:Ovozsiz:Без звуку | click:Click:Щелчок:Chertish:Клацання | pop:Pop:Хлопок:Paq:Хлопок | wood:Wood:Дерево:Yog‘och:Дерево | paper:Paper:Бумага:Qog‘oz:Папір | drop:Drop:Капля:Tomchi:Крапля
+= charge | none:None:Нет:Yo‘q:Немає | ring:Ring:Кольцо:Halqa:Кільце | wave:Wave:Волна:To‘lqin:Хвиля | sparks:Sparks:Искры:Uchqunlar:Іскри
+= low | none:No change:Не менять:O‘zgarmasin:Не змінювати | dim:Darker:Темнее:Qorong‘iroq:Темніше | gray:Gray:Серый:Kulrang:Сірий
+= fig | none:Grid:Сетка:Katakcha:Сітка | circle:Circle:Круг:Doira:Коло | arc:Arc:Дуга:Yoy:Дуга | spiral:Spiral:Спираль:Spiral:Спіраль | drawn:Drawn with a finger:Линия пальцем:Barmoq bilan chizilgan:Лінія пальцем
+= level | auto:Auto:Авто:Avto:Авто | min:Minimum:Минимум:Minimum:Мінімум | low:Low:Низко:Past:Низько | mid:Medium:Средне:O‘rta:Середньо | high:High:Высоко:Yuqori:Високо | ultra:Ultra:Ультра:Ultra:Ультра
+= goal | beauty:Beauty:Красота:Go‘zallik:Краса | even:Balanced:Поровну:Teng:Порівну | fps:Maximum FPS:Максимум FPS:Maksimal FPS:Максимум FPS | save:Save battery:Экономия заряда:Quvvatni tejash:Економія заряду
+= quality | low:Low:Низкое:Past:Низька | mid:Medium:Среднее:O‘rta:Середня | high:High:Высокое:Yuqori:Висока
+
+= value | charge:Charge:Заряд:Quvvat:Заряд | memory:Memory in use:Занятая память:Band xotira:Зайнята пам’ять | storage:Storage in use:Занятое место:Band joy:Зайняте місце | day:Day passed:Сколько прошло дня:Kunning o‘tgani:Скільки минуло дня | hour:Hour passed:Сколько прошло часа:Soatning o‘tgani:Скільки минуло години | week:Week passed:Сколько прошло недели:Haftaning o‘tgani:Скільки минуло тижня | year:Year passed:Сколько прошло года:Yilning o‘tgani:Скільки минуло року
+= layer | under:Under the icons:Под значками:Belgilar ostida:Під значками | middle:With the icons:Вместе со значками:Belgilar bilan:Разом зі значками | over:Over the icons:Над значками:Belgilar ustida:Над значками
+= anchor | page:To the page:К странице:Sahifaga:До сторінки | screen:To the screen, on all pages:К экрану, на всех страницах:Ekranga, hamma sahifada:До екрана, на всіх сторінках
+
+# grid | Grid | Сетка | Katakcha | Сітка
+grid.cols | n:2:12:1: | 4 | LPF | s | Icons in a row | Значков в ряд | Qatordagi belgilar | Значків у ряд | столбцы колонки columns ustun
+grid.rows | n:2:14:1: | 6 | LPF | s | Rows | Рядов | Qatorlar | Рядів | ряды строки rows
+grid.left | n:0:120:1:dp | 14 | LP | | Space on the left | Отступ слева | Chapdan joy | Відступ ліворуч | поля край margin
+grid.right | n:0:120:1:dp | 14 | LP | | Space on the right | Отступ справа | O‘ngdan joy | Відступ праворуч | поля край margin
+grid.top | n:0:300:1:dp | 8 | LP | | Space at the top | Отступ сверху | Yuqoridan joy | Відступ згори | поля край margin
+grid.bottom | n:0:300:1:dp | 22 | LP | | Space at the bottom | Отступ снизу | Pastdan joy | Відступ знизу | поля край margin
+grid.gapx | n:0:60:1:dp | 0 | LPFA | | Gap between columns | Расстояние между столбцами | Ustunlar orasi | Відстань між стовпцями | промежуток gap
+grid.gapy | n:0:60:1:dp | 0 | LPFA | | Gap between rows | Расстояние между рядами | Qatorlar orasi | Відстань між рядами | промежуток gap
+grid.half | b | 0 | L | x | Place on half cells | Ставить на половину клетки | Yarim katakka qo‘yish | Ставити на пів клітинки | половинные half
+grid.free | b | 0 | L | x | Place anywhere, no grid | Ставить куда угодно, без сетки | Istalgan joyga, katakchasiz | Ставити будь-де, без сітки | свободно free
+grid.gaps | b | 1 | L | | Allow empty places | Разрешить пустые места | Bo‘sh joylarga ruxsat | Дозволити порожні місця | дырки пробелы
+grid.lines | b | 1 | L | | Show the grid while moving | Показывать сетку при переносе | Ko‘chirishda katakchani ko‘rsatish | Показувати сітку під час перенесення | линии
+grid.linecolor | c | text/18 | L | if:grid.lines=1 | Grid color | Цвет сетки | Katakcha rangi | Колір сітки | линии
+
+# pages | Pages | Страницы | Sahifalar | Сторінки
+page.home | n:1:20:1: | 1 | L | x | Main page number | Номер главной страницы | Asosiy sahifa raqami | Номер головної сторінки | первая домой home
+page.loop | b | 0 | L | | After the last page, the first | После последней снова первая | Oxirgidan keyin birinchisi | Після останньої знову перша | бесконечная прокрутка loop
+page.fx | e:pagefx | slide | L | s | Page turning | Как листаются страницы | Varaqlash turi | Як гортаються сторінки | эффект анимация effect
+page.fxpower | n:0:200:5:% | 100 | L | if:page.fx!=slide | Effect strength | Сила эффекта | Effekt kuchi | Сила ефекту | листание
+dots.show | b | 1 | L | s | Page dots | Точки страниц | Sahifa nuqtalari | Крапки сторінок | индикатор
+dots.kind | e:dots | dots | L | if:dots.show=1 | Look of the dots | Вид точек | Nuqtalar ko‘rinishi | Вигляд крапок | индикатор
+dots.size | n:1:30:0.5:dp | 5 | L | if:dots.show=1 | Dot size | Размер точек | Nuqta o‘lchami | Розмір крапок |
+dots.gap | n:2:40:1:dp | 13 | L | if:dots.show=1 | Gap between dots | Расстояние между точками | Nuqtalar orasi | Відстань між крапками |
+dots.color | c | text/35 | L | if:dots.show=1 | Dot color | Цвет точек | Nuqta rangi | Колір крапок |
+dots.active | c | accent | L | if:dots.show=1 | Color of the current one | Цвет текущей точки | Joriy nuqta rangi | Колір поточної крапки |
+dots.side | e:side | bottom | L | if:dots.show=1 | Where the dots are | Где стоят точки | Nuqtalar qayerda | Де стоять крапки | место
+dots.shift | n:-60:300:1:dp | 12 | L | if:dots.show=1 | Shift from the edge | Отступ точек от края | Chetdan surish | Відступ крапок від краю |
+
+# icons | Icons | Значки | Belgilar | Значки
+icon.size | n:20:140:1:dp | 54 | LPDFAI | s | Icon size | Размер значков | Belgi o‘lchami | Розмір значків | крупнее мельче
+icon.shape | e:shape | circle | LPDFAI | s | Icon shape | Форма значков | Belgi shakli | Форма значків | круг квадрат
+icon.r1 | n:0:100:1:% | 50 | LPDFAI | if:icon.shape=custom | Top left corner | Левый верхний угол | Yuqori chap burchak | Лівий верхній кут | скругление
+icon.r2 | n:0:100:1:% | 50 | LPDFAI | if:icon.shape=custom | Top right corner | Правый верхний угол | Yuqori o‘ng burchak | Правий верхній кут | скругление
+icon.r3 | n:0:100:1:% | 50 | LPDFAI | if:icon.shape=custom | Bottom right corner | Правый нижний угол | Past o‘ng burchak | Правий нижній кут | скругление
+icon.r4 | n:0:100:1:% | 50 | LPDFAI | if:icon.shape=custom | Bottom left corner | Левый нижний угол | Past chap burchak | Лівий нижній кут | скругление
+icon.mono | b | 1 | LPDFAI | s | Single-color icons | Значки одного цвета | Bir rangli belgilar | Значки одного кольору | чёрно-белые монохром mono
+icon.monofg | c | #FFFFFF | LPDFAI | if:icon.mono=1 | Drawing color | Цвет рисунка | Rasm rangi | Колір малюнка | монохром
+icon.monobg | c | #232326 | LPDFAI | if:icon.mono=1 | Color under the drawing | Цвет под рисунком | Rasm ostidagi rang | Колір під малюнком | монохром фон
+icon.plate | e:plate | auto | LPDFAI | if:icon.mono=0 | Backing under old icons | Подложка под старыми значками | Eski belgilar tagligi | Підкладка під старими значками | фон
+icon.platecolor | c | #F2F2F4 | LPDFAI | if:icon.mono=0 | Backing color | Цвет подложки | Taglik rangi | Колір підкладки | фон
+icon.inset | n:0:40:1:% | 15 | LPDFAI | | Old icon margin on the backing | Отступ старого значка от края подложки | Eski belgining chetdan joyi | Відступ старого значка від краю | поля
+icon.alpha | n:5:100:1:% | 100 | LPDFAI | | Icon visibility | Насколько видно значки | Belgilar ko‘rinishi | Наскільки видно значки | прозрачность alpha
+icon.sat | n:0:200:5:% | 100 | LPDFAI | if:icon.mono=0 | Color brightness | Яркость красок | Rang yorqinligi | Яскравість кольорів | насыщенность
+icon.tint | c | accent | LPDFAI | if:icon.mono=0 | Color over icons | Цвет поверх значков | Belgi ustidagi rang | Колір поверх значків | тон
+icon.tintpower | n:0:100:1:% | 0 | LPDFAI | if:icon.mono=0 | How strong the color is | Сила цвета поверх | Rang kuchi | Сила кольору | тон
+icon.line | n:0:10:0.5:dp | 0 | LPDFAI | | Outline | Обводка | Chegara chizig‘i | Обведення | рамка
+icon.linecolor | c | text | LPDFAI | if:icon.line>0 | Outline color | Цвет обводки | Chegara rangi | Колір обведення | рамка
+icon.shadow | n:0:30:0.5:dp | 0 | LPDFAI | | Shadow under icons | Тень под значками | Belgi soyasi | Тінь під значками |
+icon.shadowcolor | c | #000000/50 | LPDFAI | if:icon.shadow>0 | Shadow color | Цвет тени | Soya rangi | Колір тіні | свечение
+icon.shadowy | n:-20:20:0.5:dp | 3 | LPDFAI | if:icon.shadow>0 | Shadow shift | Сдвиг тени | Soya siljishi | Зсув тіні |
+icon.turn | n:-180:180:1:° | 0 | LPDFAI | | Tilt | Наклон | Qiyalik | Нахил | поворот
+icon.gloss | n:0:100:1:% | 0 | LPDFAI | | Glass highlight | Стеклянный блик | Shisha jilosi | Скляний відблиск | блеск
+icon.pack | t | | L | x | Icon pack | Набор иконок | Belgilar to‘plami | Набір значків | icon pack
+icon.image | p | | I | x | Own picture | Своя картинка | O‘z rasmi | Своя картинка | значок
+icon.packname | t | | I | x | Icon from the pack | Значок из набора | To‘plamdagi belgi | Значок із набору |
+icon.press | p | | I | x | Picture while pressed | Картинка при нажатии | Bosilgandagi rasm | Картинка при натисканні | живые
+icon.name | t | | I | | Own name | Своё имя | O‘z nomi | Своя назва | переименовать
+
+# labels | Names under icons | Подписи | Yozuvlar | Підписи
+label.show | b | 0 | LPDFAI | s | Show names | Показывать подписи | Nomlarni ko‘rsatish | Показувати підписи | имена названия
+@text label | size=12 weight=400 color=text | LPDFAI | if:label.show=1 | Name | Подпись | Yozuv | Підпис
+label.lines | n:1:3:1: | 1 | LPDFAI | if:label.show=1 | Lines | Строк в подписи | Yozuv qatorlari | Рядків у підписі | длинные
+label.pos | e:labelpos | below | LPDFAI | if:label.show=1 | Where the name is | Где стоит подпись | Yozuv qayerda | Де стоїть підпис | место
+label.gap | n:-20:30:1:dp | 5 | LPDFAI | if:label.show=1 | Gap to the icon | Расстояние до значка | Belgigacha masofa | Відстань до значка |
+
+# dock | Bottom row | Нижний ряд (док) | Pastki qator (dok) | Нижній ряд (док) 
+dock.show | b | 1 | L | s | Show the bottom row | Показывать нижний ряд | Pastki qatorni ko‘rsatish | Показувати нижній ряд | док dock
+dock.count | n:1:12:1: | 4 | L | s,if:dock.show=1 | Icons in it | Значков в нём | Undagi belgilar | Значків у ньому | док
+dock.rows | n:1:3:1: | 1 | L | if:dock.show=1 | Rows | Рядов в доке | Dokdagi qatorlar | Рядів у доку | док
+dock.pages | n:1:5:1: | 1 | L | if:dock.show=1 | Pages | Страниц дока | Dok sahifalari | Сторінок дока | листать
+dock.side | n:0:80:1:dp | 10 | L | if:dock.show=1 | Space at the sides | Отступ по бокам | Yon tomondan joy | Відступ з боків | поля
+dock.bottom | n:0:160:1:dp | 8 | L | if:dock.show=1 | Space at the bottom | Отступ снизу | Pastdan joy | Відступ знизу | поля
+dock.inner | n:0:40:1:dp | 12 | L | if:dock.show=1 | Space inside | Отступ внутри | Ichki joy | Відступ усередині | высота
+@box dock | fill=text alpha=0 r=28 | L | if:dock.show=1 | Strip under the icons | Полоска под значками | Belgilar ostidagi yo‘lak | Смужка під значками
+
+# folders | Folders | Папки | Papkalar | Папки
+folder.view | e:folderview | grid | LF | s | Closed folder | Закрытая папка | Yopiq papka | Закрита папка | вид превью
+folder.count | n:1:16:1: | 4 | LF | if:folder.view!=first | Icons seen on it | Сколько значков видно | Ko‘rinadigan belgilar | Скільки значків видно | превью
+folder.shape | e:shape | squircle | LF | | Shape | Форма папки | Papka shakli | Форма папки |
+@box folder | fill=text alpha=14 r=20 round=folder.shape:custom | LF | | Closed folder | Закрытая папка | Yopiq papka | Закрита папка
+folder.tap | e:foldertap | open | LF | x | Tap on a folder | Касание папки | Papkaga teginish | Дотик до папки |
+folder.open | e:folderopen | popup | LF | s | How it opens | Как открывается | Qanday ochiladi | Як відкривається | анимация окно книга
+@box fopen | fill=surface alpha=92 r=28 | LF | | Open folder | Открытая папка | Ochiq papka | Відкрита папка
+fopen.pad | n:0:60:1:dp | 14 | LF | | Space inside | Отступ внутри папки | Papka ichidagi joy | Відступ усередині папки |
+ftitle.show | b | 1 | LF | | Folder name inside | Название внутри папки | Papka ichida nomi | Назва всередині папки | заголовок
+@text ftitle | size=20 weight=500 color=text | LF | if:ftitle.show=1 | Name inside | Название внутри | Ichidagi nom | Назва всередині
+folder.dim | n:0:100:1:% | 55 | L | | Darkness around | Темнота вокруг папки | Atrofdagi qorong‘ilik | Темрява навколо папки | затемнение
+folder.close | b | 1 | L | x | Close after launching an app | Закрывать после запуска | Ishga tushgach yopish | Закривати після запуску |
+
+# list | All apps | Все приложения | Barcha ilovalar | Усі застосунки
+list.view | e:listview | grid | L | s | Look of the list | Вид списка | Ro‘yxat ko‘rinishi | Вигляд списку | меню приложений drawer
+list.cols | n:1:10:1: | 4 | L | s | Icons in a row | Значков в ряд в списке | Ro‘yxatda qatordagi belgilar | Значків у ряд у списку | столбцы
+list.rows | n:2:14:1: | 6 | L | if:list.view=pages | Rows on a page | Рядов на странице списка | Sahifadagi qatorlar | Рядів на сторінці списку |
+list.sort | e:sort | name | L | | Order | Порядок | Tartib | Порядок | сортировка
+list.top | e:listtop | none | L | | On top | Что показать сверху | Yuqorida nima | Що показати згори | недавние частые
+list.topcount | n:1:12:1: | 4 | L | if:list.top!=none | How many on top | Сколько сверху | Yuqorida nechta | Скільки згори |
+list.index | b | 0 | L | | Letters at the side | Буквы сбоку | Yonda harflar | Літери збоку | алфавит
+list.tabs | b | 0 | L | | Tabs and groups | Вкладки и группы | Bo‘lim va guruhlar | Вкладки й групи |
+list.enter | e:listenter | up | L | | How it appears | Как появляется | Qanday paydo bo‘ladi | Як з’являється | анимация
+list.side | n:0:60:1:dp | 12 | L | | Space at the sides | Отступ списка по бокам | Ro‘yxat yonidan joy | Відступ списку з боків | поля
+list.reset | b | 1 | L | x | Always open from the beginning | Всегда открывать с начала | Doim boshidan ochish | Завжди відкривати з початку |
+@box list | fill=#0B0B0D alpha=100 r=0 | L | | List background | Фон списка | Ro‘yxat foni | Фон списку
+
+# search | Search | Поиск | Qidiruv | Пошук
+search.show | e:place | none | L | s | Search on the home screen | Поиск на столе | Stoldagi qidiruv | Пошук на столі | строка
+search.list | e:place | top | L | | Search in the list | Поиск в списке | Ro‘yxatdagi qidiruv | Пошук у списку |
+search.height | n:32:80:1:dp | 48 | L | | Bar height | Высота строки | Qator balandligi | Висота рядка |
+search.side | n:0:80:1:dp | 16 | L | | Space at the sides | Отступ строки по бокам | Qator yonidan joy | Відступ рядка з боків | поля
+search.gap | n:0:60:1:dp | 8 | L | | Space around the bar | Отступ вокруг строки | Qator atrofidagi joy | Відступ навколо рядка |
+search.icon | b | 1 | L | | Magnifier | Лупа | Lupa | Лупа | значок
+search.hint | t | | L | | Words in the empty bar | Слова в пустой строке | Bo‘sh qatordagi so‘z | Слова в порожньому рядку | подсказка
+search.open | e:searchopen | list | L | x | What the bar opens | Что открывает строка | Qator nimani ochadi | Що відкриває рядок | интернет google
+search.keyboard | b | 0 | L | x,s | Show the keyboard at once | Сразу показывать клавиатуру | Klaviatura darrov chiqsin | Одразу показувати клавіатуру |
+search.fuzzy | b | 1 | L | x | Forgive typos | Прощать опечатки | Xatolarni kechirish | Пробачати помилки | ошибки
+search.layout | b | 1 | L | x | Understand the wrong keyboard layout | Понимать другую раскладку | Boshqa klaviatura tilini tushunish | Розуміти іншу розкладку | язык
+search.enter | b | 1 | L | x | Enter launches the first app | Ввод запускает первое приложение | Enter birinchi ilovani ochadi | Введення запускає перший застосунок |
+@box search | fill=text alpha=12 r=24 | L | | Bar | Строка поиска | Qidiruv qatori | Рядок пошуку
+@text stext | size=16 weight=400 color=text/70 | L | | Text in the bar | Текст в строке | Qatordagi matn | Текст у рядку
+
+# clock | Clock and date | Часы и дата | Soat va sana | Годинник і дата
+clock.format | e:clockformat | auto | LPI | s | Clock format | Вид времени | Vaqt ko‘rinishi | Вигляд часу | 24 12
+clock.pattern | t | HH:mm | LPI | if:clock.format=own | Own time pattern | Свой шаблон времени | O‘z vaqt shabloni | Свій шаблон часу | HH mm
+clock.zero | b | 1 | LPI | | Zero before the hour | Ноль перед часом | Soat oldidagi nol | Нуль перед годиною | 09
+clock.seconds | b | 0 | LPI | | Seconds | Секунды | Soniyalar | Секунди |
+clock.stack | b | 0 | LPI | | Hours above minutes | Часы над минутами | Soat daqiqa ustida | Години над хвилинами | столбик
+clock.leading | n:50:200:1:% | 92 | LPI | if:clock.stack=1 | Gap between lines | Расстояние между строками | Qatorlar orasi | Відстань між рядками | межстрочное
+clock.align | e:align | left | LPI | s | Where the clock is | Где стоят часы | Soat qayerda | Де стоїть годинник | место
+clock.valign | e:valign | top | LPI | | Height | По высоте | Balandlik bo‘yicha | За висотою | место
+clock.side | n:0:120:1:dp | 10 | LPI | | Space from the edge | Отступ часов от края | Soatning chetdan joyi | Відступ годинника від краю |
+clock.glass | b | 0 | LPI | h | Glass digits | Стеклянные цифры | Shisha raqamlar | Скляні цифри | прозрачные
+clock.tap | a | clock | LPI | x | Tap on the clock | Касание часов | Soatga teginish | Дотик до годинника | открыть
+@text clock | size=84 weight=200 color=text | LPI | | Digits | Цифры | Raqamlar | Цифри
+date.show | b | 1 | LPI | s | Date | Дата | Sana | Дата | число день
+date.pattern | t | | LPI | if:date.show=1 | Own date pattern | Свой шаблон даты | O‘z sana shabloni | Свій шаблон дати | EEEE d MMMM
+date.above | b | 0 | LPI | if:date.show=1 | Date above the clock | Дата над часами | Sana soat ustida | Дата над годинником |
+date.gap | n:-20:60:1:dp | 6 | LPI | if:date.show=1 | Gap to the clock | Расстояние до часов | Soatgacha masofa | Відстань до годинника |
+@text date | size=15 weight=400 color=accent/80 | LPI | if:date.show=1 | Date | Дата | Sana | Дата
+
+# gestures | Gestures | Жесты | Imo-ishoralar | Жести
+g.up | a | list | L | x,s | Swipe up | Смахнуть вверх | Yuqoriga surish | Змахнути вгору | свайп
+g.down | a | shade | L | x,s | Swipe down | Смахнуть вниз | Pastga surish | Змахнути вниз | свайп шторка
+g.up2 | a | none | L | x | Two fingers up | Двумя пальцами вверх | Ikki barmoq bilan yuqoriga | Двома пальцями вгору | свайп
+g.down2 | a | quick | L | x | Two fingers down | Двумя пальцами вниз | Ikki barmoq bilan pastga | Двома пальцями вниз | свайп
+g.left2 | a | none | L | x | Two fingers left | Двумя пальцами влево | Ikki barmoq bilan chapga | Двома пальцями вліво | свайп
+g.right2 | a | none | L | x | Two fingers right | Двумя пальцами вправо | Ikki barmoq bilan o‘ngga | Двома пальцями вправо | свайп
+g.double | a | none | L | x,s | Double tap | Двойное касание | Ikki marta teginish | Подвійний дотик | блокировка
+g.triple | a | none | L | x | Triple tap | Тройное касание | Uch marta teginish | Потрійний дотик |
+g.in | a | pages | L | x | Pinch in | Свести два пальца | Ikki barmoqni yaqinlashtirish | Звести два пальці | щипок
+g.out | a | none | L | x | Spread out | Развести два пальца | Ikki barmoqni ochish | Розвести два пальці | щипок
+g.hold | a | edit | L | x | Hold an empty place | Зажать пустое место | Bo‘sh joyni bosib turish | Затиснути порожнє місце | долгое
+g.home | a | home | L | x | Home button on the home screen | Кнопка «Домой» на столе | Stolda «Uy» tugmasi | Кнопка «Додому» на столі |
+g.iconup | a | none | LPDFI | x | Swipe up on an icon | Смахнуть вверх по значку | Belgi ustida yuqoriga surish | Змахнути вгору по значку | свайп
+g.icondown | a | none | LPDFI | x | Swipe down on an icon | Смахнуть вниз по значку | Belgi ustida pastga surish | Змахнути вниз по значку | свайп
+g.dockup | a | list | L | x | Swipe up on the bottom row | Смахнуть вверх по доку | Dok ustida yuqoriga surish | Змахнути вгору по доку | свайп
+g.dots | a | pages | L | x | Hold the page dots | Зажать точки страниц | Sahifa nuqtalarini bosib turish | Затиснути крапки сторінок |
+g.sens | n:40:250:5:% | 100 | L | x | Gesture sensitivity | Чувствительность жестов | Sezgirlik | Чутливість жестів |
+
+# motion | Motion | Движение | Harakat | Рух
+move.off | b | 0 | L | | No animations | Без анимаций | Animatsiyasiz | Без анімацій | отключить
+move.speed | n:25:400:5:% | 100 | L | s | Speed | Скорость | Tezlik | Швидкість | быстрее
+pages.time | n:80:1200:10:ms | 330 | L | | Pages: time | Страницы: время | Sahifalar: vaqt | Сторінки: час | пружина
+pages.bounce | n:0:90:1:% | 0 | L | | Pages: bounce | Страницы: упругость | Sahifalar: sakrash | Сторінки: пружність | пружина
+list.time | n:80:1200:10:ms | 340 | L | | App list: time | Список: время | Ro‘yxat: vaqt | Список: час | пружина
+list.bounce | n:0:90:1:% | 0 | L | | App list: bounce | Список: упругость | Ro‘yxat: sakrash | Список: пружність | пружина
+folder.time | n:80:1200:10:ms | 320 | L | | Folders: time | Папки: время | Papkalar: vaqt | Папки: час | пружина
+folder.bounce | n:0:90:1:% | 12 | L | | Folders: bounce | Папки: упругость | Papkalar: sakrash | Папки: пружність | пружина
+drag.time | n:80:1200:10:ms | 280 | L | | Moving icons: time | Перенос: время | Ko‘chirish: vaqt | Перенесення: час | пружина
+drag.bounce | n:0:90:1:% | 18 | L | | Moving icons: bounce | Перенос: упругость | Ko‘chirish: sakrash | Перенесення: пружність | пружина
+move.fling | n:20:300:5:% | 100 | L | | How far the list rolls | Как далеко катится список | Ro‘yxat qancha g‘ildiraydi | Як далеко котиться список | инерция
+move.press | n:0:40:1:% | 8 | L | | Shrink when pressed | Сжатие при нажатии | Bosilganda kichrayish | Стиснення при натисканні |
+move.depth | n:0:40:1:% | 6 | L | | Home screen moves back | Стол отъезжает назад | Stol orqaga siljiydi | Стіл від’їжджає назад | глубина отдаление
+move.hold | n:200:1200:10:ms | 400 | L | x | Long press time | Время долгого нажатия | Uzoq bosish vaqti | Час довгого натискання |
+move.vibe | n:0:100:5:% | 50 | L | x,s | Vibration | Вибрация | Tebranish | Вібрація | отклик haptic
+open.fx | e:openfx | system | LI | x,s | How an app opens | Как открывается приложение | Ilova qanday ochiladi | Як відкривається застосунок | анимация запуск
+open.time | n:80:500:10:ms | 220 | LI | x,if:open.fx!=system | Effect time | Время эффекта | Effekt vaqti | Час ефекту | запуск
+
+# wall | Background | Фон | Fon | Фон
+wall.kind | e:wallkind | color | LP | s | What is behind the icons | Что позади значков | Belgilar ortida nima | Що позаду значків | обои wallpaper
+wall.fill | c | #000000 | LP | if:wall.kind=color | Background color | Цвет фона | Fon rangi | Колір фону | градиент
+wall.art | e:art | waves | LP | if:wall.kind=art | Drawing | Рисунок | Rasm | Малюнок | обои
+wall.c1 | c | #0B1B4D | LP | if:wall.kind=art | First color | Первый цвет рисунка | Rasmning birinchi rangi | Перший колір малюнка |
+wall.c2 | c | #6A3FC4 | LP | if:wall.kind=art | Second color | Второй цвет рисунка | Rasmning ikkinchi rangi | Другий колір малюнка |
+wall.c3 | c | #FF8A5C | LP | if:wall.kind=art | Third color | Третий цвет рисунка | Rasmning uchinchi rangi | Третій колір малюнка |
+wall.image | p | | LP | x,if:wall.kind=picture | Picture | Картинка фона | Fon rasmi | Картинка фону | фото
+wall.night | p | | LP | x,if:wall.kind=picture | Picture for the dark theme | Картинка для тёмной темы | Qorong‘i mavzu rasmi | Картинка для темної теми | ночь
+wall.video | p | | LP | x,h,if:wall.kind=video | Video | Видео | Video | Відео | mp4 webm gif
+wall.frames | t | | LP | x,h,if:wall.kind=frames | Frames | Кадры | Kadrlar | Кадри | картинки
+wall.frametime | n:40:5000:10:ms | 200 | LP | x,if:wall.kind=frames | Time of one frame | Время одного кадра | Bir kadr vaqti | Час одного кадру |
+wall.fit | e:fit | crop | LP | x | Size | Как показать | Qanday ko‘rsatish | Як показати | обрезать вписать
+wall.loop | e:loop | loop | LP | x,if:wall.kind=video | Repeat | Повтор | Takrorlash | Повтор | видео
+wall.speed | n:25:200:5:% | 100 | LP | x,if:wall.kind=video | Video speed | Скорость видео | Video tezligi | Швидкість відео |
+wall.sound | b | 0 | L | x,if:wall.kind=video | Video sound | Звук видео | Video ovozi | Звук відео |
+wall.dim | n:0:100:1:% | 0 | LP | s,x | Darken | Затемнить | Qoraytirish | Затемнити | темнее
+wall.blur | n:0:80:1:dp | 0 | LP | x,h | Blur | Размыть | Xiralashtirish | Розмити | мутный
+wall.sat | n:0:200:5:% | 100 | LP | x | Color brightness | Яркость красок фона | Fon rang yorqinligi | Яскравість кольорів фону | насыщенность
+wall.tint | c | none | LP | x | Color over the background | Цвет поверх фона | Fon ustidagi rang | Колір поверх фону | градиент
+wall.scroll | n:0:100:1:% | 25 | L | x | Moves along with pages | Двигается вместе со страницами | Sahifalar bilan siljiydi | Рухається разом зі сторінками | параллакс
+wall.drift | n:0:100:1:% | 0 | L | x,h | Slow drift | Медленное движение картинки | Rasmning sekin harakati | Повільний рух картинки | живой
+fx.kind | e:fx | none | LP | s,x,h | What moves in the background | Что движется на фоне | Fonda nima harakatlanadi | Що рухається на фоні | снег дождь пепел частицы
+fx.count | n:1:1000:1: | 60 | LP | x,if:fx.kind!=none | How many | Сколько частиц | Nechta | Скільки часток |
+fx.size | n:1:80:0.5:dp | 6 | LP | x,if:fx.kind!=none | Size | Размер частиц | Zarra o‘lchami | Розмір часток |
+fx.speed | n:0:400:5:% | 100 | LP | x,if:fx.kind!=none | Speed | Скорость частиц | Zarra tezligi | Швидкість часток |
+fx.wind | n:-100:100:1:% | 15 | LP | x,if:fx.kind!=none | Wind | Ветер | Shamol | Вітер | направление
+fx.color | c | #FFFFFF | LP | x,if:fx.kind!=none | Color | Цвет частиц | Zarra rangi | Колір часток |
+fx.alpha | n:5:100:1:% | 70 | LP | x,if:fx.kind!=none | Visibility | Насколько видно частицы | Zarra ko‘rinishi | Наскільки видно частки | прозрачность
+fx.image | p | | LP | x,if:fx.kind!=none | Own picture instead of a particle | Своя картинка вместо частицы | Zarra o‘rniga o‘z rasmi | Своя картинка замість частки |
+fx.touch | b | 1 | L | x,if:fx.kind!=none | Reacts to a finger | Отзывается на палец | Barmoqqa javob beradi | Відгукується на палець | касание
+fx.over | b | 0 | L | x,if:fx.kind!=none | Over the icons | Поверх значков | Belgilar ustida | Поверх значків |
+fx.garland | b | 0 | LP | x | String of lights at the top | Гирлянда сверху | Tepada chiroqlar shodasi | Гірлянда згори | новый год огоньки лампочки
+wall.save | b | 1 | L | x | Stop when saving battery | Останавливать при экономии заряда | Quvvat tejashda to‘xtatish | Зупиняти при економії заряду | нагрев
+wall.low | n:0:60:5:% | 15 | L | x | Stop below this charge | Останавливать при заряде ниже | Quvvat bundan past bo‘lsa to‘xtatish | Зупиняти, якщо заряд нижче | батарея
+
+# color | Color and theme | Цвет и тема | Rang va mavzu | Колір і тема
+color.accent | c | #FFFFFF | LP | s | Main color | Главный цвет | Asosiy rang | Головний колір | акцент
+color.text | c | #FFFFFF | LPDFA | s | Text color | Цвет текста | Matn rangi | Колір тексту | буквы
+color.surface | c | #1A1A1D | L | | Color of windows and menus | Цвет окон и меню | Oyna va menyu rangi | Колір вікон і меню | фон
+color.theme | e:theme | dark | L | s | Dark or light | Тёмная или светлая | Qorong‘i yoki yorug‘ | Темна чи світла | ночь день
+color.from | n:0:23:1:h | 21 | L | x,if:color.theme=time | Dark from | Тёмная с | Qorong‘i, soatdan | Темна з | часы
+color.to | n:0:23:1:h | 7 | L | x,if:color.theme=time | Dark until | Тёмная до | Qorong‘i, soatgacha | Темна до | часы
+
+# widgets | Widgets | Виджеты | Vidjetlar | Віджети
+widget.pad | n:-24:60:1:dp | 4 | LPI | | Space around | Отступ вокруг | Atrofidagi joy | Відступ навколо | поля
+widget.r | n:0:80:1:dp | 22 | LPI | | Round corners | Круглые углы | Yumaloq burchaklar | Круглі кути | скругление
+widget.alpha | n:5:100:1:% | 100 | LPI | | Visibility | Насколько видно виджет | Vidjet ko‘rinishi | Наскільки видно віджет | прозрачность
+widget.over | b | 0 | L | x | Let things overlap | Разрешить накладывать | Ustma-ust qo‘yishga ruxsat | Дозволити накладати | наложение
+
+# elem | Own elements | Свои элементы | O‘z elementlari | Свої елементи
+el.text | t | {time} | I | | Words | Слова | So‘zlar | Слова | текст шаблон {time} {date} {battery}
+el.image | p | | I | | Picture | Картинка | Rasm | Картинка | фото
+el.pressed | p | | I | x | Picture while touched | Картинка при касании | Teginilgandagi rasm | Картинка при дотику |
+el.fit | e:fit | fit | I | | How the picture fits | Как вписать картинку | Rasm qanday joylashadi | Як вписати картинку | обрезать
+el.shape | e:shape | square | I | | Shape or cut-out | Фигура или обрезка | Shakl yoki qirqim | Фігура або обрізка | форма
+el.value | e:value | charge | I | | What it measures | Что показывает | Nimani ko‘rsatadi | Що показує | заряд память
+el.fill | c | accent | I | | Color of the element | Цвет элемента | Element rangi | Колір елемента | градиент
+el.back | c | text/15 | I | | Color of the empty part | Цвет пустой части | Bo‘sh qismi rangi | Колір порожньої частини | фон
+el.thick | n:0.5:60:0.5:dp | 6 | I | | Line thickness | Толщина линии | Chiziq qalinligi | Товщина лінії | кольцо полоса
+el.turn | n:-180:180:1:° | 0 | I | | Turn of the element | Поворот элемента | Element burilishi | Поворот елемента | наклон
+el.flip | b | 0 | I | | Mirror | Отразить | Ko‘zgudek | Віддзеркалити | отражение
+el.alpha | n:0:100:1:% | 100 | I | | Element visibility | Насколько видно элемент | Element ko‘rinishi | Наскільки видно елемент | прозрачность
+el.tint | c | none | I | | Color over the picture | Цвет поверх картинки | Rasm ustidagi rang | Колір поверх картинки | тон
+el.line | n:0:20:0.5:dp | 0 | I | | Element outline | Обводка элемента | Element chegarasi | Обведення елемента | рамка
+el.linecolor | c | text | I | if:el.line>0 | Element outline color | Цвет обводки элемента | Element chegarasi rangi | Колір обведення елемента | рамка
+el.shadow | n:0:40:1:dp | 0 | I | | Element shadow | Тень элемента | Element soyasi | Тінь елемента |
+el.layer | e:layer | middle | I | | Layer | Слой | Qatlam | Шар | под над
+el.anchor | e:anchor | page | I | | Tied to | К чему привязан | Nimaga bog‘langan | До чого прив’язаний | все страницы привязка
+el.depth | n:-100:100:5:% | 0 | I | | Moves when tilted | Сдвиг от наклона | Egilganda siljishi | Зсув від нахилу | глубина параллакс
+el.tap | a | none | I | x | Tap on the element | Касание элемента | Elementga teginish | Дотик до елемента | действие
+@text etext | size=20 weight=400 color=text | I | | Words | Слова | So‘zlar | Слова
+etext.align | e:align | center | I | | Where the words are | Как стоят слова | So‘zlar qanday turadi | Як стоять слова | по центру
+etext.leading | n:70:220:5:% | 120 | I | | Gap between text lines | Расстояние между строк текста | Matn qatorlari orasi | Відстань між рядками тексту | межстрочное
+
+# notes | Notification dots | Уведомления | Bildirishnomalar | Сповіщення
+note.kind | e:note | off | LPDFAI | s | Mark on icons | Метка на значках | Belgilardagi nishon | Позначка на значках | точка число
+note.color | c | #FF3B30 | LPDFAI | if:note.kind!=off | Mark color | Цвет метки | Nishon rangi | Колір позначки |
+note.text | c | #FFFFFF | LPDFAI | if:note.kind=number | Number color | Цвет числа | Son rangi | Колір числа |
+note.size | n:4:40:1:dp | 12 | LPDFAI | if:note.kind!=off | Mark size | Размер метки | Nishon o‘lchami | Розмір позначки |
+note.pos | e:corner | tr | LPDFAI | if:note.kind!=off | Corner | В каком углу | Qaysi burchakda | У якому куті | место
+note.skip | t | | L | x | Apps without marks | Приложения без меток | Nishonsiz ilovalar | Застосунки без позначок | исключения
+
+# menu | Menus and settings | Меню и настройки | Menyu va sozlamalar | Меню й налаштування
+menu.items | t | shortcuts,edit,remove,hide,info,delete | L | x | Items and their order | Пункты меню и порядок | Menyu bandlari va tartibi | Пункти меню та порядок | зажать
+menu.icons | b | 1 | L | x | Pictures in the menu | Картинки в меню | Menyudagi rasmlar | Картинки в меню | значки
+menu.shortcuts | n:0:8:1: | 4 | L | x | Quick actions of apps | Быстрых действий приложения | Ilovaning tezkor amallari | Швидких дій застосунку | ярлыки shortcuts
+@box menu | fill=surface alpha=96 r=22 | L | x | Menu window | Окно меню | Menyu oynasi | Вікно меню
+@text mtext | size=16 weight=400 color=text | L | x | Menu text | Текст меню | Menyu matni | Текст меню
+set.text | n:80:160:5:% | 100 | L | x,s | Text size in settings | Размер текста в настройках | Sozlamalardagi matn o‘lchami | Розмір тексту в налаштуваннях | крупнее
+
+# bars | Status bar and buttons | Строка состояния и кнопки | Holat qatori va tugmalar | Рядок стану й кнопки
+bars.status | b | 1 | L | x | Status bar | Строка состояния | Holat qatori | Рядок стану | время заряд
+bars.nav | b | 1 | L | x | Navigation buttons | Кнопки навигации | Navigatsiya tugmalari | Кнопки навігації | назад домой
+bars.icons | e:baricons | auto | LP | x | Color of the bar icons | Цвет значков строки | Qator belgilari rangi | Колір значків рядка |
+bars.statusfill | c | none | L | | Color under the status bar | Цвет под строкой состояния | Holat qatori ostidagi rang | Колір під рядком стану |
+bars.navfill | c | none | L | | Color under the buttons | Цвет под кнопками | Tugmalar ostidagi rang | Колір під кнопками |
+
+# live | Living icons | Живые значки | Jonli belgilar | Живі значки
+live.sway | n:0:100:1:% | 0 | LPDFI | h | Swaying | Покачивание | Tebranib turish | Погойдування | качаются
+live.glow | n:0:100:1:% | 0 | LPDFI | h | Glow | Свечение | Nur sochish | Світіння | сияние
+live.glowcolor | c | accent | LPDFI | if:live.glow>0 | Glow color | Цвет свечения | Nur rangi | Колір світіння |
+live.clock | b | 1 | L | x | Clock icon shows the time | Значок часов показывает время | Soat belgisi vaqtni ko‘rsatadi | Значок годинника показує час | стрелки
+live.calendar | b | 1 | L | x | Calendar icon shows the day | Значок календаря показывает число | Taqvim belgisi kunni ko‘rsatadi | Значок календаря показує число | дата
+
+# react | Reacts to the phone | Реакция на телефон | Telefonga javob | Реакція на телефон
+tilt.power | n:0:100:1:% | 0 | L | h | Layers move when tilted | Слои двигаются от наклона | Egilganda qatlamlar siljiydi | Шари рухаються від нахилу | параллакс
+charge.fx | e:charge | none | L | x | When charging starts | Когда началась зарядка | Quvvatlash boshlanganda | Коли почалася зарядка | эффект
+low.look | e:low | none | L | | When the charge is low | Когда мало заряда | Quvvat kam bo‘lganda | Коли мало заряду | батарея
+low.from | n:1:50:1:% | 15 | L | if:low.look!=none | Low charge means | Мало заряда это | Kam quvvat bu | Мало заряду це | процент
+
+# figure | Icons in a figure | Значки фигурой | Shakl bo‘lib turgan belgilar | Значки фігурою
+fig.kind | e:fig | none | LP | | How icons are laid out | Как стоят значки | Belgilar qanday turadi | Як стоять значки | круг спираль
+fig.size | n:20:100:1:% | 80 | LP | if:fig.kind!=none | Figure size | Размер фигуры | Shakl o‘lchami | Розмір фігури |
+fig.turn | n:-180:180:1:° | -90 | LP | if:fig.kind!=none | Turn | Поворот фигуры | Shakl burilishi | Поворот фігури |
+fig.path | t | | LP | if:fig.kind=drawn | Drawn line | Нарисованная линия | Chizilgan chiziq | Намальована лінія | палец
+
+# sound | Sounds | Звуки | Ovozlar | Звуки
+sound.on | b | 0 | L | x | Sounds | Звуки | Ovozlar | Звуки | громкость
+sound.volume | n:0:100:1:% | 40 | L | x,if:sound.on=1 | Volume | Громкость | Balandlik | Гучність |
+sound.tap | e:sound | click | L | x,if:sound.on=1 | Tap | Касание | Teginish | Дотик |
+sound.page | e:sound | paper | L | x,if:sound.on=1 | Page turning | Листание | Varaqlash | Гортання |
+sound.folder | e:sound | pop | L | x,if:sound.on=1 | Folder | Папка | Papka | Папка |
+sound.launch | e:sound | drop | L | x,if:sound.on=1 | App launch | Запуск приложения | Ilova ishga tushishi | Запуск застосунку |
+sound.tapfile | p | | L | x,if:sound.on=1 | Own file for a tap | Свой файл для касания | Teginish uchun o‘z fayli | Свій файл для дотику |
+sound.pagefile | p | | L | x,if:sound.on=1 | Own file for pages | Свой файл для листания | Varaqlash uchun o‘z fayli | Свій файл для гортання |
+sound.folderfile | p | | L | x,if:sound.on=1 | Own file for folders | Свой файл для папки | Papka uchun o‘z fayli | Свій файл для папки |
+sound.launchfile | p | | L | x,if:sound.on=1 | Own file for launch | Свой файл для запуска | Ishga tushish uchun o‘z fayli | Свій файл для запуску |
+
+# gfx | Graphics | Графика | Grafika | Графіка
+gfx.level | e:level | auto | L | s,x | Graphics level | Уровень графики | Grafika darajasi | Рівень графіки | ультра качество
+gfx.goal | e:goal | even | L | x | What matters more | Что важнее | Nima muhimroq | Що важливіше | fps заряд красота
+gfx.blur | n:0:100:5:% | 100 | L | x,h | Blur and glass | Размытие и стекло | Xiralik va shisha | Розмиття та скло |
+gfx.shadow | b | 1 | L | x | Shadows | Тени | Soyalar | Тіні |
+gfx.parts | n:0:100:5:% | 100 | L | x,h | Particles | Частицы | Zarralar | Частки |
+gfx.image | e:quality | high | L | x | Picture quality | Качество картинок | Rasm sifati | Якість картинок |
+gfx.video | b | 1 | L | x,h | Moving video | Живое видео | Jonli video | Живе відео |
+gfx.layers | n:1:5:1: | 5 | L | x | Depth layers | Слоёв глубины | Chuqurlik qatlamlari | Шарів глибини | наклон
+gfx.shader | b | 1 | L | x,h | Glass and light shaders | Шейдеры стекла и света | Shisha va yorug‘lik sheyderlari | Шейдери скла та світла | преломление
+gfx.fps | n:0:240:5:fps | 0 | L | x | Frame limit (0 = maximum) | Предел кадров (0 = максимум) | Kadr chegarasi (0 = maksimum) | Межа кадрів (0 = максимум) | fps гц
+gfx.counter | b | 0 | L | x | Frame counter | Счётчик кадров | Kadr hisoblagichi | Лічильник кадрів | fps
+
+# safe | Lock and hidden apps | Замок и скрытое | Qulf va yashirin | Замок і приховане
+lock.on | b | 0 | L | s,x | Lock the home screen | Замок от случайных правок | Stolni qulflash | Замок від випадкових змін | ребёнок закрыть
+lock.by | e:lockby | tap | L | x | How it is unlocked | Чем открывать замок | Qulf nima bilan ochiladi | Чим відкривати замок | pin отпечаток
+hidden.lock | b | 0 | L | x | Hidden apps behind the phone PIN | Скрытые приложения под PIN телефона | Yashirin ilovalar PIN ostida | Приховані застосунки під PIN телефону | отпечаток
+
+# music | Music | Музыка | Musiqa | Музика
+music.colors | b | 1 | LI | x | Colors from the cover | Цвета из обложки | Muqovadagi ranglar | Кольори з обкладинки | плеер
+@box music | fill=surface alpha=80 r=24 | LI | x | Player | Плеер | Pleyer | Плеєр
+
+# easy | Simple mode and holidays | Простой режим и праздники | Oddiy rejim va bayramlar | Простий режим і свята
+easy.on | b | 0 | L | x,s | Simple mode with large icons | Простой режим с крупными значками | Katta belgili oddiy rejim | Простий режим із великими значками | пожилые бабушка
+easy.call | b | 0 | L | x,if:easy.on=1 | A tap on a photo calls at once | Касание фото сразу звонит | Rasmga teginish darrov qo‘ng‘iroq qiladi | Дотик до фото одразу телефонує | звонок близкие
+hol.on | b | 0 | L | x | Holiday themes on their dates | Праздничные темы по датам | Sanalar bo‘yicha bayram mavzulari | Святкові теми за датами | новый год
+hol.from | t | 12-20 | L | x,if:hol.on=1 | From, month-day | С какого дня, месяц-день | Qaysi kundan, oy-kun | З якого дня, місяць-день | дата
+hol.to | t | 01-10 | L | x,if:hol.on=1 | Until, month-day | По какой день, месяц-день | Qaysi kungacha, oy-kun | По який день, місяць-день | дата
+hol.theme | t | newyear | L | x,if:hol.on=1 | Holiday theme | Праздничная тема | Bayram mavzusi | Святкова тема | стиль

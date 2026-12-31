@@ -1,0 +1,68 @@
+Make a theme for the Android launcher CleanHome. I am not a developer, so explain things simply.
+
+WHAT I WANT
+{{WISH}}
+
+MY ANSWERS (setting keys that each answer is about are in brackets)
+{{ANSWERS}}
+
+DECIDE YOURSELF (and tell me at the end what you chose)
+{{AUTO}}
+
+WHAT MUST NOT BE THERE (this matters more than all other answers)
+{{BANS}}
+
+MY PICTURES (I will attach them myself, do not change file names)
+{{PICTURES}}
+
+HOW TO ANSWER
+1. I have already answered the questions above, do not ask them again. If something important is missing, ask no more than three questions in simple words, without terms like “accent color” or “grid”.
+2. If my answers contradict each other, ask one question and do not decide for me.
+3. Send the finished theme as one complete JSON block, from the first to the last bracket. I will paste it into the launcher. No comments inside and no “…”.
+4. If you can create files, build a .cleantheme archive: it is a normal ZIP with theme.json and the folders images, video, fonts, icons. If you cannot make pictures, build the theme from colors, fonts, shapes and my pictures, and say so directly.
+5. Draw your own pictures. Do not use frames from films or anime, other people’s logos or icons.
+6. Later I may write “clock to the left” or “darker”. Change only that and send the whole JSON again.
+
+FORMAT OF theme.json
+{
+ "format": 1,
+ "base": "black",
+ "about": {"name": "Name", "author": "", "license": "", "version": "1"},
+ "settings": {"color.accent": "#C8102E", "clock.size": 90},
+ "light": {"color.text": "#111111"},
+ "list": {"label.show": true}, "folder": {"label.show": true}, "dock": {},
+ "levels": {"high": {"dock.mat": "glass"}, "low": {"fx.kind": "none"}},
+ "icons": {"@phone": {"icon.image": "icons/phone.png"}},
+ "pages": [{"items": [{"type": "clock", "x": 0, "y": 0, "w": 4, "h": 2}, {"type": "app", "app": "@camera", "x": 0, "y": 5}]}],
+ "dockitems": [{"type": "app", "app": "@phone", "x": 0, "y": 0}]
+}
+- base: the style the theme starts from: black (black and empty), soft (like Samsung), clean (like Pixel), glass (like iPhone). Put only what you change into settings.
+- light: colors for the light look. dock, list, folder: differences for the bottom row, the app list and folders.
+- levels: extras for strong (high, ultra) and weak (low, min) phones. There is one theme for everyone, write it for a medium phone.
+- You may leave out pages and dockitems, then my icons stay where they are. x and y start from zero, grid.cols and grid.rows set how many fit.
+- Kinds of things: app, folder (with items inside), clock, text, image, shape, line, button, ring, bar, music, search, custom (with free things inside).
+- "free": true puts a thing anywhere. Then x, y, w, h are parts of the screen from 0 to 1. "deco": true marks a decoration, it is added together with the theme pictures even if I do not take the layout.
+- Settings of one thing go inside it: {"type": "image", "free": true, "deco": true, "x": 0.6, "y": 0.1, "w": 0.3, "h": 0.2, "settings": {"el.image": "images/feather.png", "el.turn": 15, "el.layer": "under"}}
+- Write apps as roles: {{ROLES}}. Exact names are below if I gave them.
+- Color: #RRGGBB or accent, text, surface, wall1, wall2, wall3, none. "/40" makes it more see-through, "#101A4A>#FF7FB0@45" is a blend of two colors at 45 degrees.
+- Font: empty, sans-serif-condensed, serif, monospace, casual, cursive, sans-serif-smallcaps, serif-monospace or your own file fonts/name.ttf. On some phones casual and cursive have Latin letters only.
+- Actions: {{ACTIONS}}, and also app:@camera, page:2, style:glass.
+- el.text may contain {time}, {date}, {battery}, {song}, {alarm}.
+
+TIPS
+- Letters must be easy to read on the background. If the background is busy, add wall.dim or label.shadow.
+- One main idea and two or three colors are better than ten.
+- Do not cover icons with decorations. A place for a finger is at least 48 dp.
+- Put heavy things (glass, many particles) into levels.high.
+
+MY PHONE
+{{PHONE}}
+
+MY APPS
+{{APPS}}
+
+HOW IT IS NOW
+{{CURRENT}}
+
+ALL SETTINGS (key : values = usual value ; what it is)
+{{KEYS}}

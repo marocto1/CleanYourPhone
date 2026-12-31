@@ -1,0 +1,64 @@
+{
+ "format": 1,
+ "about": {
+  "name": "black"
+ },
+ "settings": {
+  "icon.size": 54
+ },
+ "light": {
+  "color.accent": "#111113",
+  "color.text": "#111113",
+  "color.surface": "#FFFFFF",
+  "wall.fill": "#F3F3F5",
+  "list.fill": "#F6F6F8",
+  "icon.monofg": "#111113",
+  "icon.monobg": "#E4E4E8",
+  "icon.platecolor": "#FFFFFF"
+ },
+ "list": {
+  "label.show": true
+ },
+ "folder": {
+  "label.show": true
+ },
+ "pages": [
+  {
+   "items": [
+    {
+     "type": "clock",
+     "x": 0,
+     "y": 0,
+     "w": 4,
+     "h": 2
+    }
+   ]
+  }
+ ],
+ "dockitems": [
+  {
+   "type": "app",
+   "app": "@phone",
+   "x": 0,
+   "y": 0
+  },
+  {
+   "type": "app",
+   "app": "@messages",
+   "x": 1,
+   "y": 0
+  },
+  {
+   "type": "app",
+   "app": "@browser",
+   "x": 2,
+   "y": 0
+  },
+  {
+   "type": "app",
+   "app": "@camera",
+   "x": 3,
+   "y": 0
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+%text
+font | f | | | Font | Шрифт | Shrift | Шрифт | ttf otf буквы
+size | n:6:260:0.5:dp | 14 | | Text size | Размер букв | Harf o‘lchami | Розмір літер | крупнее
+weight | n:100:900:100: | 400 | | Thickness | Толщина букв | Harf qalinligi | Товщина літер | жирный тонкий
+italic | b | 0 | | Slanted | Наклонные буквы | Qiya harflar | Похилі літери | курсив
+color | c | text | | Text color | Цвет букв | Harf rangi | Колір літер | градиент
+track | n:-15:60:1:% | 0 | | Space between letters | Промежуток между буквами | Harflar orasi | Проміжок між літерами | разрядка
+case | e:case | none | | Large and small letters | Большие и маленькие буквы | Katta va kichik harflar | Великі й малі літери | регистр
+shadow | n:0:30:0.5:dp | 0 | | Shadow under letters | Тень под буквами | Harf soyasi | Тінь під літерами |
+shcolor | c | #000000/60 | if:.shadow>0 | Letter shadow color | Цвет тени букв | Harf soyasi rangi | Колір тіні літер | свечение
+%box
+fill | c | surface | | Color | Цвет подложки | Rang | Колір | градиент фон
+alpha | n:0:100:1:% | 100 | | How dense it is | Насколько плотный цвет | Rang quyuqligi | Наскільки щільний колір | прозрачность
+mat | e:mat | plain | | Material | Из чего сделано | Nimadan yasalgan | З чого зроблено | стекло размытие
+r1 | n:0:100:1:dp | 0 | | Top left corner | Левый верхний угол | Yuqori chap burchak | Лівий верхній кут | скругление
+r2 | n:0:100:1:dp | 0 | | Top right corner | Правый верхний угол | Yuqori o‘ng burchak | Правий верхній кут | скругление
+r3 | n:0:100:1:dp | 0 | | Bottom right corner | Правый нижний угол | Past o‘ng burchak | Правий нижній кут | скругление
+r4 | n:0:100:1:dp | 0 | | Bottom left corner | Левый нижний угол | Past chap burchak | Лівий нижній кут | скругление
+line | n:0:10:0.5:dp | 0 | | Outline | Обводка | Chegara chizig‘i | Обведення | рамка
+lcolor | c | text/40 | if:.line>0 | Outline color | Цвет обводки | Chegara rangi | Колір обведення | рамка
+shadow | n:0:40:1:dp | 0 | | Shadow | Тень | Soya | Тінь |
+pic | p | | x | Picture instead of color | Картинка вместо цвета | Rang o‘rniga rasm | Картинка замість кольору | фон

@@ -1,0 +1,68 @@
+CleanHome Android launcheri uchun mavzu yasab ber. Men dasturchi emasman, shuning uchun sodda tushuntir.
+
+MEN NIMA XOHLAYMAN
+{{WISH}}
+
+JAVOBLARIM (qavs ichida javobga tegishli sozlama kalitlari)
+{{ANSWERS}}
+
+O‘ZING HAL QIL (oxirida nimani tanlaganingni yoz)
+{{AUTO}}
+
+NIMA UMUMAN BO‘LMASLIGI KERAK (bu boshqa barcha javoblardan muhimroq)
+{{BANS}}
+
+RASMLARIM (xabarga o‘zim biriktiraman, fayl nomlarini o‘zgartirib bo‘lmaydi)
+{{PICTURES}}
+
+QANDAY JAVOB BERISH KERAK
+1. Yuqoridagi savollarga javob berganman, qayta so‘rama. Muhim narsa yetishmasa, sodda so‘zlar bilan ko‘pi bilan uchta savol ber.
+2. Javoblarim bir-biriga zid bo‘lsa, bitta savol ber va men uchun hal qilma.
+3. Tayyor mavzuni bitta to‘liq JSON bloki qilib yubor, birinchi qavsdan oxirgisigacha. Men uni launcherga qo‘yaman. Ichida izoh va uch nuqta bo‘lmasin.
+4. Fayl yarata olsang, .cleantheme arxivini tayyorla: bu oddiy ZIP, ichida theme.json va images, video, fonts, icons jildlari. Rasm chiza olmasang, mavzuni ranglar, shriftlar, shakllar va mening rasmlarimdan yig‘ va buni ochiq ayt.
+5. Rasmlarni o‘zing chiz. Film va anime kadrlari, birovning logotip va belgilarini olma.
+6. Keyin men «soat chaproq» yoki «qorong‘iroq» deb yozishim mumkin. Faqat shuni o‘zgartir va JSON’ni yana to‘liq yubor.
+
+theme.json FORMATI
+{
+ "format": 1,
+ "base": "black",
+ "about": {"name": "Nomi", "author": "", "license": "", "version": "1"},
+ "settings": {"color.accent": "#C8102E", "clock.size": 90},
+ "light": {"color.text": "#111111"},
+ "list": {"label.show": true}, "folder": {"label.show": true}, "dock": {},
+ "levels": {"high": {"dock.mat": "glass"}, "low": {"fx.kind": "none"}},
+ "icons": {"@phone": {"icon.image": "icons/phone.png"}},
+ "pages": [{"items": [{"type": "clock", "x": 0, "y": 0, "w": 4, "h": 2}, {"type": "app", "app": "@camera", "x": 0, "y": 5}]}],
+ "dockitems": [{"type": "app", "app": "@phone", "x": 0, "y": 0}]
+}
+- base: mavzu asos qilib oladigan uslub: black (qora, bo‘sh), soft (Samsung kabi), clean (Pixel kabi), glass (iPhone kabi). settings ichiga faqat o‘zgartirganingni yoz.
+- light: yorug‘ mavzu ranglari. dock, list, folder: pastki qator, ilovalar ro‘yxati va jildlar farqlari.
+- levels: kuchli (high, ultra) va kuchsiz (low, min) telefonlar uchun qo‘shimchalar. Mavzu hamma uchun bitta, uni o‘rtacha telefon uchun yoz.
+- pages va dockitems yozilmasa ham bo‘ladi, unda belgilarim joyida qoladi. x va y noldan sanaladi, nechta sig‘ishini grid.cols va grid.rows belgilaydi.
+- Narsa turlari: app, folder (ichida items), clock, text, image, shape, line, button, ring, bar, music, search, custom (ichida erkin narsalar).
+- "free": true narsani istalgan joyga qo‘yadi. Unda x, y, w, h: ekranning 0 dan 1 gacha ulushi. "deco": true bezakni bildiradi, joylashuvni olmasam ham u mavzu rasmlari bilan birga qo‘yiladi.
+- Narsaning sozlamalari uning ichida yoziladi: {"type": "image", "free": true, "deco": true, "x": 0.6, "y": 0.1, "w": 0.3, "h": 0.2, "settings": {"el.image": "images/feather.png", "el.turn": 15, "el.layer": "under"}}
+- Ilovalarni rollar bilan yoz: {{ROLES}}. Aniq nomlarini bergan bo‘lsam, ular quyida.
+- Rang: #RRGGBB yoki accent, text, surface, wall1, wall2, wall3, none. "/40" uni shaffofroq qiladi, "#101A4A>#FF7FB0@45" ikki rangning 45 burchak ostidagi o‘tishi.
+- Shrift: bo‘sh, sans-serif-condensed, serif, monospace, casual, cursive, sans-serif-smallcaps, serif-monospace yoki o‘z faylimiz fonts/nom.ttf.
+- Amallar: {{ACTIONS}}, shuningdek app:@camera, page:2, style:glass.
+- el.text ichida {time}, {date}, {battery}, {song}, {alarm} yozish mumkin.
+
+MASLAHATLAR
+- Harflar fonda oson o‘qilishi kerak. Fon ola-bula bo‘lsa, wall.dim yoki label.shadow qo‘sh.
+- Bitta asosiy g‘oya va ikki-uch rang o‘ntasidan yaxshi.
+- Belgilarni bezak bilan yopma. Barmoq uchun joy kamida 48 dp.
+- Og‘ir narsalarni (shisha, ko‘p zarra) levels.high ichiga qo‘y.
+
+TELEFONIM
+{{PHONE}}
+
+ILOVALARIM
+{{APPS}}
+
+HOZIR QANDAY
+{{CURRENT}}
+
+BARCHA SOZLAMALAR (kalit : qiymatlar = odatiy qiymat ; bu nima)
+{{KEYS}}

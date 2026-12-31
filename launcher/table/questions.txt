@@ -1,0 +1,268 @@
+; * тема | en | ru | uz | uk
+; ? id | режим | ключи | m = можно несколько | когда спрашивать | en | ru | uz | uk
+; - id | что ставить | картинка | en | ru | uz | uk
+* main | Main | Главное | Asosiy | Головне
+? about | fast | | | | What should be the main thing in the theme? | Что должно быть главным в теме? | Mavzuda asosiy narsa nima bo‘lsin? | Що має бути головним у темі?
+- anime | | | Anime | Аниме | Anime | Аніме
+- game | | | A game | Игра | O‘yin | Гра
+- car | | | Cars | Машина | Mashina | Машина
+- nature | | | Nature | Природа | Tabiat | Природа
+- space | | | Space | Космос | Koinot | Космос
+- color | | | Just a color | Просто цвет | Shunchaki rang | Просто колір
+? color | fast | color.accent wall.c1 wall.c2 | | | What is the main color? | Какой цвет главный? | Asosiy rang qaysi? | Який колір головний?
+- red | color.accent=#E5484D | color:#E5484D | Red | Красный | Qizil | Червоний
+- orange | color.accent=#F28C28 | color:#F28C28 | Orange | Оранжевый | To‘q sariq | Помаранчевий
+- yellow | color.accent=#F2C94C | color:#F2C94C | Yellow | Жёлтый | Sariq | Жовтий
+- green | color.accent=#46A758 | color:#46A758 | Green | Зелёный | Yashil | Зелений
+- blue | color.accent=#3E7BFA | color:#3E7BFA | Blue | Синий | Ko‘k | Синій
+- violet | color.accent=#8E6CEF | color:#8E6CEF | Purple | Фиолетовый | Binafsha | Фіолетовий
+- pink | color.accent=#F06EA9 | color:#F06EA9 | Pink | Розовый | Pushti | Рожевий
+- white | color.accent=#F5F5F5 | color:#F5F5F5 | White | Белый | Oq | Білий
+- black | color.accent=#1A1A1D | color:#1A1A1D | Black | Чёрный | Qora | Чорний
+? light | fast | color.theme color.surface color.text wall.fill | | | Should the theme be dark or light? | Тема тёмная или светлая? | Mavzu qorong‘imi yoki yorug‘mi? | Тема темна чи світла?
+- dark | color.theme=dark | theme:dark | Dark | Тёмная | Qorong‘i | Темна
+- light | color.theme=light | theme:light | Light | Светлая | Yorug‘ | Світла
+- system | color.theme=system | theme:auto | As in the phone | Как в телефоне | Telefondagidek | Як у телефоні
+? mood | normal | | m | | What mood do you want? | Какое нужно настроение? | Qanday kayfiyat kerak? | Який потрібен настрій?
+- calm | | | Calm | Спокойное | Sokin | Спокійний
+- dark | | | Gloomy | Мрачное | Ma’yus | Похмурий
+- fun | | | Cheerful | Весёлое | Quvnoq | Веселий
+- rich | | | Expensive | Дорогое | Hashamatli | Дорогий
+- cute | | | Cute | Милое | Yoqimtoy | Милий
+- bold | | | Daring | Дерзкое | Jasur | Зухвалий
+? much | normal | grid.cols grid.rows label.show dots.show | | | Should the screen be almost empty or full of things? | Экран почти пустой или на нём много всего? | Ekran deyarli bo‘shmi yoki ko‘p narsa bo‘lsinmi? | Екран майже порожній чи на ньому багато всього?
+- few | | busy:few | Almost empty | Почти пустой | Deyarli bo‘sh | Майже порожній
+- mid | | busy:mid | Something in between | Средне | O‘rtacha | Середньо
+- many | | busy:many | A lot | Много всего | Ko‘p narsa | Багато всього
+? icons | normal | icon.mono icon.monofg icon.monobg icon.tint icon.tintpower | | | What should app icons be like? | Какими сделать значки приложений? | Ilova belgilari qanday bo‘lsin? | Якими зробити значки застосунків?
+- color | icon.mono=false | icons:color | Leave them colorful | Оставить цветными | Rangli qolsin | Лишити кольоровими
+- mono | icon.mono=true | icons:mono | Make them one color | Сделать одного цвета | Bir xil rangda | Зробити одного кольору
+- draw | | icons:draw | Draw them to match the theme | Нарисовать в стиле темы | Mavzuga mos chizilsin | Намалювати в стилі теми
+? clock | normal | clock.size | | | What clock do you want? | Какие нужны часы? | Qanday soat kerak? | Який потрібен годинник?
+- big | clock.size=96 | clock:big | Big | Большие | Katta | Великий
+- small | clock.size=44 | clock:small | Small | Маленькие | Kichik | Маленький
+- none | | clock:none | No clock | Без часов | Soatsiz | Без годинника
+? letters | normal | clock.font label.font date.font ftitle.font etext.font | | | What should the letters look like? | Какими сделать буквы? | Harflar qanday bo‘lsin? | Якими зробити літери?
+- plain | | font: | Ordinary | Обычные | Oddiy | Звичайні
+- hand | label.font=casual | font:casual | Handwritten | Как от руки | Qo‘lda yozilgandek | Як від руки
+- old | label.font=serif | font:serif | Old-fashioned | Старинные | Qadimiy | Старовинні
+- game | label.font=monospace | font:monospace | Like in a game | Как в игре | O‘yindagidek | Як у грі
+? pics | normal | wall.image el.image folder.pic list.pic | | | Do you have your own pictures for the theme? Say where to put them. | Есть свои картинки для темы? Напиши, куда их поставить. | Mavzu uchun o‘z rasmlaringiz bormi? Ularni qayerga qo‘yishni yozing. | Є свої картинки для теми? Напиши, куди їх поставити.
+- none | | | No, I have none | Нет своих | O‘zimniki yo‘q | Своїх немає
+? ban | normal | | m | | What should definitely not be there? | Чего точно не должно быть? | Nima umuman bo‘lmasligi kerak? | Чого точно не має бути?
+- bright | | | Bright colors | Ярких цветов | Yorqin ranglar | Яскравих кольорів
+- move | | | Things moving by themselves | Движения самого по себе | O‘zidan-o‘zi harakat | Руху самого по собі
+- thin | | | Small letters | Мелких букв | Mayda harflar | Дрібних літер
+- people | | | Faces and characters | Лиц и персонажей | Yuzlar va qahramonlar | Облич і персонажів
+- sound | | | Sounds | Звуков | Tovushlar | Звуків
+
+* idea | The idea | Идея | G‘oya | Ідея
+? inspire | deep | | | | What gave you the idea? For example: a film, a song, a place. | Что вдохновило? Например: фильм, песня, место. | Sizni nima ilhomlantirdi? Masalan: film, qo‘shiq, joy. | Що надихнуло? Наприклад: фільм, пісня, місце.
+? things | deep | el.image el.shape | | | Which things must be shown? For example: a sword, a moon, a cat. | Какие предметы обязательно показать? Например: меч, луна, кот. | Qaysi narsalar albatta ko‘rinsin? Masalan: qilich, oy, mushuk. | Які речі обов’язково показати? Наприклад: меч, місяць, кіт.
+? alike | deep | | | about=anime/game/car | Should it look just like the original or only hint at it? | Сделать похоже на оригинал или только намёк? | Asliga o‘xshasinmi yoki faqat ishora bo‘lsinmi? | Зробити схоже на оригінал чи лише натяк?
+- same | | | As close as possible | Как можно ближе | Iloji boricha yaqin | Якомога ближче
+- hint | | | Only a hint | Только намёк | Faqat ishora | Лише натяк
+? scene | deep | wall.kind | | | What picture should you see when you turn the phone on? | Какая картина перед глазами, когда включаешь телефон? | Telefonni yoqqanda ko‘z oldingizda qanday manzara bo‘lsin? | Яка картина перед очима, коли вмикаєш телефон?
+
+* colors | Colors | Цвета | Ranglar | Кольори
+? second | deep | color.surface wall.c2 wall.c3 icon.monobg | | | Is there a second color? | Нужен ли второй цвет? | Ikkinchi rang kerakmi? | Чи потрібен другий колір?
+- no | | | No, one is enough | Нет, хватит одного | Yo‘q, bittasi yetarli | Ні, вистачить одного
+- black | color.surface=#141416 | color:#141416 | Black | Чёрный | Qora | Чорний
+- white | color.surface=#F7F7F9 | color:#F7F7F9 | White | Белый | Oq | Білий
+- gray | color.surface=#2B2D31 | color:#7A7D85 | Gray | Серый | Kulrang | Сірий
+- gold | wall.c2=#C9A24B | color:#C9A24B | Gold | Золотой | Oltin | Золотий
+- blue | wall.c2=#27407A | color:#27407A | Deep blue | Тёмно-синий | To‘q ko‘k | Темно-синій
+? strong | deep | wall.sat icon.sat | | | Should colors be bright or soft? | Цвета яркие или приглушённые? | Ranglar yorqinmi yoki xirami? | Кольори яскраві чи приглушені?
+- bright | wall.sat=130 | color:#FF3D71,#FFC400,#00C2FF | Bright | Яркие | Yorqin | Яскраві
+- soft | wall.sat=65 | color:#A98C93,#B8AE8E,#8BA3AC | Soft | Приглушённые | Xira | Приглушені
+? point | deep | dots.active note.color el.fill date.color | | | What color should mark important things? For example: new messages. | Каким цветом выделять важное? Например: новые сообщения. | Muhim narsalar qaysi rangda ajralsin? Masalan: yangi xabarlar. | Яким кольором виділяти важливе? Наприклад: нові повідомлення.
+- main | note.color=accent | | The main color | Главным цветом | Asosiy rangda | Головним кольором
+- red | note.color=#FF3B30 | color:#FF3B30 | Red | Красным | Qizil | Червоним
+- none | note.kind=off | | Nothing needs marking | Ничего не выделять | Hech narsa ajratilmasin | Нічого не виділяти
+? hate | deep | | m | | Which color do you dislike? | Какой цвет не нравится? | Qaysi rang yoqmaydi? | Який колір не подобається?
+- red | | color:#E5484D | Red | Красный | Qizil | Червоний
+- yellow | | color:#F2C94C | Yellow | Жёлтый | Sariq | Жовтий
+- green | | color:#46A758 | Green | Зелёный | Yashil | Зелений
+- blue | | color:#3E7BFA | Blue | Синий | Ko‘k | Синій
+- pink | | color:#F06EA9 | Pink | Розовый | Pushti | Рожевий
+- brown | | color:#8A5A3B | Brown | Коричневый | Jigarrang | Коричневий
+? evening | deep | color.theme color.from color.to wall.night | | | Should the theme get darker in the evening? | Делать тему темнее вечером? | Kechqurun mavzu qoraysinmi? | Робити тему темнішою ввечері?
+- yes | color.theme=time | theme:auto | Yes, in the evening | Да, вечером | Ha, kechqurun | Так, увечері
+- no | | | No, always the same | Нет, всегда одинаково | Yo‘q, doim bir xil | Ні, завжди однаково
+
+* wall | Background | Фон | Fon | Тло
+? walltype | deep | wall.kind wall.fill wall.art wall.image wall.video | | | What should be behind the icons? | Что должно быть за значками? | Belgilar ortida nima bo‘lsin? | Що має бути за значками?
+- photo | wall.kind=picture | wall:photo | A photo | Фото | Surat | Фото
+- draw | wall.kind=picture | wall:draw | A drawing | Рисунок | Chizma | Малюнок
+- pattern | wall.kind=art | wall:pattern | A pattern | Узор | Naqsh | Візерунок
+- color | wall.kind=color | wall:color | One color | Один цвет | Bitta rang | Один колір
+? wallfrom | deep | wall.image | | walltype!=color | Who makes the background? | Кто сделает фон? | Fonni kim tayyorlaydi? | Хто зробить тло?
+- mine | | | I have my own | У меня есть свой | O‘zimda bor | У мене є своє
+- ai | | | Let the AI draw it | Пусть нарисует ИИ | AI chizsin | Нехай намалює ШІ
+? wallsame | deep | wall.scroll wall.kind | | | Should all pages have the same background? | Фон на всех страницах одинаковый? | Hamma sahifada fon bir xilmi? | Тло на всіх сторінках однакове?
+- same | | | The same | Одинаковый | Bir xil | Однакове
+- slide | wall.scroll=60 | | One long picture across pages | Одна длинная картинка на все | Hammasiga bitta uzun rasm | Одна довга картинка на всі
+- each | | | Each page has its own | У каждой свой | Har birida o‘ziniki | У кожної своє
+? walldim | deep | wall.dim wall.blur | | walltype!=color | Should the background be darker so the letters are easy to read? | Сделать фон темнее, чтобы буквы легко читались? | Harflar oson o‘qilishi uchun fon qoraytirilsinmi? | Зробити тло темнішим, щоб літери легко читалися?
+- no | wall.dim=0 | | Leave it as it is | Оставить как есть | Shundayligicha qolsin | Лишити як є
+- some | wall.dim=20 | | A little | Немного | Biroz | Трохи
+- much | wall.dim=45 | | A lot | Сильно | Ko‘proq | Сильно
+
+* icons | Icons | Значки | Belgilar | Значки
+? shape | deep | icon.shape icon.r1 icon.r2 icon.r3 icon.r4 | | | What shape should the icons be? | Какой формы сделать значки? | Belgilar qanday shaklda bo‘lsin? | Якої форми зробити значки?
+- circle | icon.shape=circle | shape:circle | Round | Круглые | Yumaloq | Круглі
+- squircle | icon.shape=squircle | shape:squircle | Square with soft corners | Квадратные с мягкими углами | Yumshoq burchakli kvadrat | Квадратні з м’якими кутами
+- square | icon.shape=square | shape:square | Square with sharp corners | Квадратные с острыми углами | O‘tkir burchakli kvadrat | Квадратні з гострими кутами
+- drop | icon.shape=drop | shape:drop | A drop | Капля | Tomchi | Крапля
+- petal | icon.shape=petal | shape:petal | A petal | Лепесток | Gulbarg | Пелюстка
+- hexagon | icon.shape=hexagon | shape:hexagon | Honeycomb | Соты | Asalari katagi | Стільники
+- star | icon.shape=star | shape:star | A star | Звезда | Yulduz | Зірка
+? size | deep | icon.size label.size | | | How big should the icons be? | Какого размера значки? | Belgilar qanchalik katta bo‘lsin? | Якого розміру значки?
+- small | icon.size=46 | cols:5 | Small | Маленькие | Kichik | Маленькі
+- mid | icon.size=56 | cols:4 | Medium | Средние | O‘rtacha | Середні
+- big | icon.size=68 | cols:3 | Big | Большие | Katta | Великі
+? row | deep | grid.cols | | | How many icons in one row? | Сколько значков в ряд? | Bir qatorda nechta belgi? | Скільки значків у ряд?
+- c3 | grid.cols=3 | cols:3 | 3 | 3 | 3 | 3
+- c4 | grid.cols=4 | cols:4 | 4 | 4 | 4 | 4
+- c5 | grid.cols=5 | cols:5 | 5 | 5 | 5 | 5
+- c6 | grid.cols=6 | cols:6 | 6 | 6 | 6 | 6
+? names | deep | label.show label.size label.color | | | Do icons need names under them? | Нужны ли названия под значками? | Belgilar ostida nomlar kerakmi? | Чи потрібні назви під значками?
+- yes | label.show=true | | Yes | Да | Ha | Так
+- no | label.show=false | | No | Нет | Yo‘q | Ні
+? edge | deep | icon.line icon.linecolor icon.shadow | m | | Should icons have a frame or a shadow? | Нужны ли значкам рамка или тень? | Belgilarga ramka yoki soya kerakmi? | Чи потрібні значкам рамка або тінь?
+- line | icon.line=1.5 | | A frame | Рамка | Ramka | Рамка
+- shadow | icon.shadow=8 | | A shadow | Тень | Soya | Тінь
+- none | icon.line=0 icon.shadow=0 | | Nothing | Ничего | Hech narsa | Нічого
+? special | deep | icon.image | | | Which apps need a special icon drawn? For example: phone, camera. | Для каких приложений нарисовать особый значок? Например: телефон, камера. | Qaysi ilovalarga alohida belgi chizilsin? Masalan: telefon, kamera. | Для яких застосунків намалювати особливий значок? Наприклад: телефон, камера.
+
+* clock | Clock | Часы | Soat | Годинник
+? cplace | deep | clock.align clock.valign | | clock!=none | Where should the clock be? | Где поставить часы? | Soat qayerda tursin? | Де поставити годинник?
+- topleft | clock.align=left clock.valign=top | | Top left | Сверху слева | Yuqori chapda | Згори ліворуч
+- top | clock.align=center clock.valign=top | clock:big | Top center | Сверху посередине | Yuqori o‘rtada | Згори посередині
+- mid | clock.align=center clock.valign=middle | clock:mid | In the middle of the screen | В середине экрана | Ekran o‘rtasida | Посередині екрана
+? cweight | deep | clock.weight | | clock!=none | Should the numbers be thin or thick? | Цифры тонкие или толстые? | Raqamlar ingichkami yoki qalinmi? | Цифри тонкі чи товсті?
+- thin | clock.weight=200 | clock:thin | Thin | Тонкие | Ingichka | Тонкі
+- mid | clock.weight=500 | clock:big | Medium | Средние | O‘rtacha | Середні
+- bold | clock.weight=800 | clock:bold | Thick | Толстые | Qalin | Товсті
+? cstack | deep | clock.stack clock.format | | clock!=none | How should the time be written? | Как написать время? | Vaqt qanday yozilsin? | Як написати час?
+- line | clock.stack=false | clock:big | In one line | В одну строку | Bir qatorda | В один рядок
+- stack | clock.stack=true | clock:stack | Hours above minutes | Часы над минутами | Soat daqiqa ustida | Години над хвилинами
+- words | clock.format=words | | In words | Словами | So‘z bilan | Словами
+? cdate | deep | date.show date.pattern date.above | | clock!=none | Do you need the date near the clock? | Нужна ли дата рядом с часами? | Soat yonida sana kerakmi? | Чи потрібна дата біля годинника?
+- yes | date.show=true | | Yes | Да | Ha | Так
+- no | date.show=false | | No | Нет | Yo‘q | Ні
+? ctap | deep | clock.tap | | clock!=none | What should open when you tap the clock? | Что открыть, если нажать на часы? | Soatni bossangiz nima ochilsin? | Що відкрити, якщо натиснути на годинник?
+- clock | clock.tap=clock | | Alarms | Будильник | Budilnik | Будильник
+- calendar | clock.tap=calendar | | Calendar | Календарь | Taqvim | Календар
+- none | clock.tap=none | | Nothing | Ничего | Hech narsa | Нічого
+
+* dock | Bottom row of icons | Нижний ряд значков | Pastki qator | Нижній ряд значків
+? dock | deep | dock.show dock.count | | | Do you need a row of icons at the bottom that is on every page? | Нужен ли внизу ряд значков, который виден на каждой странице? | Pastda har bir sahifada ko‘rinadigan belgilar qatori kerakmi? | Чи потрібен унизу ряд значків, видимий на кожній сторінці?
+- yes | dock.show=true | dock:bare | Yes | Да | Ha | Так
+- no | dock.show=false | dock:none | No | Нет | Yo‘q | Ні
+? dockapps | deep | dock.count | | dock!=no | Which apps should be there? For example: phone, camera. | Какие приложения там поставить? Например: телефон, камера. | U yerda qaysi ilovalar tursin? Masalan: telefon, kamera. | Які застосунки там поставити? Наприклад: телефон, камера.
+? dockbar | deep | dock.fill dock.alpha dock.mat | | dock!=no | Should there be a strip under them? | Нужна ли под ними полоска? | Ular ostida chiziq-tasma kerakmi? | Чи потрібна під ними смужка?
+- no | dock.alpha=0 | dock:bare | No | Нет | Yo‘q | Ні
+- yes | dock.alpha=80 | dock:solid | Yes | Да | Ha | Так
+? dockglass | deep | dock.mat dock.alpha | | dock!=no,dockbar!=no | Should the background be seen through the strip? | Видно ли фон сквозь полоску? | Tasma orqali fon ko‘rinsinmi? | Чи видно тло крізь смужку?
+- no | dock.mat=plain dock.alpha=100 | dock:solid | No | Нет | Yo‘q | Ні
+- blur | dock.mat=frost | dock:glass | Yes, a little cloudy | Да, мутновато | Ha, xiraroq | Так, каламутно
+- glass | dock.mat=glass | dock:glass | Yes, like glass | Да, как сквозь стекло | Ha, shisha kabi | Так, як крізь скло
+
+* folders | Folders | Папки | Jildlar | Папки
+? fview | deep | folder.view folder.shape folder.count | | | What does a closed folder look like? | Как выглядит закрытая папка? | Yopiq jild qanday ko‘rinadi? | Як виглядає закрита папка?
+- grid | folder.view=grid | folder:grid | Small icons inside | Маленькие значки внутри | Ichida kichik belgilar | Маленькі значки всередині
+- first | folder.view=first | folder:one | Like one icon | Как один значок | Bitta belgi kabi | Як один значок
+- thing | | folder:book | Like a thing from the theme | Как предмет из темы | Mavzudagi narsa kabi | Як предмет із теми
+? fopen | deep | folder.open folder.time folder.bounce fopen.mat | | | How should a folder open? | Как открывается папка? | Jild qanday ochilsin? | Як відкривається папка?
+- popup | folder.open=popup | | A small window | Небольшим окном | Kichik oyna bo‘lib | Невеликим вікном
+- full | folder.open=full | | Full screen | Во весь экран | Butun ekranga | На весь екран
+- sheet | folder.open=sheet | | From the bottom | Выезжает снизу | Pastdan chiqadi | Виїжджає знизу
+- book | folder.open=book | folder:book | Like a book | Как книга | Kitob kabi | Як книга
+? fthing | deep | folder.pic fopen.pic | | fview=thing | What thing should the folder look like? For example: a book, a box. | На какой предмет похожа папка? Например: книга, коробка. | Jild qaysi narsaga o‘xshasin? Masalan: kitob, quti. | На який предмет схожа папка? Наприклад: книга, коробка.
+
+* list | List of all apps | Список всех приложений | Barcha ilovalar ro‘yxati | Список усіх застосунків
+? lview | deep | list.view list.cols | | | How should all the apps be shown? | Как показать все приложения? | Barcha ilovalar qanday ko‘rsatilsin? | Як показати всі застосунки?
+- grid | list.view=grid | list:grid | In rows of icons | Рядами значков | Belgilar qatorida | Рядами значків
+- rows | list.view=rows | list:rows | As lines with names | Строчками с названиями | Nomli satrlar bilan | Рядками з назвами
+- pages | list.view=pages | list:grid | By pages | По страницам | Sahifalab | По сторінках
+? lback | deep | list.fill list.alpha list.mat list.pic | | | What should be behind the list? | Какой фон у списка? | Ro‘yxat foni qanday bo‘lsin? | Яке тло у списку?
+- solid | list.alpha=100 list.mat=plain | | One color | Один цвет | Bitta rang | Один колір
+- blur | list.mat=frost list.alpha=60 | | The desktop, cloudy | Стол, но мутный | Stol, lekin xira | Стіл, але каламутний
+- pic | | wall:draw | A picture from the theme | Картинка из темы | Mavzudan rasm | Картинка з теми
+? lletters | deep | list.index | | lview!=pages | Do you need letters at the side for quick jumps? | Нужны ли буквы сбоку, чтобы быстро перейти? | Tez o‘tish uchun yon tomonda harflar kerakmi? | Чи потрібні літери збоку, щоб швидко перейти?
+- yes | list.index=true | | Yes | Да | Ha | Так
+- no | list.index=false | | No | Нет | Yo‘q | Ні
+? lfind | deep | search.list search.show | | | Where should the search be? | Где сделать поиск? | Qidiruv qayerda bo‘lsin? | Де зробити пошук?
+- top | search.list=top | | At the top of the list | Вверху списка | Ro‘yxat tepasida | Угорі списку
+- bottom | search.list=bottom | | At the bottom of the list, near the finger | Внизу списка, ближе к пальцу | Ro‘yxat pastida, barmoqqa yaqin | Унизу списку, ближче до пальця
+- desk | search.show=bottom | | Right on the desktop | Прямо на столе | To‘g‘ridan-to‘g‘ri stolda | Просто на столі
+- none | search.list=none | | Not needed | Не нужен | Kerak emas | Не потрібен
+
+* deco | Decorations | Украшения | Bezaklar | Прикраси
+? decopics | deep | el.image fx.image | | | Which decorations do you want and where? For example: a feather in the corner. | Какие нужны украшения и где? Например: перо в углу. | Qanday bezaklar kerak va qayerda? Masalan: burchakda pat. | Які потрібні прикраси і де? Наприклад: перо в кутку.
+- none | | | None | Без украшений | Bezaksiz | Без прикрас
+? decomany | deep | | | decopics!=none | How many decorations? | Сколько украшений? | Nechta bezak? | Скільки прикрас?
+- one | | busy:few | One or two | Одно-два | Bir-ikkita | Одна-дві
+- few | | busy:mid | Several | Несколько | Bir nechta | Кілька
+- many | | busy:many | Many | Много | Ko‘p | Багато
+? decolayer | deep | el.layer | | decopics!=none | Should they be under the icons or on top? | Они под значками или сверху? | Ular belgilar ostidami yoki ustidami? | Вони під значками чи зверху?
+- under | el.layer=under | | Under the icons | Под значками | Belgilar ostida | Під значками
+- over | el.layer=over | | On top | Сверху | Ustida | Зверху
+? decotap | deep | el.tap el.pressed fx.touch | | decopics!=none | Should something happen when you touch a decoration? | Должно ли что-то происходить, если коснуться украшения? | Bezakka tekkanda biror narsa bo‘lsinmi? | Чи має щось відбуватися, якщо торкнутися прикраси?
+- no | el.tap=none | | No | Нет | Yo‘q | Ні
+- pic | | | The picture changes | Картинка меняется | Rasm o‘zgaradi | Картинка змінюється
+- open | | | Something opens | Что-то открывается | Biror narsa ochiladi | Щось відкривається
+? fly | deep | fx.kind fx.count | | | Should something fly across the screen? | Должно ли что-то летать по экрану? | Ekranda biror narsa uchib yursinmi? | Чи має щось літати по екрану?
+- none | fx.kind=none | | Nothing | Ничего | Hech narsa | Нічого
+- snow | fx.kind=snow | | Snow | Снег | Qor | Сніг
+- petals | fx.kind=petals | | Petals | Лепестки | Gulbarglar | Пелюстки
+- ash | fx.kind=ash | | Ash | Пепел | Kul | Попіл
+- stars | fx.kind=stars | | Stars | Звёзды | Yulduzlar | Зірки
+- rain | fx.kind=rain | | Rain | Дождь | Yomg‘ir | Дощ
+- fireflies | fx.kind=fireflies | | Fireflies | Светлячки | Yaltiroq qo‘ng‘izlar | Світлячки
+
+* move | Movement | Движение | Harakat | Рух
+? speed | deep | move.speed move.off pages.time list.time folder.time | | | How should everything move? | Как всё должно двигаться? | Hammasi qanday harakatlansin? | Як усе має рухатися?
+- fast | move.speed=150 | | Fast and sharp | Быстро и резко | Tez va keskin | Швидко й різко
+- soft | move.speed=100 | | Smoothly | Плавно | Silliq | Плавно
+- none | move.off=true | | No movement | Совсем без движения | Umuman harakatsiz | Зовсім без руху
+? openfx | deep | open.fx open.time | | speed!=none | How should an app open? | Как открывается приложение? | Ilova qanday ochilsin? | Як відкривається застосунок?
+- system | open.fx=system | | As in the phone | Как в телефоне | Telefondagidek | Як у телефоні
+- grow | open.fx=grow | | Grows out of the icon | Растёт из значка | Belgidan o‘sadi | Росте зі значка
+- book | open.fx=book | | Turns like a page | Переворачивается как страница | Sahifa kabi varaqlanadi | Перегортається як сторінка
+- burn | open.fx=burn | | Burns away | Сгорает | Yonib ketadi | Згоряє
+- scatter | open.fx=scatter | | Falls to pieces | Рассыпается | Sochilib ketadi | Розсипається
+? turn | deep | page.fx | | speed!=none | How should pages turn? | Как листаются страницы? | Sahifalar qanday varaqlansin? | Як гортаються сторінки?
+- slide | page.fx=slide | | Slide sideways | Едут вбок | Yonga suriladi | Їдуть убік
+- cube | page.fx=cube | | Like a cube | Как кубик | Kubik kabi | Як кубик
+- stack | page.fx=stack | | Like cards | Как карточки | Kartochkalar kabi | Як картки
+- wave | page.fx=wave | | Like a wave | Волной | To‘lqin kabi | Хвилею
+? vibe | deep | move.vibe | | | Should the phone vibrate when touched? | Вибрировать ли при касании? | Tekkanda telefon titrasinmi? | Чи вібрувати при дотику?
+- yes | move.vibe=50 | | A little | Немного | Biroz | Трохи
+- no | move.vibe=0 | | No | Нет | Yo‘q | Ні
+
+* gest | Gestures | Жесты | Imo-ishoralar | Жести
+? gdouble | deep | g.double | | | What should two quick taps on an empty place do? | Что сделать, если дважды быстро коснуться пустого места? | Bo‘sh joyga ikki marta tez tegsangiz nima bo‘lsin? | Що зробити, якщо двічі швидко торкнутися порожнього місця?
+- none | g.double=none | | Nothing | Ничего | Hech narsa | Нічого
+- lock | g.double=lock | | Turn the screen off | Погасить экран | Ekranni o‘chirish | Вимкнути екран
+- surprise | g.double=surprise | | Change the look | Сменить вид | Ko‘rinishni almashtirish | Змінити вигляд
+- torch | g.double=torch | | Flashlight | Фонарик | Fonar | Ліхтарик
+? gdown | deep | g.down | | | What should happen when you swipe down? | Что открыть, если провести вниз? | Pastga sursangiz nima ochilsin? | Що відкрити, якщо провести вниз?
+- shade | g.down=shade | | Notifications | Уведомления | Bildirishnomalar | Сповіщення
+- search | g.down=search | | Search | Поиск | Qidiruv | Пошук
+- quick | g.down=quick | | Quick switches | Быстрые кнопки телефона | Tezkor tugmalar | Швидкі кнопки телефона
+? gup | deep | g.up | | | What should happen when you swipe up? | Что открыть, если провести вверх? | Yuqoriga sursangiz nima ochilsin? | Що відкрити, якщо провести вгору?
+- list | g.up=list | | All apps | Все приложения | Barcha ilovalar | Усі застосунки
+- search | g.up=search | | Search | Поиск | Qidiruv | Пошук
+
+* use | Convenience | Удобство | Qulaylik | Зручність
+? hand | deep | search.list dock.side | | | Which hand do you hold the phone with? | Какой рукой держишь телефон? | Telefonni qaysi qo‘lda tutasiz? | Якою рукою тримаєш телефон?
+- right | | hand:right | Right | Правой | O‘ng | Правою
+- left | | hand:left | Left | Левой | Chap | Лівою
+- both | | hand:both | Both | Двумя | Ikkalasida | Двома
+? eyes | deep | label.size set.text icon.size | | | Can you see small letters well? | Хорошо ли видишь мелкие буквы? | Mayda harflarni yaxshi ko‘rasizmi? | Чи добре бачиш дрібні літери?
+- yes | | | Yes | Да | Ha | Так
+- no | label.size=15 set.text=115 | | I need them bigger | Нужны покрупнее | Kattaroq kerak | Потрібні більші
+? often | deep | dock.count | | | Which apps do you open most often? | Какие приложения открываешь чаще всего? | Qaysi ilovalarni eng ko‘p ochasiz? | Які застосунки відкриваєш найчастіше?
+? annoy | deep | | | | What annoys you about your screen now? | Что раздражает в нынешнем экране? | Hozirgi ekranda nima g‘ashingizga tegadi? | Що дратує в теперішньому екрані?

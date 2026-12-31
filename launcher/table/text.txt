@@ -1,0 +1,504 @@
+; id | en | ru | uz | uk      множественное: id+      список: id[]
+app | CleanHome | CleanHome | CleanHome | CleanHome
+lang_name | English | Русский | O‘zbekcha | Українська
+fonts[] | Phone font;Narrow;With serifs;Typewriter;Playful;Handwritten;Small capitals;Old typewriter | Как в телефоне;Узкий;С засечками;Как в коде;Весёлый;От руки;Маленькие заглавные;Печатная машинка | Telefondagidek;Tor;Kertikli;Kod kabi;Quvnoq;Qo‘lyozma;Kichik bosh harflar;Yozuv mashinkasi | Як у телефоні;Вузький;Із засічками;Як у коді;Веселий;Від руки;Зменшені великі;Друкарська машинка
+links[] | Main color;Text color;Card color;Background color 1;Background color 2;Background color 3 | Главный цвет;Цвет букв;Цвет карточек;Цвет фона 1;Цвет фона 2;Цвет фона 3 | Asosiy rang;Harf rangi;Kartochka rangi;Fon rangi 1;Fon rangi 2;Fon rangi 3 | Головний колір;Колір літер;Колір карток;Колір тла 1;Колір тла 2;Колір тла 3
+level_why[] | No shadows, plain colors. For very old phones;Simple shadows, still background;Shadows, light blur, a few particles;Blur, glass and a live background;Everything at once: thick glass, many particles | Без теней, ровные цвета. Для очень старых телефонов;Простые тени, фон стоит на месте;Тени, лёгкое размытие, немного частиц;Размытие, стекло и живой фон;Всё сразу: толстое стекло и много частиц | Soyasiz, tekis ranglar. Juda eski telefonlar uchun;Oddiy soyalar, fon qimirlamaydi;Soyalar, yengil xiralik, ozgina zarralar;Xiralik, shisha va jonli fon;Hammasi birga: qalin shisha va ko‘p zarralar | Без тіней, рівні кольори. Для дуже старих телефонів;Прості тіні, тло стоїть на місці;Тіні, легке розмиття, трохи часток;Розмиття, скло й живе тло;Усе одразу: товсте скло й багато часток
+num_hours | zero,one,two,three,four,five,six,seven,eight,nine,ten,eleven,twelve,thirteen,fourteen,fifteen,sixteen,seventeen,eighteen,nineteen,twenty,thirty,forty,fifty | ноль,один,два,три,четыре,пять,шесть,семь,восемь,девять,десять,одиннадцать,двенадцать,тринадцать,четырнадцать,пятнадцать,шестнадцать,семнадцать,восемнадцать,девятнадцать,двадцать,тридцать,сорок,пятьдесят | nol,bir,ikki,uch,to‘rt,besh,olti,yetti,sakkiz,to‘qqiz,o‘n,o‘n bir,o‘n ikki,o‘n uch,o‘n to‘rt,o‘n besh,o‘n olti,o‘n yetti,o‘n sakkiz,o‘n to‘qqiz,yigirma,o‘ttiz,qirq,ellik | нуль,один,два,три,чотири,п’ять,шість,сім,вісім,дев’ять,десять,одинадцять,дванадцять,тринадцять,чотирнадцять,п’ятнадцять,шістнадцять,сімнадцять,вісімнадцять,дев’ятнадцять,двадцять,тридцять,сорок,п’ятдесят
+num_minutes | zero,one,two,three,four,five,six,seven,eight,nine,ten,eleven,twelve,thirteen,fourteen,fifteen,sixteen,seventeen,eighteen,nineteen,twenty,thirty,forty,fifty | ноль,одна,две,три,четыре,пять,шесть,семь,восемь,девять,десять,одиннадцать,двенадцать,тринадцать,четырнадцать,пятнадцать,шестнадцать,семнадцать,восемнадцать,девятнадцать,двадцать,тридцать,сорок,пятьдесят | nol,bir,ikki,uch,to‘rt,besh,olti,yetti,sakkiz,to‘qqiz,o‘n,o‘n bir,o‘n ikki,o‘n uch,o‘n to‘rt,o‘n besh,o‘n olti,o‘n yetti,o‘n sakkiz,o‘n to‘qqiz,yigirma,o‘ttiz,qirq,ellik | нуль,одна,дві,три,чотири,п’ять,шість,сім,вісім,дев’ять,десять,одинадцять,дванадцять,тринадцять,чотирнадцять,п’ятнадцять,шістнадцять,сімнадцять,вісімнадцять,дев’ятнадцять,двадцять,тридцять,сорок,п’ятдесят
+num_sharp | o’clock | ровно | aniq | рівно
+notes+ | %d notification;%d notifications | %d уведомление;%d уведомления;%d уведомлений | %d ta bildirishnoma | %d сповіщення;%d сповіщення;%d сповіщень
+changed_n+ | %d change;%d changes | %d изменение;%d изменения;%d изменений | %d ta o‘zgarish | %d зміна;%d зміни;%d змін
+apps_n+ | %d app;%d apps | %d приложение;%d приложения;%d приложений | %d ta ilova | %d застосунок;%d застосунки;%d застосунків
+pics_n+ | %d picture;%d pictures | %d картинка;%d картинки;%d картинок | %d ta rasm | %d картинка;%d картинки;%d картинок
+widgets_n+ | %d widget;%d widgets | %d виджет;%d виджета;%d виджетов | %d ta vidjet | %d віджет;%d віджети;%d віджетів
+things_n+ | %d thing;%d things | %d вещь;%d вещи;%d вещей | %d ta narsa | %d річ;%d речі;%d речей
+answers_n+ | %d answer;%d answers | %d ответ;%d ответа;%d ответов | %d ta javob | %d відповідь;%d відповіді;%d відповідей
+left_n+ | %d question left;%d questions left | Остался %d вопрос;Осталось %d вопроса;Осталось %d вопросов | Yana %d ta savol | Лишилося %d питання;Лишилося %d питання;Лишилося %d питань
+
+; ---- общие слова ----
+done | Done | Готово | Tayyor | Готово
+cancel | Cancel | Отмена | Bekor qilish | Скасувати
+close | Close | Закрыть | Yopish | Закрити
+back | Back | Назад | Orqaga | Назад
+next | Next | Дальше | Keyingi | Далі
+skip | Skip | Пропустить | O‘tkazib yuborish | Пропустити
+undo | Undo | Отменить | Bekor qilish | Скасувати
+redo | Redo | Повторить | Qaytarish | Повторити
+undo_none | Nothing to undo | Отменять нечего | Bekor qiladigan narsa yo‘q | Скасовувати нічого
+redo_none | Nothing to redo | Повторять нечего | Qaytaradigan narsa yo‘q | Повторювати нічого
+delete | Delete | Удалить | O‘chirish | Видалити
+rename | Rename | Переименовать | Nomini o‘zgartirish | Перейменувати
+change | Change | Изменить | O‘zgartirish | Змінити
+copy | Copy | Скопировать | Nusxa olish | Скопіювати
+copied | Copied | Скопировано | Nusxa olindi | Скопійовано
+share | Share | Поделиться | Ulashish | Поділитися
+more | More | Ещё | Yana | Ще
+on | On | Включено | Yoqilgan | Увімкнено
+off | Off | Выключено | O‘chirilgan | Вимкнено
+all | All | Все | Hammasi | Усі
+nothing | Nothing | Ничего | Yo‘q | Нічого
+chosen | Chosen | Выбрано | Tanlangan | Вибрано
+saved | Saved | Сохранено | Saqlandi | Збережено
+save_no | Unable to save. Check free space and try again | Не получилось сохранить. Проверь свободное место и попробуй ещё раз | Saqlab bo‘lmadi. Bo‘sh joyni tekshirib, qayta urinib ko‘ring | Не вдалося зберегти. Перевір вільне місце й спробуй ще раз
+save_as | Save to a file | Сохранить в файл | Faylga saqlash | Зберегти у файл
+got_it | Got it | Понятно | Tushunarli | Зрозуміло
+given | Allowed | Разрешено | Ruxsat berilgan | Дозволено
+open_settings | Open phone settings | Открыть настройки телефона | Telefon sozlamalarini ochish | Відкрити налаштування телефона
+higher | Move up | Выше | Yuqoriga | Вище
+lower | Move down | Ниже | Pastga | Нижче
+picture | Picture | Картинка | Rasm | Картинка
+folder | Folder | Папка | Jild | Папка
+u_ms | %s ms | %s мс | %s ms | %s мс
+from_to | From %1$s to %2$s | От %1$s до %2$s | %1$s dan %2$s gacha | Від %1$s до %2$s
+need_number | Enter a number, for example 20 | Введи число, например 20 | Son kiriting, masalan 20 | Введи число, наприклад 20
+needs_new | This needs a newer Android | Для этого нужен Android поновее | Buning uchun yangiroq Android kerak | Для цього потрібен новіший Android
+fell | CleanHome closed by itself several times. The desktop is back in its last working state | CleanHome несколько раз закрылся сам. Стол вернулся к последнему рабочему виду | CleanHome bir necha marta o‘zi yopildi. Ish stoli oxirgi ishlagan holatiga qaytdi | CleanHome кілька разів закрився сам. Стіл повернувся до останнього робочого вигляду
+reading | Looking at the picture… | Смотрю на картинку… | Rasmga qarayapman… | Дивлюся на картинку…
+copying | Copying… | Копирую… | Nusxa olinmoqda… | Копіюю…
+
+; ---- стол ----
+app_gone | This app is no longer on the phone | Этого приложения больше нет на телефоне | Bu ilova endi telefonda yo‘q | Цього застосунку вже немає на телефоні
+app_no | Unable to open it on this phone | На этом телефоне это не открывается | Bu telefonda ochilmaydi | На цьому телефоні це не відкривається
+find | Search | Поиск | Qidirish | Пошук
+find_apps | Search apps | Поиск приложений | Ilovalarni qidirish | Пошук застосунків
+not_found | Nothing found | Ничего не нашлось | Hech narsa topilmadi | Нічого не знайшлося
+work | Work | Работа | Ish | Робота
+take_off | Take off the desktop | Убрать со стола | Ish stolidan olib tashlash | Прибрати зі столу
+uninstall | Uninstall | Удалить с телефона | Telefondan o‘chirish | Видалити з телефона
+about_app | About the app | О приложении | Ilova haqida | Про застосунок
+removed | Removed: %s | Убрано: %s | Olib tashlandi: %s | Прибрано: %s
+no_room | No free space here. Try another page | Здесь нет места. Попробуй другую страницу | Bu yerda joy yo‘q. Boshqa sahifani sinab ko‘ring | Тут немає місця. Спробуй іншу сторінку
+m_shortcuts | Quick actions | Быстрые действия | Tezkor amallar | Швидкі дії
+m_hide | Hide | Скрыть | Yashirish | Приховати
+m_home | Put on the desktop | На рабочий стол | Ish stoliga qo‘yish | На робочий стіл
+m_home_done | It is on the desktop now | Теперь на рабочем столе | Endi ish stolida | Тепер на робочому столі
+hid | Hidden: %s | Скрыто: %s | Yashirildi: %s | Приховано: %s
+open_app | Open an app | Открыть приложение | Ilovani ochish | Відкрити застосунок
+a_page | Page %s | Страница %s | %s-sahifa | Сторінка %s
+a_style | Style: %s | Стиль: %s | Uslub: %s | Стиль: %s
+a_mode | Mode: %s | Режим: %s | Rejim: %s | Режим: %s
+k_games | Games | Игры | O‘yinlar | Ігри
+k_audio | Music and sound | Музыка и звук | Musiqa va ovoz | Музика і звук
+k_video | Video | Видео | Video | Відео
+k_image | Photos | Фото | Fotosuratlar | Фото
+k_social | Chats and friends | Общение | Muloqot | Спілкування
+k_news | News | Новости | Yangiliklar | Новини
+k_maps | Maps and travel | Карты и поездки | Xarita va sayohat | Карти й поїздки
+k_work | Work and study | Работа и учёба | Ish va o‘qish | Робота й навчання
+k_access | Accessibility | Помощь и доступность | Qulaylik | Допомога й доступність
+k_phone | Phone tools | Телефон | Telefon | Телефон
+k_other | Other | Остальное | Boshqa | Інше
+i_app | App | Приложение | Ilova | Застосунок
+i_widget | Widget | Виджет | Vidjet | Віджет
+i_stack | Stack of widgets | Стопка виджетов | Vidjetlar to‘plami | Стос віджетів
+i_clock | Clock | Часы | Soat | Годинник
+i_text | Text | Надпись | Yozuv | Напис
+i_image | Picture | Картинка | Rasm | Картинка
+i_shape | Shape | Фигура | Shakl | Фігура
+i_line | Line | Линия | Chiziq | Лінія
+i_button | Button | Кнопка | Tugma | Кнопка
+i_ring | Ring | Кольцо | Halqa | Кільце
+i_bar | Strip | Полоска | Chiziqcha | Смужка
+i_music | Music | Музыка | Musiqa | Музика
+i_contact | Person | Человек | Odam | Людина
+i_search | Search bar | Строка поиска | Qidiruv satri | Рядок пошуку
+i_custom | Your own widget | Свой виджет | O‘z vidjetingiz | Свій віджет
+music_ask | Tap to show the song here | Нажми, чтобы здесь была песня | Qo‘shiq ko‘rinishi uchun bosing | Натисни, щоб тут була пісня
+music_none | Nothing is playing | Ничего не играет | Hech narsa ijro etilmayapti | Нічого не грає
+notes_title | Notifications | Уведомления | Bildirishnomalar | Сповіщення
+notes_why | Lets the launcher show dots on icons and the song that is playing. The texts stay on the phone | Тогда на значках появятся точки, а в виджете музыки песня. Тексты остаются в телефоне | Shunda belgilarda nuqtalar, musiqa vidjetida qo‘shiq ko‘rinadi. Matnlar telefonda qoladi | Тоді на значках з’являться крапки, а у віджеті музики пісня. Тексти лишаються в телефоні
+keys_title | Allow turning the screen off | Разреши гасить экран | Ekranni o‘chirishga ruxsat bering | Дозволь вимикати екран
+keys_why | Android allows this only through Accessibility. Turn on CleanHome there. The launcher does not read the screen | Android даёт это только через «Специальные возможности». Включи там CleanHome. Экран лаунчер не читает | Android buni faqat «Maxsus imkoniyatlar» orqali beradi. U yerda CleanHome’ni yoqing. Launcher ekranni o‘qimaydi | Android дає це лише через «Спеціальні можливості». Увімкни там CleanHome. Екран лаунчер не читає
+no_torch | The flashlight is busy or missing | Фонарик занят или его нет | Fonar band yoki yo‘q | Ліхтарик зайнятий або його немає
+no_number | No phone number here yet | Здесь ещё нет номера | Bu yerda hali raqam yo‘q | Тут ще немає номера
+no_right | Without permission this will not work | Без разрешения это не работает | Ruxsatsiz bu ishlamaydi | Без дозволу це не працює
+no_pin | The phone has no PIN or fingerprint, so anyone can open this | На телефоне нет ПИН-кода и отпечатка, поэтому открыть может любой | Telefonda PIN yoki barmoq izi yo‘q, shuning uchun istalgan kishi ochishi mumkin | На телефоні немає ПІН-коду й відбитка, тому відкрити може будь-хто
+locked | The desktop is locked from changes | Стол закрыт от изменений | Ish stoli o‘zgarishlardan qulflangan | Стіл закритий від змін
+unlock | Unlock | Открыть | Ochish | Відкрити
+unlocked | You can change the desktop again | Стол снова можно менять | Ish stolini yana o‘zgartirish mumkin | Стіл знову можна змінювати
+lock_done | The desktop is locked. Unlock it in the settings | Стол закрыт. Открыть можно в настройках | Ish stoli qulflandi. Sozlamalarda ochish mumkin | Стіл закрито. Відкрити можна в налаштуваннях
+lock_why | Icons stay in place and settings do not open by accident | Значки не сдвинуть, настройки случайно не открыть | Belgilar joyidan qimirlamaydi, sozlamalar tasodifan ochilmaydi | Значки не зрушити, налаштування випадково не відкрити
+
+; ---- настройки ----
+settings | Settings | Настройки | Sozlamalar | Налаштування
+find_set | Find a setting | Найти настройку | Sozlamani topish | Знайти налаштування
+find_none | Nothing about “%s”. Try another word, for example “icon” | Про «%s» ничего нет. Попробуй другое слово, например «значок» | «%s» haqida hech narsa yo‘q. Boshqa so‘zni sinang, masalan «belgi» | Про «%s» нічого немає. Спробуй інше слово, наприклад «значок»
+all_settings | All settings | Все настройки | Barcha sozlamalar | Усі налаштування
+all_on | %s settings, sorted below | Все %s, разложены ниже | %s ta, quyida tartiblangan | Усі %s, розкладені нижче
+all_off | Only the main ones now. There are %s in total | Сейчас только главные. Всего их %s | Hozir faqat asosiylari. Jami %s ta | Зараз лише головні. Усього їх %s
+sections | By topic | По темам | Mavzular bo‘yicha | За темами
+phone_part | How it works | Как работает | Qanday ishlaydi | Як працює
+other_part | Everything else | Остальное | Qolganlari | Решта
+make_home | Make it the main launcher | Сделать главным экраном | Asosiy ekran qilish | Зробити головним екраном
+make_home_why | Then the Home button opens CleanHome | Тогда кнопка «Домой» открывает CleanHome | Shunda «Uy» tugmasi CleanHome’ni ochadi | Тоді кнопка «Додому» відкриває CleanHome
+edit_desk | Change the desktop | Изменить стол | Ish stolini o‘zgartirish | Змінити стіл
+ai_tile | Theme with AI | Тема с ИИ | AI bilan mavzu | Тема з ШІ
+t_styles | Styles | Стили | Uslublar | Стилі
+themes_title | My themes | Мои темы | Mavzularim | Мої теми
+wall_title | Background | Фон | Fon | Тло
+pages_title | Pages | Страницы | Sahifalar | Сторінки
+reset_one | Put this back | Вернуть как было | Avvalgi holatga qaytarish | Повернути як було
+reset_section | Put this whole section back | Вернуть весь раздел как было | Butun bo‘limni avvalgi holatga qaytarish | Повернути весь розділ як було
+reset_item | Make it like the others | Сделать как у остальных | Boshqalarnikidek qilish | Зробити як в інших
+reset_all | Reset all settings | Сбросить все настройки | Barcha sozlamalarni tiklash | Скинути всі налаштування
+reset_all_q | Reset all settings? | Сбросить все настройки? | Barcha sozlamalar tiklansinmi? | Скинути всі налаштування?
+reset_all_why | Your colors, sizes and effects will go. Icons stay where they are | Твои цвета, размеры и эффекты пропадут. Значки останутся на местах | Ranglar, o‘lchamlar va effektlar yo‘qoladi. Belgilar joyida qoladi | Твої кольори, розміри й ефекти зникнуть. Значки лишаться на місцях
+reset_all_do | Reset | Сбросить | Tiklash | Скинути
+reset_done | Everything is back to the style | Всё как в стиле | Hammasi uslubdagidek | Усе як у стилі
+heavy | May be slow on this phone | Может тормозить на этом телефоне | Bu telefonda sekin ishlashi mumkin | Може гальмувати на цьому телефоні
+heavy_warn | On. It may be slow on this phone | Включено. На этом телефоне может тормозить | Yoqildi. Bu telefonda sekin ishlashi mumkin | Увімкнено. На цьому телефоні може гальмувати
+no_keys | There is nothing to change here | Здесь менять нечего | Bu yerda o‘zgartiradigan narsa yo‘q | Тут змінювати нічого
+everywhere | Everywhere | Везде | Hamma joyda | Усюди
+only_this | Only this one | Только это | Faqat shu | Тільки це
+this_page | This page | Эта страница | Shu sahifa | Ця сторінка
+in_dock | Bottom row | Нижний ряд | Pastki qator | Нижній ряд
+in_list | App list | Список | Ro‘yxat | Список
+in_folders | Folders | Папки | Jildlar | Папки
+corners | How round the corners are | Насколько круглые углы | Burchaklar qanchalik yumaloq | Наскільки круглі кути
+corners_each | Each corner on its own | Каждый угол отдельно | Har bir burchak alohida | Кожен кут окремо
+why_time | HH hours, mm minutes, ss seconds. Put your own words in quotes | HH часы, mm минуты, ss секунды. Свои слова пиши в кавычках '' | HH soat, mm daqiqa, ss soniya. O‘z so‘zlaringizni '' ichida yozing | HH години, mm хвилини, ss секунди. Свої слова пиши в лапках ''
+why_date | EEEE day of the week, d date, MMMM month, y year | EEEE день недели, d число, MMMM месяц, y год | EEEE hafta kuni, d sana, MMMM oy, y yil | EEEE день тижня, d число, MMMM місяць, y рік
+why_text | You can write {time}, {date}, {battery}, {song}, {alarm}. The launcher puts the real value there | Можно писать {time}, {date}, {battery}, {song}, {alarm}. Вместо них будет время, дата, заряд, песня, будильник | {time}, {date}, {battery}, {song}, {alarm} yozish mumkin. O‘rniga vaqt, sana, zaryad, qo‘shiq, budilnik chiqadi | Можна писати {time}, {date}, {battery}, {song}, {alarm}. Замість них буде час, дата, заряд, пісня, будильник
+why_day | Month and day, for example 12-31 | Месяц и день, например 12-31 | Oy va kun, masalan 12-31 | Місяць і день, наприклад 12-31
+bad_pattern | This format does not work. Example: HH:mm | Такая запись не подходит. Пример: HH:mm | Bunday yozuv to‘g‘ri kelmaydi. Misol: HH:mm | Такий запис не підходить. Приклад: HH:mm
+bad_day | Write it as 12-31 | Напиши так: 12-31 | Shunday yozing: 12-31 | Напиши так: 12-31
+
+; ---- цвет, шрифт, картинки ----
+one_color | One color | Один цвет | Bitta rang | Один колір
+two_colors | Two colors | Два цвета | Ikki rang | Два кольори
+first_color | First | Первый | Birinchi | Перший
+second_color | Second | Второй | Ikkinchi | Другий
+angle | Direction | Направление | Yo‘nalish | Напрямок
+see_through | How dense the color is | Насколько плотный цвет | Rang quyuqligi | Наскільки щільний колір
+color_code | Color code | Код цвета | Rang kodi | Код кольору
+color_field | Color picker | Выбор цвета | Rang tanlash | Вибір кольору
+color_photo | Take colors from a photo | Взять цвета с фото | Ranglarni suratdan olish | Узяти кольори з фото
+follow_color | Same as | Такой же, как | Xuddi shunday | Такий самий, як
+ready_colors | Ready colors | Готовые цвета | Tayyor ranglar | Готові кольори
+no_color | No color | Без цвета | Rangsiz | Без кольору
+bad_color | Write it as #FF5C8A | Напиши так: #FF5C8A | Shunday yozing: #FF5C8A | Напиши так: #FF5C8A
+font_phone | Phone font | Как в телефоне | Telefondagidek | Як у телефоні
+font_own | Your own font | Свой шрифт | O‘z shriftingiz | Свій шрифт
+font_try | Good morning, 12:34 | Доброе утро, 12:34 | Xayrli tong, 12:34 | Доброго ранку, 12:34
+font_add | Add a font file | Добавить файл шрифта | Shrift faylini qo‘shish | Додати файл шрифту
+font_why | Files end in .ttf or .otf. Not every font has Russian letters | Файл кончается на .ttf или .otf. Не в каждом шрифте есть русские буквы | Fayl .ttf yoki .otf bilan tugaydi. Har bir shriftda kerakli harflar bo‘lmasligi mumkin | Файл закінчується на .ttf або .otf. Не в кожному шрифті є українські літери
+pick_other | Choose another | Выбрать другую | Boshqasini tanlash | Вибрати іншу
+take_away | Remove | Убрать | Olib tashlash | Прибрати
+touch_up | Erase and crop | Стереть и обрезать | O‘chirish va kesish | Стерти й обрізати
+touch_up_why | Wipe off extra parts with a finger | Лишнее можно стереть пальцем | Ortiqchasini barmoq bilan o‘chirish mumkin | Зайве можна стерти пальцем
+eraser | Eraser | Ластик | O‘chirg‘ich | Гумка
+crop | Crop | Обрезать | Kesish | Обрізати
+brush | Eraser size | Размер ластика | O‘chirg‘ich o‘lchami | Розмір гумки
+draw_line | Draw a line with your finger. A new line replaces the old one | Проведи линию пальцем. Новая линия заменит старую | Barmoq bilan chiziq torting. Yangi chiziq eskisini almashtiradi | Проведи лінію пальцем. Нова лінія замінить стару
+frame_add | Add a picture | Добавить картинку | Rasm qo‘shish | Додати картинку
+frame_n | Picture %s | Картинка %s | %s-rasm | Картинка %s
+frames_why | Add pictures one after another and they will play like a cartoon | Добавь картинки по порядку, и они пойдут как мультик | Rasmlarni tartib bilan qo‘shing, ular multfilmdek o‘ynaydi | Додай картинки по порядку, і вони підуть як мультик
+pack_none | Without a set | Без набора | To‘plamsiz | Без набору
+pack_empty | There are no icon sets on the phone. Install one from the store and it will appear here | На телефоне нет наборов значков. Поставь любой из магазина, и он появится здесь | Telefonda belgilar to‘plami yo‘q. Do‘kondan o‘rnating, u shu yerda paydo bo‘ladi | На телефоні немає наборів значків. Постав будь-який із магазину, і він з’явиться тут
+pack_first | Choose an icon set first | Сначала выбери набор значков | Avval belgilar to‘plamini tanlang | Спочатку вибери набір значків
+file_bad | Unable to open this file. Try another one | Этот файл не открывается. Попробуй другой | Bu fayl ochilmayapti. Boshqasini sinab ko‘ring | Цей файл не відкривається. Спробуй інший
+file_big | The file is too big or the space ran out | Файл слишком большой или кончилось место | Fayl juda katta yoki joy tugadi | Файл завеликий або закінчилося місце
+no_picker | This phone has no app for choosing files | На телефоне нет приложения для выбора файлов | Telefonda fayl tanlash ilovasi yo‘q | На телефоні немає застосунку для вибору файлів
+video_no | This phone cannot play this video. Try an MP4 file | Телефон не играет это видео. Попробуй файл MP4 | Telefon bu videoni ijro eta olmaydi. MP4 faylni sinang | Телефон не грає це відео. Спробуй файл MP4
+video_bad | The video stopped playing, so a still picture is shown | Видео не играет, показываю неподвижный кадр | Video ijro etilmayapti, qimirlamas kadr ko‘rsatilmoqda | Відео не грає, показую нерухомий кадр
+video_heavy | The video is heavy for this phone | Видео тяжёлое для этого телефона | Video bu telefon uchun og‘ir | Відео заважке для цього телефона
+video_heavy_why | The video is %1$s and the screen is %2$s. It may use up the battery and be slow | Видео %1$s, а экран %2$s. Может тормозить и сажать батарею | Video %1$s, ekran esa %2$s. Sekinlashishi va batareyani tez tugatishi mumkin | Відео %1$s, а екран %2$s. Може гальмувати й садити батарею
+video_anyway | Use it anyway | Всё равно поставить | Baribir qo‘yish | Усе одно поставити
+
+; ---- изменить стол ----
+desk_hint | Touch a thing on the desktop to change it. Hold and drag to move it | Нажми на вещь на столе, чтобы изменить её. Удерживай и тяни, чтобы передвинуть | O‘zgartirish uchun stoldagi narsani bosing. Ko‘chirish uchun ushlab turib suring | Натисни на річ на столі, щоб змінити її. Утримуй і тягни, щоб пересунути
+add | Add | Добавить | Qo‘shish | Додати
+add_apps | Apps | Приложения | Ilovalar | Застосунки
+add_inside | Add inside | Добавить внутрь | Ichiga qo‘shish | Додати всередину
+folder_apps | Apps in the folder | Приложения в папке | Jilddagi ilovalar | Застосунки в папці
+sort_name | Sort by name | Разложить по алфавиту | Alifbo bo‘yicha tartiblash | Розкласти за абеткою
+icons_inside | Icons inside | Значки внутри | Ichidagi belgilar | Значки всередині
+for_all | Change all icons | Изменить все значки | Barcha belgilarni o‘zgartirish | Змінити всі значки
+search_look | How the search bar looks | Как выглядит строка поиска | Qidiruv satri ko‘rinishi | Як виглядає рядок пошуку
+other_person | Another person | Другой человек | Boshqa odam | Інша людина
+size_place | Size and place | Размер и место | O‘lcham va joy | Розмір і місце
+wide | Width | Ширина | Kengligi | Ширина
+tall | Height | Высота | Balandligi | Висота
+from_left | From the left | Слева | Chapdan | Зліва
+from_top | From the top | Сверху | Yuqoridan | Згори
+free_place | Any place | Любое место | Istalgan joy | Будь-яке місце
+free_why | Not tied to icon places. Can be turned and can go over the edge | Не привязано к местам значков. Можно повернуть и выпустить за край | Belgilar joyiga bog‘lanmagan. Burish va chetdan chiqarish mumkin | Не прив’язано до місць значків. Можна повернути й випустити за край
+copy_widget | A widget cannot be copied. Add it once more | Виджет нельзя скопировать. Добавь его ещё раз | Vidjetdan nusxa olib bo‘lmaydi. Uni yana qo‘shing | Віджет не можна скопіювати. Додай його ще раз
+text_first | Your text | Твоя надпись | Sizning yozuvingiz | Твій напис
+widget_why | From the apps on the phone | Из приложений на телефоне | Telefondagi ilovalardan | Із застосунків на телефоні
+widgets_title | Widgets | Виджеты | Vidjetlar | Віджети
+widgets_none | The apps on this phone have no widgets | У приложений на этом телефоне нет виджетов | Bu telefondagi ilovalarda vidjetlar yo‘q | У застосунків на цьому телефоні немає віджетів
+widget_no | This widget is not available on the phone | Этот виджет на телефоне не ставится | Bu vidjet telefonga o‘rnatilmaydi | Цей віджет на телефоні не ставиться
+widget_gone | The app with this widget is no longer on the phone | Приложения с этим виджетом больше нет | Bu vidjetli ilova endi yo‘q | Застосунку з цим віджетом уже немає
+widget_lost | Tap to put the widget back | Нажми, чтобы вернуть виджет | Vidjetni qaytarish uchun bosing | Натисни, щоб повернути віджет
+image_why | Your picture or a moving GIF | Своя картинка или живая GIF | O‘z rasmingiz yoki jonli GIF | Своя картинка або жива GIF
+text_why | Any words, the date, the battery | Любые слова, дата, заряд | Istalgan so‘zlar, sana, zaryad | Будь-які слова, дата, заряд
+button_why | Opens an app or does something | Открывает приложение или что-то делает | Ilovani ochadi yoki biror ish bajaradi | Відкриває застосунок або щось робить
+ring_why | Battery, memory or the day in a ring | Заряд, память или день кольцом | Zaryad, xotira yoki kun halqada | Заряд, пам’ять або день кільцем
+music_why | The song that is playing now | Песня, которая сейчас играет | Hozir ijro etilayotgan qo‘shiq | Пісня, яка зараз грає
+contact_why | One tap to call or write | Позвонить или написать одним нажатием | Bir bosishda qo‘ng‘iroq qilish yoki yozish | Подзвонити чи написати одним натисканням
+stack_why | Several in one place, swipe to switch | Несколько в одном месте, листаются пальцем | Bir joyda bir nechta, barmoq bilan varaqlanadi | Кілька в одному місці, гортаються пальцем
+custom_why | Build it from text, pictures and rings | Собери из надписей, картинок и колец | Yozuv, rasm va halqalardan yig‘ing | Збери з написів, картинок і кілець
+page | Page | Страница | Sahifa | Сторінка
+page_main | Main | Главная | Asosiy | Головна
+page_empty | Empty | Пустая | Bo‘sh | Порожня
+page_make_main | Make it the main one | Сделать главной | Asosiy qilish | Зробити головною
+page_add | Add a page | Добавить страницу | Sahifa qo‘shish | Додати сторінку
+page_drop | Delete the page | Удалить страницу | Sahifani o‘chirish | Видалити сторінку
+page_dropped | The page is deleted | Страница удалена | Sahifa o‘chirildi | Сторінку видалено
+page_look | How pages turn | Как листаются страницы | Sahifalar qanday varaqlanadi | Як гортаються сторінки
+page_grid | How many icons fit | Сколько значков помещается | Nechta belgi sig‘adi | Скільки значків уміщається
+
+; ---- фон ----
+wall_pic | Picture | Картинка | Rasm | Картинка
+wall_video | Video | Видео | Video | Відео
+by_photo | Theme from a photo | Тема по фото | Suratdan mavzu | Тема за фото
+photo_why | The launcher took colors from the photo. Choose what you like | Лаунчер взял цвета с фото. Выбери, что нравится | Launcher suratdan ranglar oldi. Yoqqanini tanlang | Лаунчер узяв кольори з фото. Вибери, що подобається
+photo_1 | Dark and calm | Тёмная и спокойная | Qorong‘i va sokin | Темна й спокійна
+photo_2 | Light | Светлая | Yorug‘ | Світла
+photo_3 | Bright | Яркая | Yorqin | Яскрава
+photo_4 | One color | В одном цвете | Bir rangda | В одному кольорі
+wall_phone | Phone wallpaper | Обои телефона | Telefon fon rasmi | Шпалери телефона
+wall_phone_why | Choose it in the phone. Icons stay on top | Выбрать в самом телефоне. Значки останутся сверху | Telefonning o‘zida tanlash. Belgilar ustida qoladi | Вибрати в самому телефоні. Значки лишаться зверху
+wall_page | Background only for this page | Фон только для этой страницы | Faqat shu sahifa uchun fon | Тло тільки для цієї сторінки
+wall_page_why | The other pages keep theirs | У остальных останется свой | Boshqalarida o‘ziniki qoladi | В інших лишиться своє
+wall_live | Put this background on the lock screen | Поставить этот фон на экран блокировки | Bu fonni qulf ekraniga qo‘yish | Поставити це тло на екран блокування
+wall_live_why | The phone will ask where to put it | Телефон сам спросит, куда ставить | Telefon qayerga qo‘yishni o‘zi so‘raydi | Телефон сам спитає, куди ставити
+
+; ---- стили и темы ----
+style_black | Black | Чёрный | Qora | Чорний
+style_black_why | Calm, thin clock, nothing extra | Спокойный, тонкие часы, ничего лишнего | Sokin, ingichka soat, ortiqcha narsa yo‘q | Спокійний, тонкий годинник, нічого зайвого
+style_soft | Soft | Мягкий | Yumshoq | М’який
+style_soft_why | Like Samsung: round cards and big letters | Как у Samsung: круглые карточки, крупные буквы | Samsungdagidek: yumaloq kartochkalar, katta harflar | Як у Samsung: круглі картки, великі літери
+style_clean | Clean | Чистый | Toza | Чистий
+style_clean_why | Like Pixel: round icons, search at the bottom | Как у Pixel: круглые значки, поиск внизу | Pixeldagidek: yumaloq belgilar, qidiruv pastda | Як у Pixel: круглі значки, пошук унизу
+style_glass | Glass | Стекло | Shisha | Скло
+style_glass_why | Like iPhone: liquid glass and a live background | Как у iPhone: жидкое стекло и живой фон | iPhonedagidek: suyuq shisha va jonli fon | Як в iPhone: рідке скло й живе тло
+style_newyear | New Year | Новый год | Yangi yil | Новий рік
+style_on | The style is on | Стиль включён | Uslub yoqildi | Стиль увімкнено
+styles_note | Changing the style keeps the places of icons. You can go back with one tap | Стиль меняет вид, значки остаются на местах. Вернуть можно одним нажатием | Uslub ko‘rinishni o‘zgartiradi, belgilar joyida qoladi. Bir bosishda qaytarish mumkin | Стиль змінює вигляд, значки лишаються на місцях. Повернути можна одним натисканням
+surprise | Surprise me | Удиви меня | Meni hayratlantir | Здивуй мене
+surprise_why | A new look every time. Undo with one tap | Каждый раз новый вид. Отмена одним нажатием | Har safar yangi ko‘rinish. Bir bosishda bekor qilinadi | Щоразу новий вигляд. Скасувати одним натисканням
+surprise_on | How about this? | А так? | Shunday-chi? | А так?
+hello | Choose a look | Выбери вид | Ko‘rinishni tanlang | Вибери вигляд
+hello_why | The desktop above changes at once. You can change it any time later | Стол сверху меняется сразу. Потом можно поменять в любой момент | Yuqoridagi stol darhol o‘zgaradi. Keyin istalgan payt almashtirish mumkin | Стіл згори змінюється одразу. Потім можна змінити будь-коли
+hello_go | Start | Начать | Boshlash | Почати
+my_look | My theme | Моя тема | Mening mavzuim | Моя тема
+my_themes | Saved | Сохранённые | Saqlanganlar | Збережені
+themes_none | Nothing saved yet. Save the current look and it will appear here | Пока ничего нет. Сохрани нынешний вид, и он появится здесь | Hozircha hech narsa yo‘q. Joriy ko‘rinishni saqlang, u shu yerda paydo bo‘ladi | Поки нічого немає. Збережи теперішній вигляд, і він з’явиться тут
+theme | Theme | Тема | Mavzu | Тема
+theme_file | Theme from a file | Тема из файла | Fayldan mavzu | Тема з файлу
+theme_code | Paste a theme code | Вставить код темы | Mavzu kodini qo‘yish | Вставити код теми
+theme_code_why | Paste the whole answer from the AI. The launcher will find the theme in it | Вставь весь ответ ИИ целиком. Лаунчер сам найдёт в нём тему | AI javobini to‘liq qo‘ying. Launcher undan mavzuni o‘zi topadi | Встав усю відповідь ШІ. Лаунчер сам знайде в ній тему
+theme_keep | Save this look | Сохранить этот вид | Bu ko‘rinishni saqlash | Зберегти цей вигляд
+theme_keep_why | Come up with a name | Придумай название | Nom o‘ylab toping | Придумай назву
+theme_saved | The theme is saved | Тема сохранена | Mavzu saqlandi | Тему збережено
+theme_set | Use this theme | Поставить эту тему | Bu mavzuni qo‘yish | Поставити цю тему
+theme_on | The theme is on | Тема включена | Mavzu yoqildi | Тему ввімкнено
+theme_del | Delete the theme “%s”? | Удалить тему «%s»? | «%s» mavzusi o‘chirilsinmi? | Видалити тему «%s»?
+theme_del_why | The file will be deleted for good. The desktop will not change | Файл удалится насовсем. Стол не изменится | Fayl butunlay o‘chadi. Ish stoli o‘zgarmaydi | Файл видалиться назавжди. Стіл не зміниться
+share_theme | Give to a friend | Отдать другу | Do‘stga berish | Віддати другові
+give_file | Send as a file | Отправить файлом | Fayl qilib yuborish | Надіслати файлом
+give_why | With pictures and fonts | Вместе с картинками и шрифтами | Rasm va shriftlar bilan | Разом із картинками й шрифтами
+give_code | Copy as a code | Скопировать кодом | Kod qilib nusxalash | Скопіювати кодом
+code_copied | The code is copied. Paste it into a message | Код скопирован. Вставь его в сообщение | Kod nusxalandi. Uni xabarga qo‘ying | Код скопійовано. Встав його в повідомлення
+with_apps | Include my apps | Вместе с моими приложениями | Ilovalarim bilan birga | Разом із моїми застосунками
+with_apps_why | Without this, nobody will see which apps you have | Если не включать, никто не увидит, какие у тебя приложения | Yoqilmasa, qaysi ilovalaringiz borligini hech kim ko‘rmaydi | Якщо не вмикати, ніхто не побачить, які в тебе застосунки
+old_looks | How it was before | Как было раньше | Avval qanday edi | Як було раніше
+returned | The old look is back | Прежний вид вернулся | Avvalgi ko‘rinish qaytdi | Попередній вигляд повернувся
+bring_back | Bring back how it was | Вернуть как было | Avvalgi holatga qaytarish | Повернути як було
+what_changes | What to take from the theme | Что взять из темы | Mavzudan nimani olish | Що взяти з теми
+part_colors | Colors and sizes | Цвета и размеры | Rang va o‘lchamlar | Кольори й розміри
+part_icons | Icons | Значки | Belgilar | Значки
+part_pics | Pictures and fonts | Картинки и шрифты | Rasm va shriftlar | Картинки й шрифти
+part_rest | Movement and sounds | Движение и звуки | Harakat va tovushlar | Рух і звуки
+part_layout | Places of icons | Места значков | Belgilar joyi | Місця значків
+part_layout_why | Your icons will move as in the theme. The old places can be brought back | Твои значки встанут как в теме. Прежние места можно вернуть | Belgilaringiz mavzudagidek turadi. Avvalgi joylarni qaytarish mumkin | Твої значки стануть як у темі. Попередні місця можна повернути
+pick_part | Choose at least one part | Выбери хотя бы одну часть | Kamida bitta qismni tanlang | Вибери хоча б одну частину
+theme_notes | What the launcher changed | Что лаунчер упростил | Launcher nimani soddalashtirdi | Що лаунчер спростив
+theme_safe | A theme changes only the look. It cannot run programs or read your data | Тема меняет только вид. Запускать программы и читать твои данные она не может | Mavzu faqat ko‘rinishni o‘zgartiradi. U dastur ishga tushira olmaydi va ma’lumotlaringizni o‘qiy olmaydi | Тема змінює лише вигляд. Запускати програми й читати твої дані вона не може
+theme_no | The theme does not open | Тема не открывается | Mavzu ochilmayapti | Тема не відкривається
+theme_bad | The file is damaged. Ask for it again | Файл испорчен. Попроси прислать его ещё раз | Fayl buzilgan. Uni qayta yuborishni so‘rang | Файл пошкоджений. Попроси надіслати його ще раз
+theme_big | The theme is too big or has too many files. The limit is 250 MB | Тема слишком большая или в ней слишком много файлов. Можно до 250 МБ | Mavzu juda katta yoki unda fayllar juda ko‘p. 250 MB gacha mumkin | Тема завелика або в ній забагато файлів. Можна до 250 МБ
+theme_none | There is no theme.json inside, so this is not a CleanHome theme | Внутри нет theme.json, это не тема CleanHome | Ichida theme.json yo‘q, bu CleanHome mavzusi emas | Усередині немає theme.json, це не тема CleanHome
+theme_json | There is a mistake in the theme text. Ask the AI: “fix the JSON and send the whole thing” | В тексте темы ошибка. Попроси ИИ: «исправь JSON и пришли целиком» | Mavzu matnida xato bor. AI’dan so‘rang: «JSON’ni tuzat va to‘liq yubor» | У тексті теми помилка. Попроси ШІ: «виправ JSON і надішли повністю»
+theme_path | The theme tries to write outside its folder, so it is not opened | Тема пытается писать вне своей папки, поэтому не открыта | Mavzu o‘z jildidan tashqariga yozmoqchi, shuning uchun ochilmadi | Тема намагається писати поза своєю папкою, тому не відкрита
+code_bad | This is not a theme code. Copy the answer again, from the first to the last bracket | Это не код темы. Скопируй ответ ещё раз, от первой скобки до последней | Bu mavzu kodi emas. Javobni birinchi qavsdan oxirgisigacha qayta nusxalang | Це не код теми. Скопіюй відповідь ще раз, від першої дужки до останньої
+n_keys | Unknown or wrong settings skipped: %1$s. The first one: %2$s | Пропустил непонятные настройки: %1$s. Первая: %2$s | Tushunarsiz sozlamalar o‘tkazib yuborildi: %1$s. Birinchisi: %2$s | Пропустив незрозумілі налаштування: %1$s. Перше: %2$s
+n_apps | Apps that are not on this phone: %s | Нет на этом телефоне приложений: %s | Bu telefonda yo‘q ilovalar: %s | Немає на цьому телефоні застосунків: %s
+n_file | Damaged file skipped: %s | Пропустил испорченный файл: %s | Buzilgan fayl o‘tkazib yuborildi: %s | Пропустив пошкоджений файл: %s
+n_skip | Extra file skipped: %s | Пропустил лишний файл: %s | Ortiqcha fayl o‘tkazib yuborildi: %s | Пропустив зайвий файл: %s
+n_miss | Pictures mentioned but not included: %s | В теме не хватает файлов: %s | Mavzuda yetishmayotgan fayllar: %s | У темі бракує файлів: %s
+n_newer | The theme is for a newer CleanHome. Some things may be missing | Тема для более новой версии CleanHome. Что-то может не появиться | Mavzu CleanHome’ning yangiroq versiyasi uchun. Ba’zi narsalar chiqmasligi mumkin | Тема для новішої версії CleanHome. Щось може не з’явитися
+n_glass | Glass becomes simpler: this phone is on lower graphics | Стекло будет проще: на этом телефоне графика ниже | Shisha soddaroq bo‘ladi: bu telefonda grafika pastroq | Скло буде простішим: на цьому телефоні графіка нижча
+n_video | Video becomes a still picture on this phone | Видео на этом телефоне станет неподвижной картинкой | Video bu telefonda qimirlamas rasmga aylanadi | Відео на цьому телефоні стане нерухомою картинкою
+n_parts | Flying particles are off at this graphics level | Летающие частицы выключены: сейчас стоит простая графика | Uchuvchi zarralar o‘chiq: hozir oddiy grafika yoqilgan | Літаючі частки вимкнені: зараз стоїть проста графіка
+about_author | Author: %s | Автор: %s | Muallif: %s | Автор: %s
+about_version | Version: %s | Версия: %s | Versiya: %s | Версія: %s
+about_license | License: %s | Лицензия: %s | Litsenziya: %s | Ліцензія: %s
+
+; ---- графика ----
+gfx_title | Graphics | Графика | Grafika | Графіка
+gfx_now | %1$s, %2$s frames per second | %1$s, %2$s кадров в секунду | %1$s, soniyasiga %2$s kadr | %1$s, %2$s кадрів на секунду
+auto_now | Lowers and raises it by itself. Now: %s | Сам снижает и возвращает. Сейчас: %s | O‘zi pasaytiradi va qaytaradi. Hozir: %s | Сам знижує й повертає. Зараз: %s
+probe_title | Checking your phone | Проверяю твой телефон | Telefoningizni tekshiryapman | Перевіряю твій телефон
+probe_why | A few seconds. The picture gets heavier with every step | Несколько секунд. Картинка с каждым шагом тяжелее | Bir necha soniya. Rasm har qadamda og‘irlashadi | Кілька секунд. Картинка з кожним кроком важча
+probe_done | Your phone handles the graphics: %1$s, %2$s frames per second | Твой телефон тянет графику: %1$s, %2$s кадров в секунду | Telefoningiz grafikani ko‘taradi: %1$s, soniyasiga %2$s kadr | Твій телефон тягне графіку: %1$s, %2$s кадрів на секунду
+probe_saving | Battery saving is on, so the result may be lower. Turn it off and check again: Settings → Graphics | Сейчас включена экономия заряда, поэтому результат может быть ниже. Выключи её и проверь ещё раз: Настройки → Графика | Hozir quvvat tejash yoqilgan, shuning uchun natija pastroq bo‘lishi mumkin. Uni o‘chirib, qayta tekshiring: Sozlamalar → Grafika | Зараз увімкнено економію заряду, тому результат може бути нижчим. Вимкни її та перевір ще раз: Налаштування → Графіка
+probe_after | You can choose more or less in the settings | В настройках можно поставить больше или меньше | Sozlamalarda ko‘proq yoki kamroq qo‘yish mumkin | У налаштуваннях можна поставити більше або менше
+probe_new | Android was updated. Check the phone again? | Android обновился. Проверить телефон ещё раз? | Android yangilandi. Telefonni qayta tekshiraymi? | Android оновився. Перевірити телефон ще раз?
+measure | Check | Проверить | Tekshirish | Перевірити
+measuring | Measuring, wait a moment | Измеряю, подожди немного | O‘lchayapman, biroz kuting | Вимірюю, зачекай трохи
+test_again | Check again | Проверить ещё раз | Qayta tekshirish | Перевірити ще раз
+what_loads | What takes the most | Что нагружает | Nima yuklaydi | Що навантажує
+loads_why | How much time each effect takes in one frame. The bigger the number, the heavier it is | Сколько времени занимает каждый эффект в одном кадре. Чем больше число, тем тяжелее | Har bir effekt bitta kadrda qancha vaqt oladi. Son qancha katta bo‘lsa, shuncha og‘ir | Скільки часу займає кожен ефект в одному кадрі. Що більше число, то важче
+loads_none | Not measured yet. Tap the button, the desktop will show everything itself | Ещё не измерено. Нажми кнопку, стол всё покажет сам | Hali o‘lchanmagan. Tugmani bosing, stol hammasini o‘zi ko‘rsatadi | Ще не виміряно. Натисни кнопку, стіл усе покаже сам
+frame_now | One frame takes %1$s ms now. There are %2$s ms for it | Сейчас кадр рисуется за %1$s мс. На него есть %2$s мс | Hozir bitta kadr %1$s ms oladi. Unga %2$s ms bor | Зараз кадр малюється за %1$s мс. На нього є %2$s мс
+f_back | Background | Фон | Fon | Тло
+f_parts | Flying particles | Летающие частицы | Uchuvchi zarralar | Літаючі частки
+f_glass | Blur under glass | Размытие под стеклом | Shisha ostidagi xiralik | Розмиття під склом
+f_shader | Liquid glass | Жидкое стекло | Suyuq shisha | Рідке скло
+f_shadow | Shadows | Тени | Soyalar | Тіні
+f_icons | Icons and text | Значки и надписи | Belgilar va yozuvlar | Значки й написи
+phone_is | This phone: %1$s GB of memory, %2$s cores, up to %3$s frames per second, Android %4$s | Этот телефон: память %1$s ГБ, ядер %2$s, до %3$s кадров в секунду, Android %4$s | Bu telefon: xotira %1$s GB, yadro %2$s ta, soniyasiga %3$s kadrgacha, Android %4$s | Цей телефон: пам’ять %1$s ГБ, ядер %2$s, до %3$s кадрів на секунду, Android %4$s
+saving_now | Battery saving is on, so graphics are lower for now | Включена экономия заряда, поэтому графика пока ниже | Quvvat tejash yoqilgan, shuning uchun grafika hozircha pastroq | Увімкнено економію заряду, тому графіка поки нижча
+ultra_q | Turn on Ultra? | Включить «Ультра»? | «Ultra» yoqilsinmi? | Увімкнути «Ультра»?
+ultra_why | It is the most beautiful, but this phone may get slow and warm. You can go back any time | Это красивее всего, но телефон может тормозить и греться. Вернуть можно в любой момент | Bu eng chiroylisi, lekin telefon sekinlashishi va qizishi mumkin. Istalgan payt qaytarsa bo‘ladi | Це найкрасивіше, але телефон може гальмувати й грітися. Повернути можна будь-коли
+ultra_yes | Turn on | Включить | Yoqish | Увімкнути
+
+; ---- режимы, правила, скрытые, простой режим ----
+modes_title | Modes | Режимы | Rejimlar | Режими
+modes_why | Study, evening, game: a different look for each | Учёба, вечер, игра: у каждого свой вид | O‘qish, kechqurun, o‘yin: har biriga o‘z ko‘rinishi | Навчання, вечір, гра: у кожного свій вигляд
+modes_long | A mode changes the look, opens the page you need and hides extra apps. The usual look is kept and comes back | Режим меняет вид, открывает нужную страницу и прячет лишние приложения. Обычный вид сохраняется и вернётся | Rejim ko‘rinishni o‘zgartiradi, kerakli sahifani ochadi va ortiqcha ilovalarni yashiradi. Odatiy ko‘rinish saqlanadi va qaytadi | Режим змінює вигляд, відкриває потрібну сторінку й ховає зайві застосунки. Звичайний вигляд зберігається й повернеться
+mode_add | New mode | Новый режим | Yangi rejim | Новий режим
+mode_study | Study | Учёба | O‘qish | Навчання
+mode_none | Usual look | Обычный вид | Odatiy ko‘rinish | Звичайний вигляд
+mode_on | Mode is on: %s | Включён режим: %s | Rejim yoqildi: %s | Увімкнено режим: %s
+mode_off | The usual look is back | Обычный вид вернулся | Odatiy ko‘rinish qaytdi | Звичайний вигляд повернувся
+mode_gone | This mode was deleted | Этот режим удалён | Bu rejim o‘chirilgan | Цей режим видалено
+mode_look | Look | Вид | Ko‘rinish | Вигляд
+mode_same | Same as now | Как сейчас | Hozirgidek | Як зараз
+mode_page | Which page to open | Какую страницу открыть | Qaysi sahifani ochish | Яку сторінку відкрити
+mode_hide | Hide these apps | Спрятать приложения | Ilovalarni yashirish | Сховати застосунки
+any_page | Any | Любую | Istalgan | Будь-яку
+rules_title | Rules | Правила | Qoidalar | Правила
+rules_why | “When charging, turn on the evening look” | «На зарядке включи вечерний вид» | «Quvvatlanayotganda kechki ko‘rinishni yoq» | «На зарядці ввімкни вечірній вигляд»
+rules_long | Rules work while the desktop is on the screen. The launcher does not run in the background to save the battery | Правила работают, пока стол на экране. В фоне лаунчер не сидит, чтобы не тратить батарею | Qoidalar stol ekranda turganda ishlaydi. Batareyani tejash uchun launcher fonda ishlamaydi | Правила працюють, поки стіл на екрані. У фоні лаунчер не сидить, щоб не витрачати батарею
+rules_none | No rules yet. Choose below when it should happen | Правил пока нет. Выбери ниже, когда должно сработать | Hozircha qoida yo‘q. Quyida qachon ishlashini tanlang | Правил поки немає. Вибери нижче, коли має спрацювати
+rule_add | When should it happen? | Когда сработает? | Qachon ishlaydi? | Коли спрацює?
+rule_from | From what time? | С какого времени? | Qaysi vaqtdan? | З якого часу?
+w_time | At a certain time | В нужное время | Kerakli vaqtda | У потрібний час
+w_at | After %s | После %s | Soat %s dan keyin | Після %s
+w_charge | When charging starts | Когда поставлен на зарядку | Quvvatlash boshlanganda | Коли поставлено на зарядку
+w_unplug | When charging ends | Когда снят с зарядки | Quvvatlash tugaganda | Коли знято із зарядки
+w_low | When the battery is below 20% | Когда заряд меньше 20% | Zaryad 20% dan kam bo‘lganda | Коли заряд менший за 20%
+w_ears | When headphones are connected | Когда подключены наушники | Quloqchin ulanganda | Коли підключено навушники
+w_unears | When headphones are disconnected | Когда наушники отключены | Quloqchin uzilganda | Коли навушники відключено
+w_wifi | When Wi-Fi is connected | Когда подключён Wi-Fi | Wi-Fi ulanganda | Коли підключено Wi-Fi
+w_unwifi | When Wi-Fi is gone | Когда Wi-Fi пропал | Wi-Fi uzilganda | Коли Wi-Fi зник
+hidden_title | Hidden apps | Скрытые приложения | Yashirin ilovalar | Приховані застосунки
+hidden_why | They are not on the desktop, in the list or in the search. In the phone settings they are still visible | Их нет на столе, в списке и в поиске. В настройках телефона они видны | Ular stolda, ro‘yxatda va qidiruvda yo‘q. Telefon sozlamalarida ko‘rinadi | Їх немає на столі, у списку й у пошуку. У налаштуваннях телефона їх видно
+hidden_none | Nothing is hidden | Ничего не скрыто | Hech narsa yashirilmagan | Нічого не приховано
+hidden_pick | Choose apps to hide | Выбрать, что скрыть | Nimani yashirishni tanlash | Вибрати, що приховати
+show_app | Show again | Показывать снова | Yana ko‘rsatish | Показувати знову
+groups_title | Groups in the list | Группы в списке | Ro‘yxatdagi guruhlar | Групи в списку
+groups_why | Games, study, chats on separate tabs | Игры, учёба, общение на отдельных вкладках | O‘yinlar, o‘qish, muloqot alohida varaqlarda | Ігри, навчання, спілкування на окремих вкладках
+groups_long | Each group is a tab at the top of the app list | Каждая группа это вкладка вверху списка приложений | Har bir guruh ilovalar ro‘yxati tepasidagi varaq | Кожна група це вкладка вгорі списку застосунків
+group_add | New group | Новая группа | Yangi guruh | Нова група
+group_auto | Sort into groups by itself | Разложить по группам самому | Guruhlarga o‘zi ajratsin | Розкласти за групами автоматично
+easy_title | Simple mode | Простой режим | Oddiy rejim | Простий режим
+easy_why | Big icons and buttons, for older people and children | Крупные значки и кнопки, для пожилых и детей | Yirik belgi va tugmalar, keksalar va bolalar uchun | Великі значки й кнопки, для старших і дітей
+easy_long | One page with big icons and the people you call most. Your desktop is kept and comes back when you turn it off | Одна страница с крупными значками и близкими людьми. Твой стол сохраняется и вернётся, когда выключишь | Yirik belgilar va yaqinlar bilan bitta sahifa. Stolingiz saqlanadi va o‘chirganingizda qaytadi | Одна сторінка з великими значками й близькими людьми. Твій стіл зберігається й повернеться, коли вимкнеш
+easy_call_why | Without this, a tap opens the number and you press Call yourself | Без этого откроется номер, а «Позвонить» надо нажать самому | Busiz raqam ochiladi, «Qo‘ng‘iroq» tugmasini o‘zingiz bosasiz | Без цього відкриється номер, а «Подзвонити» треба натиснути самому
+easy_person | Add a person | Добавить человека | Odam qo‘shish | Додати людину
+hol_title | Holidays | Праздники | Bayramlar | Свята
+hol_why | A holiday look turns on and off by itself | Праздничный вид сам включится и сам уйдёт | Bayram ko‘rinishi o‘zi yoqiladi va o‘zi ketadi | Святковий вигляд сам увімкнеться й сам піде
+hol_long | On the chosen days the holiday look goes on top. After that everything is as before | В выбранные дни праздничный вид ляжет поверх твоего. Потом всё станет как раньше | Tanlangan kunlarda bayram ko‘rinishi ustiga qo‘yiladi. Keyin hammasi avvalgidek bo‘ladi | У вибрані дні святковий вигляд ляже поверх твого. Потім усе стане як раніше
+hol_try | Show it now | Показать сейчас | Hozir ko‘rsatish | Показати зараз
+hol_stop | Take it off | Убрать | Olib tashlash | Прибрати
+
+; ---- остальное ----
+backup_title | Backup | Запасная копия | Zaxira nusxa | Запасна копія
+backup_why | The desktop, settings, pictures and themes in one file | Стол, настройки, картинки и темы в одном файле | Stol, sozlamalar, rasmlar va mavzular bitta faylda | Стіл, налаштування, картинки й теми в одному файлі
+backup_long | Keep the file where you will find it: in the cloud or on a computer. It will help if you change or reset the phone | Положи файл туда, где найдёшь: в облако или на компьютер. Пригодится, если сменишь или сбросишь телефон | Faylni topadigan joyga qo‘ying: bulutga yoki kompyuterga. Telefonni almashtirsangiz, asqatadi | Поклади файл туди, де знайдеш: у хмару або на комп’ютер. Знадобиться, якщо зміниш чи скинеш телефон
+backup_make | Make a copy | Сделать копию | Nusxa olish | Зробити копію
+backup_make_why | The list of your apps is inside, so do not give it to strangers | Внутри есть список твоих приложений, чужим не отдавай | Ichida ilovalaringiz ro‘yxati bor, begonalarga bermang | Усередині є список твоїх застосунків, чужим не віддавай
+backup_back | Restore from a copy | Вернуть из копии | Nusxadan tiklash | Повернути з копії
+backup_q | Restore everything from this copy? | Вернуть всё из этой копии? | Hammasi shu nusxadan tiklansinmi? | Повернути все з цієї копії?
+backup_q_why | The current desktop will be replaced. It stays in “How it was before” | Нынешний стол заменится. Он останется в «Как было раньше» | Joriy stol almashtiriladi. U «Avval qanday edi» bo‘limida qoladi | Теперішній стіл заміниться. Він лишиться в «Як було раніше»
+backup_ok | Everything is restored | Всё вернулось | Hammasi tiklandi | Усе повернулося
+backup_bad | This is not a CleanHome backup or it is damaged | Это не копия CleanHome, или файл испорчен | Bu CleanHome nusxasi emas yoki fayl buzilgan | Це не копія CleanHome, або файл пошкоджений
+move_title | Moving from another launcher | Переезд с другого лаунчера | Boshqa launcherdan ko‘chish | Переїзд з іншого лаунчера
+move_why | Quick start and how to go back | Быстрое начало и как вернуться | Tez boshlash va qanday qaytish | Швидкий початок і як повернутися
+move_long | Android does not let one launcher read the icon places of another. So the old layout cannot be copied, but the launcher can lay out apps itself | Android не даёт одному лаунчеру читать места значков другого. Поэтому старую раскладку перенести нельзя, зато лаунчер может разложить приложения сам | Android bir launcherga boshqasidagi belgilar joyini o‘qishga ruxsat bermaydi. Eski joylashuvni ko‘chirib bo‘lmaydi, lekin launcher ilovalarni o‘zi joylashtira oladi | Android не дає одному лаунчеру читати місця значків іншого. Тому стару розкладку перенести не можна, зате лаунчер може розкласти застосунки сам
+quick_start | Lay out apps for me | Разложить приложения самому | Ilovalarni o‘zi joylashtirsin | Розкласти застосунки автоматично
+quick_why | Main apps on the first page, the rest in folders | Главные на первой странице, остальные по папкам | Asosiylari birinchi sahifada, qolganlari jildlarda | Головні на першій сторінці, решта в папках
+quick_q | Lay the desktop out again? | Разложить стол заново? | Stol qaytadan joylashtirilsinmi? | Розкласти стіл заново?
+quick_q_why | All icons will take new places. You can undo it | Все значки встанут на новые места. Это можно отменить | Barcha belgilar yangi joyga turadi. Buni bekor qilish mumkin | Усі значки стануть на нові місця. Це можна скасувати
+quick_do | Lay out | Разложить | Joylashtirish | Розкласти
+quick_done | Apps are laid out | Приложения разложены | Ilovalar joylashtirildi | Застосунки розкладено
+other_home | Go back to the old launcher | Вернуть прежний рабочий стол | Avvalgi ish stoliga qaytish | Повернути попередній робочий стіл
+other_home_why | The phone page will open where you choose the main screen | Откроется страница телефона, где выбирают главный экран | Asosiy ekran tanlanadigan telefon sahifasi ochiladi | Відкриється сторінка телефона, де вибирають головний екран
+tips_again | Show the hints again | Показать подсказки ещё раз | Maslahatlarni yana ko‘rsatish | Показати підказки ще раз
+no_net | CleanHome has no internet access at all. Nothing leaves the phone by itself | У CleanHome вообще нет доступа в интернет. Сам он ничего не отправляет | CleanHome’da internetga ulanish umuman yo‘q. O‘zi hech narsa yubormaydi | CleanHome взагалі не має доступу до інтернету. Сам він нічого не надсилає
+lang_title | Language | Язык | Til | Мова
+lang_phone | As in the phone | Как в телефоне | Telefondagidek | Як у телефоні
+access_title | Permissions | Разрешения | Ruxsatlar | Дозволи
+access_why | What the launcher asks for and why | Что лаунчер просит и зачем | Launcher nimani va nega so‘raydi | Що лаунчер просить і навіщо
+access_long | Everything works without these. Turn them on only if you need them | Без них всё основное работает. Включай, только если нужно | Ularsiz ham asosiysi ishlaydi. Faqat kerak bo‘lsa yoqing | Без них усе основне працює. Вмикай, лише якщо потрібно
+about_title | About | О программе | Dastur haqida | Про програму
+about_text | Free, without ads. The code is open, license GPL-3.0 | Бесплатно и без рекламы. Код открыт, лицензия GPL-3.0 | Bepul va reklamasiz. Kodi ochiq, litsenziya GPL-3.0 | Безплатно й без реклами. Код відкритий, ліцензія GPL-3.0
+about_limits | What a launcher cannot do | Чего лаунчер не может | Launcher nimani qila olmaydi | Чого лаунчер не може
+about_limits_text | Android does not let it change the lock screen, the status bar, the notification shade and the bottom buttons. This needs the phone to be unlocked with root | Android не даёт менять экран блокировки, верхнюю строку, шторку и нижние кнопки. Для этого нужен взлом телефона (root) | Android qulf ekrani, yuqori satr, bildirishnoma pardasi va pastki tugmalarni o‘zgartirishga ruxsat bermaydi. Buning uchun telefonga root kerak | Android не дає змінювати екран блокування, верхній рядок, шторку й нижні кнопки. Для цього потрібен злам телефона (root)
+licenses | Thanks and licenses | Благодарности и лицензии | Rahmat va litsenziyalar | Подяки й ліцензії
+tip_up | Swipe up from the bottom to see all apps | Проведи снизу вверх, и откроются все приложения | Barcha ilovalarni ko‘rish uchun pastdan yuqoriga suring | Проведи знизу вгору, і відкриються всі застосунки
+tip_icon | Hold an icon to change or move it | Удерживай значок, чтобы изменить или передвинуть | O‘zgartirish yoki ko‘chirish uchun belgini bosib turing | Утримуй значок, щоб змінити або пересунути
+tip_empty | Hold an empty place to change the whole desktop | Удерживай пустое место, чтобы изменить весь стол | Butun stolni o‘zgartirish uchun bo‘sh joyni bosib turing | Утримуй порожнє місце, щоб змінити весь стіл
+tip_ai | Describe a theme in your own words and AI will make it | Опиши тему своими словами, а ИИ её сделает | Mavzuni o‘z so‘zlaringiz bilan yozing, AI uni yasaydi | Опиши тему своїми словами, а ШІ її зробить
+tip_ai_go | Try it | Попробовать | Sinab ko‘rish | Спробувати
+tip_skip | Skip hints | Не показывать | Ko‘rsatilmasin | Не показувати
+
+; ---- тема с ИИ ----
+ai_title | Theme with AI | Сделать тему с ИИ | AI bilan mavzu yasash | Зробити тему з ШІ
+ai_why | Answer a few questions. The launcher makes a text for ChatGPT, Claude or any other AI. Its answer becomes a theme | Ответь на вопросы. Лаунчер соберёт текст для ChatGPT, Claude или любого другого ИИ. Его ответ и будет темой | Savollarga javob bering. Launcher ChatGPT, Claude yoki boshqa AI uchun matn tayyorlaydi. Uning javobi mavzu bo‘ladi | Дай відповіді на запитання. Лаунчер складе текст для ChatGPT, Claude або будь-якого іншого ШІ. Його відповідь і буде темою
+ai_wish | What do you want? For example: a night forest with fireflies | Чего хочется? Например: ночной лес со светлячками | Nima xohlaysiz? Masalan: tungi o‘rmon va yaltiroq qo‘ng‘izlar | Чого хочеться? Наприклад: нічний ліс зі світлячками
+ai_how | How many questions? | Сколько вопросов? | Nechta savol? | Скільки запитань?
+ai_fast | Quick | Быстро | Tez | Швидко
+ai_fast_why | Less than a minute. The AI will guess a lot, so it may turn out wrong | Меньше минуты. ИИ многое додумает сам, может выйти не то | Bir daqiqadan kam. AI ko‘p narsani o‘zi o‘ylaydi, boshqacha chiqishi mumkin | Менше хвилини. ШІ багато додумає сам, може вийти не те
+ai_normal | Normal | Обычно | Oddiy | Звичайно
+ai_normal_why | A couple of minutes. Better chances of a good result | Пара минут. Шансы на хороший результат выше | Bir-ikki daqiqa. Yaxshi natija ehtimoli yuqoriroq | Кілька хвилин. Шанси на добрий результат вищі
+ai_deep | In detail | Подробно | Batafsil | Докладно
+ai_deep_why | The best chances to get exactly what you want. You can stop at any moment | Лучшие шансы получить именно то, что хочешь. Можно остановиться в любой момент | Aynan xohlaganingizni olishning eng yaxshi imkoniyati. Istalgan payt to‘xtash mumkin | Найкращі шанси отримати саме те, що хочеш. Можна зупинитися будь-коли
+ai_topics | What matters to you? | Что для тебя важно? | Siz uchun nima muhim? | Що для тебе важливо?
+ai_topics_why | Turn off what does not matter, and there will be no questions about it | Выключи неважное, и вопросов про него не будет | Muhim bo‘lmaganini o‘chiring, u haqda savol bo‘lmaydi | Вимкни неважливе, і запитань про нього не буде
+ai_go_on | Continue | Продолжить | Davom etish | Продовжити
+ai_again | Start over | Начать заново | Qaytadan boshlash | Почати заново
+ai_last | Last question | Последний вопрос | Oxirgi savol | Останнє запитання
+ai_own | My own answer | Свой ответ | O‘z javobim | Своя відповідь
+ai_own_hint | Write it your way | Напиши своими словами | O‘z so‘zlaringiz bilan yozing | Напиши своїми словами
+ai_auto | I don’t know, decide for me | Не знаю, реши сам | Bilmayman, o‘zing hal qil | Не знаю, виріши сам
+ai_auto_done | AI decides | Решит ИИ | AI hal qiladi | Вирішить ШІ
+ai_skipped | Skipped | Пропущено | O‘tkazib yuborilgan | Пропущено
+ai_enough | Enough, make the theme | Хватит, делай тему | Yetarli, mavzuni yasa | Досить, роби тему
+ai_add_pic | Add a picture | Добавить картинку | Rasm qo‘shish | Додати картинку
+ai_sum | Your answers | Твои ответы | Javoblaringiz | Твої відповіді
+ai_sum_why | Tap an answer to change it | Нажми на ответ, чтобы изменить | O‘zgartirish uchun javobni bosing | Натисни на відповідь, щоб змінити
+ai_empty | No answers yet. The AI will come up with everything itself | Ответов пока нет. ИИ придумает всё сам | Hozircha javob yo‘q. AI hammasini o‘zi o‘ylab topadi | Відповідей поки немає. ШІ придумає все сам
+ai_extra | Tell the AI about the phone | Рассказать ИИ о телефоне | AI’ga telefon haqida aytish | Розповісти ШІ про телефон
+ai_apps | Names of my apps | Названия моих приложений | Ilovalarim nomlari | Назви моїх застосунків
+ai_apps_why | Needed only if the AI should place icons. This is personal, so it is off | Нужно, только если ИИ раскладывает значки. Это личное, поэтому выключено | Faqat AI belgilarni joylashtirsa kerak. Bu shaxsiy, shuning uchun o‘chirilgan | Потрібно, лише якщо ШІ розкладає значки. Це особисте, тому вимкнено
+ai_model | Phone model | Модель телефона | Telefon modeli | Модель телефона
+ai_make | Make the text for AI | Собрать текст для ИИ | AI uchun matn tayyorlash | Скласти текст для ШІ
+ai_more | Answer more questions | Ответить ещё на вопросы | Yana savollarga javob berish | Відповісти ще на запитання
+ai_keep | Save these answers | Сохранить эти ответы | Bu javoblarni saqlash | Зберегти ці відповіді
+ai_kept | Answers are saved | Ответы сохранены | Javoblar saqlandi | Відповіді збережено
+ai_sets | Saved answers | Сохранённые ответы | Saqlangan javoblar | Збережені відповіді
+ai_no_ask | Without questions | Без вопросов | Savollarsiz | Без запитань
+ai_text | Text for AI | Текст для ИИ | AI uchun matn | Текст для ШІ
+ai_text_why | You can change anything before sending. Copy it and paste into the AI | Перед отправкой можно всё исправить. Скопируй и вставь в ИИ | Yuborishdan oldin hammasini tuzatish mumkin. Nusxalab, AI’ga qo‘ying | Перед надсиланням можна все виправити. Скопіюй і встав у ШІ
+ai_pics_note | Attach these pictures to the message yourself: %s | Эти картинки приложи к сообщению сам: %s | Bu rasmlarni xabarga o‘zingiz biriktiring: %s | Ці картинки додай до повідомлення сам: %s
+ai_then | When the AI answers | Когда ИИ ответит | AI javob berganda | Коли ШІ відповість
+ai_then_code | Copy its whole answer and paste it here | Скопируй весь ответ и вставь сюда | Butun javobni nusxalab, shu yerga qo‘ying | Скопіюй усю відповідь і встав сюди
+ai_then_file | If the AI made a .cleantheme file | Если ИИ сделал файл .cleantheme | Agar AI .cleantheme fayl yasagan bo‘lsa | Якщо ШІ зробив файл .cleantheme
+ai_nothing | nothing | ничего | hech narsa | нічого

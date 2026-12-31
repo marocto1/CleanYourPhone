@@ -1,0 +1,174 @@
+{
+ "format": 1,
+ "about": {
+  "name": "clean"
+ },
+ "settings": {
+  "color.accent": "#A8C7FA",
+  "color.text": "#FFFFFF",
+  "color.surface": "#1E1F20",
+  "color.theme": "system",
+  "wall.kind": "system",
+  "wall.fill": "#0E0E0F",
+  "grid.cols": 4,
+  "grid.rows": 5,
+  "grid.left": 16,
+  "grid.right": 16,
+  "grid.bottom": 12,
+  "icon.size": 58,
+  "icon.shape": "circle",
+  "icon.mono": false,
+  "icon.platecolor": "#FFFFFF",
+  "icon.inset": 17,
+  "label.show": true,
+  "label.size": 12.5,
+  "label.weight": 500,
+  "label.color": "#FFFFFF",
+  "label.shadow": 3,
+  "label.shcolor": "#000000/55",
+  "label.gap": 7,
+  "dots.kind": "line",
+  "dots.color": "#FFFFFF/40",
+  "dots.active": "#FFFFFF",
+  "dots.size": 4,
+  "dots.gap": 20,
+  "clock.align": "left",
+  "clock.size": 60,
+  "clock.weight": 400,
+  "clock.color": "#FFFFFF",
+  "clock.shadow": 5,
+  "clock.shcolor": "#000000/35",
+  "clock.side": 8,
+  "date.above": true,
+  "date.color": "#FFFFFF",
+  "date.size": 19,
+  "date.weight": 500,
+  "date.gap": 8,
+  "date.shadow": 4,
+  "date.shcolor": "#000000/45",
+  "search.show": "bottom",
+  "search.fill": "surface",
+  "search.alpha": 100,
+  "search.height": 54,
+  "search.r1": 27,
+  "search.r2": 27,
+  "search.r3": 27,
+  "search.r4": 27,
+  "search.side": 16,
+  "dock.bottom": 2,
+  "folder.shape": "circle",
+  "folder.fill": "surface",
+  "folder.alpha": 78,
+  "folder.count": 4,
+  "folder.open": "popup",
+  "fopen.fill": "surface",
+  "fopen.alpha": 100,
+  "fopen.r1": 28,
+  "fopen.r2": 28,
+  "fopen.r3": 28,
+  "fopen.r4": 28,
+  "folder.dim": 40,
+  "list.view": "grid",
+  "list.cols": 4,
+  "list.fill": "#131314",
+  "list.alpha": 100,
+  "list.r1": 28,
+  "list.r2": 28,
+  "list.top": "recent",
+  "menu.fill": "surface",
+  "menu.alpha": 100,
+  "menu.shadow": 12,
+  "menu.r1": 20,
+  "menu.r2": 20,
+  "menu.r3": 20,
+  "menu.r4": 20,
+  "widget.r": 28,
+  "music.r1": 28,
+  "music.r2": 28,
+  "music.r3": 28,
+  "music.r4": 28,
+  "page.fx": "slide",
+  "note.kind": "dot",
+  "note.color": "accent",
+  "open.fx": "grow"
+ },
+ "light": {
+  "color.accent": "#0B57D0",
+  "color.text": "#1F1F1F",
+  "color.surface": "#FFFFFF",
+  "list.fill": "#F0F4F9"
+ },
+ "list": {
+  "label.show": true,
+  "label.color": "text",
+  "label.shadow": 0
+ },
+ "folder": {
+  "label.show": true,
+  "label.color": "text",
+  "label.shadow": 0
+ },
+ "pages": [
+  {
+   "items": [
+    {
+     "type": "clock",
+     "x": 0,
+     "y": 0,
+     "w": 4,
+     "h": 2
+    },
+    {
+     "type": "app",
+     "app": "@gallery",
+     "x": 0,
+     "y": 4
+    },
+    {
+     "type": "app",
+     "app": "@maps",
+     "x": 1,
+     "y": 4
+    },
+    {
+     "type": "app",
+     "app": "@calendar",
+     "x": 2,
+     "y": 4
+    },
+    {
+     "type": "app",
+     "app": "@store",
+     "x": 3,
+     "y": 4
+    }
+   ]
+  }
+ ],
+ "dockitems": [
+  {
+   "type": "app",
+   "app": "@phone",
+   "x": 0,
+   "y": 0
+  },
+  {
+   "type": "app",
+   "app": "@messages",
+   "x": 1,
+   "y": 0
+  },
+  {
+   "type": "app",
+   "app": "@browser",
+   "x": 2,
+   "y": 0
+  },
+  {
+   "type": "app",
+   "app": "@camera",
+   "x": 3,
+   "y": 0
+  }
+ ]
+}

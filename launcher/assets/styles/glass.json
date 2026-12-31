@@ -1,0 +1,220 @@
+{
+ "format": 1,
+ "about": {
+  "name": "glass"
+ },
+ "settings": {
+  "color.accent": "#4DA3FF",
+  "color.text": "#FFFFFF",
+  "color.surface": "#1C1C1E",
+  "color.theme": "system",
+  "wall.kind": "art",
+  "wall.art": "orbs",
+  "wall.c1": "#101A4A",
+  "wall.c2": "#3D6BFF",
+  "wall.c3": "#FF7FB0",
+  "wall.scroll": 30,
+  "grid.cols": 4,
+  "grid.rows": 6,
+  "grid.left": 14,
+  "grid.right": 14,
+  "icon.size": 60,
+  "icon.shape": "squircle",
+  "icon.mono": false,
+  "icon.platecolor": "#FFFFFF",
+  "icon.inset": 14,
+  "icon.gloss": 18,
+  "label.show": true,
+  "label.size": 12,
+  "label.weight": 500,
+  "label.color": "#FFFFFF",
+  "label.shadow": 2,
+  "label.shcolor": "#000000/40",
+  "dots.color": "#FFFFFF/40",
+  "dots.active": "#FFFFFF",
+  "dots.size": 6,
+  "dots.gap": 13,
+  "clock.align": "center",
+  "clock.valign": "middle",
+  "clock.size": 98,
+  "clock.weight": 700,
+  "clock.track": -3,
+  "clock.color": "#FFFFFF",
+  "clock.glass": true,
+  "date.above": true,
+  "date.color": "#FFFFFF",
+  "date.size": 20,
+  "date.weight": 600,
+  "date.gap": 6,
+  "dock.fill": "#FFFFFF",
+  "dock.alpha": 18,
+  "dock.mat": "glass",
+  "dock.r1": 36,
+  "dock.r2": 36,
+  "dock.r3": 36,
+  "dock.r4": 36,
+  "dock.side": 12,
+  "dock.inner": 13,
+  "dock.bottom": 10,
+  "folder.shape": "squircle",
+  "folder.fill": "#FFFFFF",
+  "folder.alpha": 18,
+  "folder.mat": "glass",
+  "folder.count": 9,
+  "folder.open": "popup",
+  "fopen.fill": "#FFFFFF",
+  "fopen.alpha": 16,
+  "fopen.mat": "glass",
+  "fopen.r1": 38,
+  "fopen.r2": 38,
+  "fopen.r3": 38,
+  "fopen.r4": 38,
+  "ftitle.color": "#FFFFFF",
+  "ftitle.size": 30,
+  "ftitle.weight": 700,
+  "folder.dim": 25,
+  "list.view": "grid",
+  "list.fill": "#05070F",
+  "list.alpha": 46,
+  "list.mat": "frost",
+  "search.fill": "#FFFFFF",
+  "search.alpha": 18,
+  "search.mat": "glass",
+  "search.r1": 24,
+  "search.r2": 24,
+  "search.r3": 24,
+  "search.r4": 24,
+  "stext.color": "#FFFFFF/85",
+  "menu.fill": "surface",
+  "menu.alpha": 62,
+  "menu.mat": "glass",
+  "menu.r1": 28,
+  "menu.r2": 28,
+  "menu.r3": 28,
+  "menu.r4": 28,
+  "menu.shadow": 16,
+  "widget.r": 26,
+  "music.fill": "#FFFFFF",
+  "music.alpha": 16,
+  "music.mat": "glass",
+  "music.r1": 28,
+  "music.r2": 28,
+  "music.r3": 28,
+  "music.r4": 28,
+  "note.kind": "number",
+  "open.fx": "zoom",
+  "folder.bounce": 15
+ },
+ "light": {
+  "color.accent": "#0A6FE0",
+  "color.text": "#0B0B0F",
+  "color.surface": "#F4F4F8"
+ },
+ "list": {
+  "label.show": true,
+  "color.text": "#FFFFFF"
+ },
+ "folder": {
+  "label.show": true
+ },
+ "levels": {
+  "high": {
+   "wall.drift": 35,
+   "tilt.power": 25
+  },
+  "ultra": {
+   "fx.kind": "bubbles",
+   "fx.count": 26,
+   "fx.size": 16,
+   "fx.speed": 45,
+   "fx.alpha": 45
+  }
+ },
+ "pages": [
+  {
+   "items": [
+    {
+     "type": "clock",
+     "x": 0,
+     "y": 0,
+     "w": 4,
+     "h": 2
+    },
+    {
+     "type": "app",
+     "app": "@gallery",
+     "x": 0,
+     "y": 4
+    },
+    {
+     "type": "app",
+     "app": "@calendar",
+     "x": 1,
+     "y": 4
+    },
+    {
+     "type": "app",
+     "app": "@maps",
+     "x": 2,
+     "y": 4
+    },
+    {
+     "type": "app",
+     "app": "@clock",
+     "x": 3,
+     "y": 4
+    },
+    {
+     "type": "app",
+     "app": "@store",
+     "x": 0,
+     "y": 5
+    },
+    {
+     "type": "app",
+     "app": "@music",
+     "x": 1,
+     "y": 5
+    },
+    {
+     "type": "app",
+     "app": "@mail",
+     "x": 2,
+     "y": 5
+    },
+    {
+     "type": "app",
+     "app": "@settings",
+     "x": 3,
+     "y": 5
+    }
+   ]
+  }
+ ],
+ "dockitems": [
+  {
+   "type": "app",
+   "app": "@phone",
+   "x": 0,
+   "y": 0
+  },
+  {
+   "type": "app",
+   "app": "@messages",
+   "x": 1,
+   "y": 0
+  },
+  {
+   "type": "app",
+   "app": "@browser",
+   "x": 2,
+   "y": 0
+  },
+  {
+   "type": "app",
+   "app": "@camera",
+   "x": 3,
+   "y": 0
+  }
+ ]
+}

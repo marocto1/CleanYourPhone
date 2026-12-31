@@ -5,3 +5,11 @@ platform-tools/
 /scan*.txt
 /report*.md
 /audit*.txt
+
+# Лаунчер: ключ подписи и сборка в репозиторий не попадают
+key/
+*.jks
+*.keystore
+*.apk
+*.idsig
+launcher/build/

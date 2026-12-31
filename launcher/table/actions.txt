@@ -1,0 +1,29 @@
+; действие | en | ru | uz | uk
+act_none | Nothing | Ничего | Hech narsa | Нічого
+act_list | Open the app list | Открыть список приложений | Ilovalar ro‘yxatini ochish | Відкрити список застосунків
+act_search | Search | Поиск | Qidirish | Пошук
+act_shade | Notifications | Уведомления | Bildirishnomalar | Сповіщення
+act_quick | Quick switches | Быстрые кнопки телефона | Tezkor tugmalar | Швидкі кнопки телефона
+act_home | Main page | Главная страница | Asosiy sahifa | Головна сторінка
+act_next | Next page | Следующая страница | Keyingi sahifa | Наступна сторінка
+act_prev | Previous page | Предыдущая страница | Oldingi sahifa | Попередня сторінка
+act_settings | Launcher settings | Настройки лаунчера | Launcher sozlamalari | Налаштування лаунчера
+act_edit | Change the desktop | Изменить стол | Ish stolini o‘zgartirish | Змінити стіл
+act_pages | Pages | Страницы | Sahifalar | Сторінки
+act_wallpaper | Change the background | Сменить фон | Fonni almashtirish | Змінити тло
+act_surprise | Surprise me | Удиви меня | Meni hayratlantir | Здивуй мене
+act_dark | Dark or light | Тёмное или светлое | Qorong‘i yoki yorug‘ | Темне або світле
+act_hidden | Hidden apps | Скрытые приложения | Yashirin ilovalar | Приховані застосунки
+act_locker | Lock the desktop from changes | Запретить менять стол | Ish stolini qulflash | Заборонити змінювати стіл
+act_lock | Turn the screen off | Погасить экран | Ekranni o‘chirish | Вимкнути екран
+act_recents | Recent apps | Недавние приложения | Oxirgi ilovalar | Нещодавні застосунки
+act_clock | Clock and alarms | Часы и будильник | Soat va budilnik | Годинник і будильник
+act_calendar | Calendar | Календарь | Taqvim | Календар
+act_camera | Camera | Камера | Kamera | Камера
+act_dial | Dial a number | Набрать номер | Raqam terish | Набрати номер
+act_assistant | Voice assistant | Голосовой помощник | Ovozli yordamchi | Голосовий помічник
+act_torch | Flashlight | Фонарик | Fonar | Ліхтарик
+act_volume | Volume | Громкость | Ovoz balandligi | Гучність
+act_play | Music: play or pause | Музыка: играть или пауза | Musiqa: ijro yoki pauza | Музика: грати або пауза
+act_song_next | Next song | Следующая песня | Keyingi qo‘shiq | Наступна пісня
+act_song_prev | Previous song | Предыдущая песня | Oldingi qo‘shiq | Попередня пісня

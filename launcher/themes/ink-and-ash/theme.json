@@ -1,0 +1,313 @@
+{
+ "format": 1,
+ "base": "black",
+ "about": {
+  "name": "Чернила и пепел",
+  "author": "CleanHome",
+  "license": "CC0-1.0",
+  "version": "1"
+ },
+ "settings": {
+  "color.theme": "dark",
+  "color.accent": "#D3202F",
+  "color.text": "#F0EADE",
+  "color.surface": "#1B191D",
+  "wall.kind": "picture",
+  "wall.image": "images/cover.webp",
+  "wall.scroll": 0,
+  "clock.font": "fonts/gotika.ttf",
+  "clock.size": 150,
+  "clock.weight": 400,
+  "clock.stack": true,
+  "clock.leading": 104,
+  "clock.color": "#F0EADE",
+  "clock.side": 18,
+  "clock.align": "left",
+  "date.font": "fonts/pero.ttf",
+  "date.size": 21,
+  "date.color": "#E2D9C6",
+  "date.gap": 16,
+  "grid.cols": 4,
+  "grid.rows": 7,
+  "icon.shape": "square",
+  "icon.size": 60,
+  "icon.mono": true,
+  "icon.monobg": "#E8DCC2",
+  "icon.monofg": "#161419",
+  "icon.shadow": 0,
+  "label.show": true,
+  "label.font": "fonts/pero.ttf",
+  "label.size": 15,
+  "label.color": "#F0EADE",
+  "dots.kind": "dots",
+  "dots.color": "#F0EADE/45",
+  "dots.active": "accent",
+  "folder.shape": "square",
+  "folder.pic": "images/scrap.webp",
+  "folder.alpha": 100,
+  "folder.fill": "#E8DCC2",
+  "folder.open": "book",
+  "fopen.fill": "#E8DCC2",
+  "fopen.alpha": 100,
+  "fopen.pic": "images/paper.webp",
+  "fopen.r1": 6,
+  "fopen.r2": 6,
+  "fopen.r3": 6,
+  "fopen.r4": 6,
+  "ftitle.font": "fonts/gotika.ttf",
+  "ftitle.size": 24,
+  "ftitle.color": "#161419",
+  "list.fill": "#E8DCC2",
+  "list.alpha": 100,
+  "list.pic": "images/page.webp",
+  "list.side": 26,
+  "list.enter": "side",
+  "search.fill": "#E8DCC2",
+  "search.alpha": 100,
+  "search.pic": "images/paper.webp",
+  "search.r1": 4,
+  "search.r2": 4,
+  "search.r3": 4,
+  "search.r4": 4,
+  "stext.font": "fonts/pero.ttf",
+  "stext.size": 19,
+  "stext.color": "#161419",
+  "menu.fill": "#E8DCC2",
+  "menu.alpha": 100,
+  "menu.pic": "images/paper.webp",
+  "menu.r1": 6,
+  "menu.r2": 6,
+  "menu.r3": 6,
+  "menu.r4": 6,
+  "mtext.font": "fonts/pero.ttf",
+  "mtext.size": 19,
+  "mtext.color": "#161419",
+  "etext.font": "fonts/pero.ttf",
+  "etext.size": 20,
+  "etext.color": "#F0EADE",
+  "note.kind": "dot",
+  "note.color": "accent",
+  "music.fill": "#E8DCC2",
+  "music.alpha": 100,
+  "music.pic": "images/paper.webp",
+  "music.colors": false,
+  "music.r1": 6,
+  "music.r2": 6,
+  "music.r3": 6,
+  "music.r4": 6,
+  "open.fx": "book",
+  "fx.kind": "ash",
+  "fx.count": 26,
+  "fx.size": 4,
+  "fx.speed": 45,
+  "fx.wind": 12,
+  "fx.color": "#CFC7BA",
+  "fx.alpha": 55
+ },
+ "list": {
+  "label.show": true,
+  "label.color": "#161419"
+ },
+ "folder": {
+  "label.show": true,
+  "label.color": "#161419"
+ },
+ "levels": {
+  "high": {
+   "fx.count": 44
+  },
+  "ultra": {
+   "fx.count": 90,
+   "wall.drift": 15
+  },
+  "low": {
+   "fx.kind": "none"
+  },
+  "min": {
+   "fx.kind": "none",
+   "open.fx": "fade"
+  }
+ },
+ "icons": {
+  "@phone": {
+   "icon.image": "icons/phone.webp"
+  },
+  "@messages": {
+   "icon.image": "icons/messages.webp"
+  },
+  "@browser": {
+   "icon.image": "icons/browser.webp"
+  },
+  "@camera": {
+   "icon.image": "icons/camera.webp"
+  },
+  "@gallery": {
+   "icon.image": "icons/gallery.webp"
+  },
+  "@music": {
+   "icon.image": "icons/music.webp"
+  },
+  "@maps": {
+   "icon.image": "icons/maps.webp"
+  },
+  "@calendar": {
+   "icon.image": "icons/calendar.webp"
+  },
+  "@clock": {
+   "icon.image": "icons/clock.webp"
+  },
+  "@settings": {
+   "icon.image": "icons/settings.webp"
+  },
+  "@mail": {
+   "icon.image": "icons/mail.webp"
+  },
+  "@store": {
+   "icon.image": "icons/store.webp"
+  },
+  "@contacts": {
+   "icon.image": "icons/contacts.webp"
+  },
+  "@calculator": {
+   "icon.image": "icons/calculator.webp"
+  },
+  "@files": {
+   "icon.image": "icons/files.webp"
+  }
+ },
+ "pages": [
+  {
+   "items": [
+    {
+     "type": "image",
+     "free": true,
+     "deco": true,
+     "x": 0.43,
+     "y": 0.085,
+     "w": 0.55,
+     "h": 0.335,
+     "settings": {
+      "el.image": "images/quill.webp",
+      "el.layer": "under",
+      "el.shadow": 10,
+      "el.depth": 12
+     }
+    },
+    {
+     "type": "image",
+     "free": true,
+     "deco": true,
+     "x": 0.66,
+     "y": 0.385,
+     "w": 0.28,
+     "h": 0.13,
+     "settings": {
+      "el.image": "images/apple.webp",
+      "el.layer": "under",
+      "el.shadow": 12,
+      "el.depth": -10
+     }
+    },
+    {
+     "type": "clock",
+     "x": 0,
+     "y": 0,
+     "w": 4,
+     "h": 4
+    },
+    {
+     "type": "app",
+     "app": "@gallery",
+     "x": 0,
+     "y": 4
+    },
+    {
+     "type": "app",
+     "app": "@music",
+     "x": 1,
+     "y": 4
+    },
+    {
+     "type": "app",
+     "app": "@maps",
+     "x": 2,
+     "y": 4
+    },
+    {
+     "type": "app",
+     "app": "@calendar",
+     "x": 3,
+     "y": 4
+    },
+    {
+     "type": "app",
+     "app": "@clock",
+     "x": 0,
+     "y": 5
+    },
+    {
+     "type": "app",
+     "app": "@calculator",
+     "x": 1,
+     "y": 5
+    },
+    {
+     "type": "app",
+     "app": "@settings",
+     "x": 2,
+     "y": 5
+    },
+    {
+     "type": "app",
+     "app": "@mail",
+     "x": 3,
+     "y": 5
+    },
+    {
+     "type": "app",
+     "app": "@store",
+     "x": 0,
+     "y": 6
+    },
+    {
+     "type": "app",
+     "app": "@contacts",
+     "x": 1,
+     "y": 6
+    },
+    {
+     "type": "app",
+     "app": "@files",
+     "x": 2,
+     "y": 6
+    }
+   ]
+  }
+ ],
+ "dockitems": [
+  {
+   "type": "app",
+   "app": "@phone",
+   "x": 0,
+   "y": 0
+  },
+  {
+   "type": "app",
+   "app": "@messages",
+   "x": 1,
+   "y": 0
+  },
+  {
+   "type": "app",
+   "app": "@browser",
+   "x": 2,
+   "y": 0
+  },
+  {
+   "type": "app",
+   "app": "@camera",
+   "x": 3,
+   "y": 0
+  }
+ ]
+}
