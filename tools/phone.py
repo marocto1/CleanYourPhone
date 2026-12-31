@@ -24,7 +24,8 @@ com.google.android.gms com.google.android.gsf com.android.vending com.google.and
 com.wssyncmldm com.sec.android.soagent com.google.android.modulemetadata
 com.android.modulemetadata com.android.location.fused android.ext.services android.ext.shared
 com.android.providers.media.module com.google.android.providers.media.module
-com.sec.android.diagmonagent com.sec.android.app.wlantest com.google.mainline.adservices""".split())
+com.sec.android.diagmonagent com.sec.android.app.wlantest com.google.mainline.adservices
+com.sec.android.app.launcher com.google.android.apps.nexuslauncher""".split())
 # diagmonagent: без него система перезапускает его каждую секунду, телефон греется; wlantest: ошибка на значке Wi-Fi (по UAD-ng).
 # Семейства, без которых Android может не загрузиться (по опыту cleanyourtv, #884 и #2803).
 PROTECTED_RE = re.compile(r"com\.(google\.)?android\.(ext\.(services|shared)|sdksandbox|overlay\.modules\..+)")
@@ -214,7 +215,7 @@ def packages(phone, flag=""):
 
 
 def in_use(phone, installed):
-    """Пакеты, которые сейчас служат домашним экраном, клавиатурой, звонилкой, SMS."""
+    """Пакеты, которые сейчас служат домашним экраном, клавиатурой, звонилкой, SMS, и все заводские лаунчеры."""
     cmds = ["cmd package resolve-activity --brief -a android.intent.action.MAIN -c android.intent.category.HOME",
             "settings get secure default_input_method",
             "settings get secure sms_default_application",
@@ -224,7 +225,10 @@ def in_use(phone, installed):
             "cmd role get-role-holders android.app.role.DIALER",
             "cmd role get-role-holders android.app.role.SMS"]
     text = "\n".join(phone.sh(c)[1] for c in cmds)
-    return set(re.findall(PKG.pattern.replace("(", "(?:"), text)) & installed
+    names = lambda t: set(re.findall(PKG.pattern.replace("(", "(?:"), t)) & installed
+    # Заводской лаунчер это запасной выход: бережём его, даже когда главным стал другой.
+    homes = names(phone.sh("cmd package query-activities --brief -a android.intent.action.MAIN -c android.intent.category.HOME")[1])
+    return names(text) | (homes & packages(phone, "-s") if homes else homes)
 
 
 def level(pkg, uad, system, busy):

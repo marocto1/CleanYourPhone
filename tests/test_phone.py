@@ -15,6 +15,7 @@ class Fake:
         self.off, self.log, self.refuse = set(), [], set()
         self.glob = {}
         self.gone, self.copy = 0, ""
+        self.homes = "1 activities found:\n  Activity #0:\n    priority=0 preferredOrder=0\n    com.x.home/.Main"
 
     def sh(self, c):
         self.log.append(c)
@@ -38,6 +39,8 @@ class Fake:
             self.all.discard(w[-1]); return 0, "Success"
         if c.startswith("pm enable"):
             self.off.discard(w[-1]); return 0, f"Package {w[-1]} new state: enabled"
+        if "query-activities" in c:
+            return 0, self.homes
         if "resolve-activity" in c:
             return 0, "priority=0\ncom.x.home/.Main"
         if c.startswith("settings get global"):
@@ -66,6 +69,18 @@ class T(unittest.TestCase):
 
     def tearDown(self):
         self.tmp.cleanup()
+
+    def test_stock_launcher_stays_protected(self):
+        """Главный экран уже другой, а заводской лаунчер всё равно не отключить: это запасной выход."""
+        self.f.all |= {"com.y.stock", "com.sec.android.app.launcher"}
+        self.f.homes += "\n    com.y.stock/.Home\n    com.me.game/.Home"
+        for p in ("com.y.stock", "com.sec.android.app.launcher"):
+            self.assertEqual(len(P.disable(self.f, [p], UAD, allow_risky=True)), 1, p)
+        self.f.homes = ""   # старый Android не ответил: Samsung и Pixel защищены списком
+        self.assertEqual(len(P.disable(self.f, ["com.sec.android.app.launcher"], UAD, allow_risky=True)), 1)
+        self.assertEqual(self.f.off, set())
+        self.f.homes = "com.me.game/.Home"   # свой скачанный лаунчер, не выбранный главным, убирать можно
+        self.assertNotIn("com.me.game", P.in_use(self.f, self.f.all))
 
     def test_safety_rules(self):
         bad = ["com.x.core", "com.x.home", "com.android.shell", "com.x.expert", "a; reboot", "com.no"]
